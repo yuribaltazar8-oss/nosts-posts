@@ -1,0 +1,165 @@
+{
+ "out": "posts/2026-11-29/reel_meio.mp4",
+ "audio": "sons/som_05_manipular_arte_da_guerra.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {
+   "kind": "cover",
+   "cover": "12-regras-para-a-vida",
+   "dur": 4.8,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 2,
+   "bg_blur": 12,
+   "focus": 0.8,
+   "type": 1.6,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Eu: «Hoje vou mudar o mundo.»",
+      false
+     ]
+    ],
+    [
+     [
+      "O livro: «Já arrumou a sua casa?»",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "12-regras-para-a-vida",
+   "dur": 4.4,
+   "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 4,
+   "bg_blur": 12,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "text_y": 300,
+   "align": "left",
+   "lines": [
+    [
+     [
+      "Eu: «A vida dele é melhor.»",
+      false
+     ]
+    ],
+    [
+     [
+      "O livro: «E o você de ontem?»",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "12-regras-para-a-vida",
+   "dur": 4.4,
+   "bg_clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 3,
+   "bg_blur": 12,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Eu: «É só uma mentirinha.»",
+      false
+     ]
+    ],
+    [
+     [
+      "O livro: «Diga a verdade.»",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "12-regras-para-a-vida",
+   "dur": 4.2,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 12,
+   "bg_blur": 12,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "text_y": 300,
+   "align": "left",
+   "lines": [
+    [
+     [
+      "Eu: «Estou cansado de tudo.»",
+      false
+     ]
+    ],
+    [
+     [
+      "O livro: «Endireite as costas.»",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "12-regras-para-a-vida",
+   "dur": 4.2,
+   "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 14,
+   "bg_blur": 12,
+   "size": 58,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "12 regras para pôr ordem no caos.",
+      false
+     ]
+    ],
+    [
+     [
+      "Sem passar a mão na cabeça.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "outro",
+   "dur": 3.8,
+   "sub": "Qual destas lhe faz mais falta: 1, 2, 3 ou 4?"
+  }
+ ]
+}
