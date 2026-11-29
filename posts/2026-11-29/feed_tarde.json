@@ -1,0 +1,258 @@
+{
+ "out": "posts/2026-11-29/feed_tarde.mp4",
+ "audio": "sons/som_06_11_livros.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "sfx": "sons/sfx/whoosh.m4a",
+ "scenes": [
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 8,
+   "dur": 4.6,
+   "type": 1.5,
+   "size": 64,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "POV: pediram a sua opinião",
+      false
+     ]
+    ],
+    [
+     [
+      "e a mente ficou ",
+      false
+     ],
+     [
+      "em branco.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 28,
+   "dur": 3.6,
+   "align": "left",
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "O coração dispara.",
+      false
+     ]
+    ],
+    [
+     [
+      "A voz ",
+      false
+     ],
+     [
+      "treme.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 3.8,
+   "dur": 3.8,
+   "text_y": 330,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Não é falta de inteligência.",
+      false
+     ]
+    ],
+    [
+     [
+      "É ",
+      false
+     ],
+     [
+      "pressão.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/pense-rapido-fale-melhor_mao_hd.jpg",
+   "crop": [
+    250,
+    400,
+    990,
+    1450
+   ],
+   "dur": 4.4,
+   "lines": [
+    [
+     [
+      "Matt Abrahams dá aulas",
+      false
+     ]
+    ],
+    [
+     [
+      "em Stanford sobre ",
+      false
+     ],
+     [
+      "falar sob pressão.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 20,
+   "dur": 3.8,
+   "align": "right",
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "1. Acalme o corpo primeiro.",
+      false
+     ]
+    ],
+    [
+     [
+      "Respire ",
+      false
+     ],
+     [
+      "devagar.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 24,
+   "dur": 4.0,
+   "align": "left",
+   "text_y": 330,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "2. Não procure a resposta",
+      false
+     ]
+    ],
+    [
+     [
+      "perfeita. ",
+      false
+     ],
+     [
+      "Procure ligar-se.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 0.2,
+   "dur": 3.6,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "3. É uma conversa,",
+      false
+     ]
+    ],
+    [
+     [
+      "não um ",
+      false
+     ],
+     [
+      "exame.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 36,
+   "dur": 4.0,
+   "align": "right",
+   "text_y": 330,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "4. Responda em 3 passos:",
+      false
+     ]
+    ],
+    [
+     [
+      "O quê? E então? ",
+      false
+     ],
+     [
+      "E agora?",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/pense-rapido-fale-melhor_mao_hd.jpg",
+   "crop": [
+    250,
+    400,
+    990,
+    1450
+   ],
+   "dur": 4.2,
+   "align": "left",
+   "lines": [
+    [
+     [
+      "Para que, da próxima vez,",
+      false
+     ]
+    ],
+    [
+     [
+      "não fique ",
+      false
+     ],
+     [
+      "calado.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "outro",
+   "dur": 3.8,
+   "sub": "Já lhe aconteceu? Sim ou não?"
+  }
+ ]
+}
