@@ -21,7 +21,7 @@ Marcar na coluna "Usado" a data em que saiu. Apagar o que tiver > 3 semanas e n�
 | Tendência / formato | Como adaptar | Usado |
 |---|---|---|
 | POV nostálgico com instrumental (ex.: "The Night We Met" instrumental – em pico) | "POV: o livro que leu aos 20 e só agora entendeu" – vídeo real a folhear, texto POV | |
-| Ganchos "POV:" (o tipo de gancho com mais vídeos virais segundo a Virlo) | "POV: entrou na Nostos só para ver um livro" / "POV: acabou o livro e não está bem" | |
+| Ganchos "POV:" (o tipo de gancho com mais vídeos virais segundo a Virlo) | "POV: entrou na Nostos só para ver um livro" / "POV: acabou o livro e não está bem" | 29/11 feed_tarde (POV: mente em branco – Pense Rápido, Fale Melhor) |
 | "Nesta cidade toda a gente sai à noite, menos eu" (a subir) | "Sexta à noite em Maputo: toda a gente sai… e eu no capítulo 14." (humor de leitor) | |
 | "Soft launch" / "Who's that?" (revelar aos poucos) | Revelar um livro novo aos poucos (mão, lombada, capa) – "Chegou alguém novo à estante" | |
 | Confetti / revelação de novidades | Chegadas da semana com corte rápido no ritmo | |
