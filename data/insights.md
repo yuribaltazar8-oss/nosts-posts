@@ -9,19 +9,21 @@ Score = (partilhas×4 + guardados×3 + comentários×3 + novos seguidores×5 + g
 - Só comparar posts com ≥ 24 h de vida.
 
 ## Ranking (actualizar diariamente: top 5 e piores 3 dos últimos 14 dias)
-Actualizado 28/11. Score = (partilhas×4 + guardados×3 + engagement)/alcance×100 (Windsor não devolve gostos/comentários/seguidores nos reels).
-Top 5 (14 dias): 25/11 06:55 reel lista "7 livros que toda a pessoa deveria ler" (36,1; alcance 1 780; 103 guardados; 25 partilhas; skip 51%; 11,0 s – MELHOR DE SEMPRE) ·
-26/11 13:15 fila Carnegie "mente precisa de descanso" (21,6; 379; 13 guardados) · 23/11 13:15 trial "Valorizam quem é muito inteligente" (19,1; 1 440; 42 guardados) ·
-24/11 06:54 humor "Imagine tentar manipular-me" (17,6; 1 185; 33 guardados) · 21/11 19:49 reel A Única Coisa (16,5; 564).
-Piores 3: 25/11 13:21 trial Garota que Ora (1,7; 115; skip 85%) · 27/11 06:55 reel Black Friday com preços (1,9; 214; 0 guardados) · 26/11 19:55 humor "só vou ver livros" (3,3; 273).
-Ontem (27/11): melhor = reel trial 13:19 Clarice "Há quem viva anos sem que ninguém repare" (9,7; alcance 113 – trial; skip 82%).
-Pior = reel 06:55 "Black Friday: vai comprar o que passa ou o que fica?" (1,9; 214; 0 guardados, 0 partilhas) – preço e promoção no reel da manhã não prendem.
-Carrossel Black v3 das 20:14: 111 de alcance, 3 interacções (< 24 h; v1/v2 já não aparecem no Windsor).
-Alerta: 4 dias seguidos de alcance baixo (113–379) depois de 23–25/11 com > 1 000. Os posts com preço/Black (27/11) foram os piores – voltar a conteúdo calmo e de valor.
-Teste A/B: modelo B mão média 15,3 (25/11 36,1; 26/11 7,8; 27/11 1,9) vs modelo A capa média 8,1 (24/11 17,6; 25/11 1,7; 26/11 3,3; 27/11 9,7).
-Hoje (28/11): reel B "Todos querem ganhar mais. Poucos sabem gastar bem." – A Arte de Gastar Dinheiro (Housel), 1 livro + 4 lições numeradas (copia a lista numerada do recorde),
-sem preço nas imagens, som_04. Único post de dinheiro da semana; hook sem "salário".
-Proposta (reforçada): carrosséis das 19:47 rendem 5–20× menos do que reels; trocar por reel ou carrossel só com fotos reais.
+Actualizado 29/11 (domingo – revisão semanal). Score = (partilhas×4 + guardados×3 + engagement)/alcance×100 (Windsor não devolve gostos/comentários/seguidores nos reels).
+Top 5 (14 dias): 25/11 06:55 reel lista "7 livros que toda a pessoa deveria ler" (35,9; alcance 1 805; 104 guardados; 25 partilhas – MELHOR DE SEMPRE) ·
+26/11 13:15 fila Carnegie "mente precisa de descanso" (21,1; 399) · 28/11 19:53 reel A Brené Brown "Há quem nunca tente nada…" (19,9; 221; skip 73%) ·
+23/11 13:15 trial "Valorizam quem é muito inteligente" (19,1; 1 440) · 24/11 06:54 humor "Imagine tentar manipular-me" (18,2; 1 196).
+Piores 3: 25/11 13:21 trial Garota que Ora (1,7; 117; skip 86%) · 27/11 06:55 reel Black Friday com preços (4,5; 224) · 28/11 13:15 redirect Colleen (4,5 – mas ver abaixo).
+Ontem (28/11): melhor Score = reel 19:53 Brené Brown (19,9; só 221 de alcance – conteúdo bom, hook/hora fracos) e reel 06:56 Housel (16,4; 415; 12 guardados; skip 51%; 7,3 s).
+Maior alcance = reel do Yuri 13:15 "redirect" Colleen (1 474; skip 33,8% – MELHOR RETENÇÃO DE SEMPRE; 8,1 s), mas só 3 guardados/1 partilha → o formato trend "redirect" com vídeo real prende o dedo; faltou recompensa para guardar.
+Hoje (29/11): reel B "Amar alguém não devia custar a sua paz." – Como Mandar à Merda (Alba Cardalda), limites sem culpa, tendência "Este é o seu sinal", som_09, calmo, CASA na legenda.
+
+### Revisão de domingo 29/11 (semana 22–28/11)
+- Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
+- Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.
+- Teste A/B: modelo B mão média 16,2 (4 reels: 35,9 · 8,1 · 4,5 · 16,4) vs modelo A capa 12,0 (5 reels: 18,2 · 1,7 · 11,0 · 9,3 · 19,9). → B ganha +1 dia na semana 30/11–6/12 (4 B : 3 A), sem 2 seguidos do mesmo modelo quando possível.
+- Hook: lista com 1 frase por livro e "1 livro, N lições" numeradas são os que mais guardam; vídeo real do Yuri (Colleen, redirect) dá o maior alcance e a melhor retenção.
+- A evitar confirmado: preço/promoção no reel da manhã; trial de fé; carrossel-anúncio e perfil 3D à noite.
 
 ## Fórmulas vencedoras (copiar e variar)
 - Reel lista "X livros que toda a pessoa deveria ler" com clássicos, 1 frase por livro, modelo B mão, 06:55 – 25/11: Score 34,9, 1 637 alcance, 95 guardados, 19 partilhas (recorde).
@@ -37,6 +39,7 @@ Proposta (reforçada): carrosséis das 19:47 rendem 5–20× menos do que reels;
 - Temas: romance intenso, clássicos com emoção, reflexão sobre a vida.
 
 ## A evitar
+- Trend "redirect" sem recompensa: muito alcance (1 474) mas 3 guardados – juntar sempre 1 ideia útil/lista ao vídeo do Yuri.
 - Reel da manhã com preços/promoção (Black Friday 27/11: 214 alcance, 0 guardados, Score 1,9).
 - Trial reel de fé com hook "A sua filha…" – 25/11 Garota que Ora: 110 alcance, skip 86%.
 - Carrossel-anúncio à noite – 25/11: 87 alcance.

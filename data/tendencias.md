@@ -7,7 +7,7 @@ Marcar na coluna "Usado" a data em que saiu. Apagar o que tiver > 3 semanas e n�
 | Tendência / formato | Como adaptar | Usado |
 |---|---|---|
 | "Sim… mas" (ecrã dividido: o lado bom e o lado mau) | "Ler antes de dormir: Sim, acalma. Mas… são 3h da manhã e ainda está no capítulo 12." (Verity) | 28/11 story (pilha por ler + Essencialismo) |
-| "Este é o seu sinal" | "Este é o seu sinal para finalmente ler Sobre a Brevidade da Vida." Texto pequeno, livro na mão | |
+| "Este é o seu sinal" | "Este é o seu sinal para finalmente ler Sobre a Brevidade da Vida." Texto pequeno, livro na mão | 29/11 feed_manha (Como Mandar à Merda – "Este é o seu sinal para recomeçar por si") |
 | "Uma vez por dia / por semana / por mês" | "10 páginas por dia. 1 livro por mês. 12 livros por ano." – mostrar 3 livros | |
 | Hábitos 10/10 (lista para guardar) | "Hábitos 10/10 de quem lê muito" – carrossel guardável | |
 | "Small text zoom" (texto minúsculo que faz aproximar) | Gancho escrito pequeno no meio do ecrã, zoom até ficar legível | |
@@ -16,6 +16,17 @@ Marcar na coluna "Usado" a data em que saiu. Apagar o que tiver > 3 semanas e n�
 | Adaptações ao cinema 2026 (Verity, Uma Segunda Chance) | "Leia antes de ver o filme" – confirmar datas na web antes de afirmar estreias | |
 | Época de presentes (Dezembro) | "O presente que não vai parar numa gaveta" – listas por pessoa (mãe, namorado, chefe) | |
 | Backlist que volta a viralizar | "Este livro tem X anos e continua a mudar vidas" – clássicos do catálogo | |
+
+## Revisão de domingo 29/11/2026 (Virlo semana 23/11, Buffer Nov 2026)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| POV nostálgico com instrumental (ex.: "The Night We Met" instrumental – em pico) | "POV: o livro que leu aos 20 e só agora entendeu" – vídeo real a folhear, texto POV | |
+| Ganchos "POV:" (o tipo de gancho com mais vídeos virais segundo a Virlo) | "POV: entrou na Nostos só para ver um livro" / "POV: acabou o livro e não está bem" | |
+| "Nesta cidade toda a gente sai à noite, menos eu" (a subir) | "Sexta à noite em Maputo: toda a gente sai… e eu no capítulo 14." (humor de leitor) | |
+| "Soft launch" / "Who's that?" (revelar aos poucos) | Revelar um livro novo aos poucos (mão, lombada, capa) – "Chegou alguém novo à estante" | |
+| Confetti / revelação de novidades | Chegadas da semana com corte rápido no ritmo | |
+| Época de Natal (Mariah Carey em alta nos Reels) | Listas "presente que não vai parar numa gaveta" a partir de 1/12 | |
+Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Mariah Carey), "Upside Down" (Diana Ross), "November Rain" (Guns N' Roses – calmo), "My Own Universe" (PattiJ North – calmo), "Luminary" (instrumental épico); top da semana na Virlo: "Flower In A Hurricane" (GTA VI score). Não descarregar: pedir ao Yuri que envie reels com estes sons.
 
 ## Procurar todos os dias (slot feed_manha, 2–3 pesquisas rápidas) e ao domingo (revisão completa)
 - Instagram/TikTok: "instagram reels trends this week", "virlo trending tiktok this week", "socialbee instagram trends".
