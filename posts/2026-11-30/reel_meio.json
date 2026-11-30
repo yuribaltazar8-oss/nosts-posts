@@ -1,0 +1,258 @@
+{
+ "out": "posts/2026-11-30/reel_meio.mp4",
+ "audio": "sons/som_03_sextante_proposito_profissional.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "sfx": "sons/sfx/whoosh.m4a",
+ "scenes": [
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 28,
+   "dur": 4.6,
+   "type": 1.4,
+   "size": 64,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Foi escravo. E ensinou",
+      false
+     ]
+    ],
+    [
+     [
+      "o segredo da ",
+      false
+     ],
+     [
+      "paz interior.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 4,
+   "dur": 3.8,
+   "align": "left",
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "O chapa atrasado. O chefe.",
+      false
+     ]
+    ],
+    [
+     [
+      "A opinião ",
+      false
+     ],
+     [
+      "dos outros.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 0.5,
+   "dur": 3.6,
+   "text_y": 330,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Quase nada disso",
+      false
+     ]
+    ],
+    [
+     [
+      "depende ",
+      false
+     ],
+     [
+      "de si.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/manual-de-epicteto_mao_hd.jpg",
+   "crop": [
+    180,
+    360,
+    920,
+    1400
+   ],
+   "dur": 4.4,
+   "lines": [
+    [
+     [
+      "Epicteto escreveu isto",
+      false
+     ]
+    ],
+    [
+     [
+      "há quase ",
+      false
+     ],
+     [
+      "2 000 anos.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 20,
+   "dur": 4.0,
+   "align": "right",
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "1. Depende de si o que",
+      false
+     ]
+    ],
+    [
+     [
+      "pensa e ",
+      false
+     ],
+     [
+      "o que faz.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 32.8,
+   "dur": 4.0,
+   "align": "left",
+   "text_y": 330,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "2. Não exija que tudo",
+      false
+     ]
+    ],
+    [
+     [
+      "corra ",
+      false
+     ],
+     [
+      "como quer.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 36.5,
+   "dur": 4.0,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "3. Não são as coisas",
+      false
+     ]
+    ],
+    [
+     [
+      "que o ferem. ",
+      false
+     ],
+     [
+      "É a opinião.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 3.8,
+   "dur": 4.0,
+   "align": "right",
+   "text_y": 330,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "4. Um insulto só o fere",
+      false
+     ]
+    ],
+    [
+     [
+      "se ",
+      false
+     ],
+     [
+      "você deixar.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/manual-de-epicteto_mao_hd.jpg",
+   "crop": [
+    180,
+    360,
+    920,
+    1400
+   ],
+   "dur": 4.2,
+   "align": "left",
+   "lines": [
+    [
+     [
+      "Um livro pequeno",
+      false
+     ]
+    ],
+    [
+     [
+      "para uma ",
+      false
+     ],
+     [
+      "cabeça leve.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "outro",
+   "dur": 3.8,
+   "sub": "Qual lhe faz mais falta: 1, 2, 3 ou 4?"
+  }
+ ]
+}
