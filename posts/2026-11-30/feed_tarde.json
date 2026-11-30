@@ -1,0 +1,162 @@
+{
+ "out": "posts/2026-11-30/feed_tarde.mp4",
+ "audio": "sons/som_04_sextante_vida_com_proposito.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {
+   "kind": "clip",
+   "dur": 4.6,
+   "size": 62,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Amanhã começa Dezembro.",
+      false
+     ]
+    ],
+    [
+     [
+      "E aquela promessa de Janeiro?",
+      false
+     ]
+    ]
+   ],
+   "clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 0,
+   "type": 1.6
+  },
+  {
+   "kind": "clip",
+   "dur": 3.8,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Ainda há 31 dias.",
+      false
+     ]
+    ],
+    [
+     [
+      "Chegam para recomeçar.",
+      false
+     ]
+    ]
+   ],
+   "clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 4.0,
+   "text_y": 320,
+   "align": "left"
+  },
+  {
+   "kind": "cover",
+   "dur": 4.0,
+   "size": 58,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "1. Para quem guardou",
+      false
+     ]
+    ],
+    [
+     [
+      "um sonho na gaveta este ano.",
+      false
+     ]
+    ]
+   ],
+   "cover": "nunca-desista-de-seus-sonhos",
+   "bg_clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 2,
+   "bg_blur": 12
+  },
+  {
+   "kind": "cover",
+   "dur": 4.2,
+   "size": 58,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "2. Para largar o erro",
+      false
+     ]
+    ],
+    [
+     [
+      "em que já investiu demais.",
+      false
+     ]
+    ]
+   ],
+   "cover": "a-arte-de-pensar-claramente",
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 8,
+   "bg_blur": 12,
+   "text_y": 320,
+   "align": "left"
+  },
+  {
+   "kind": "cover",
+   "dur": 4.0,
+   "size": 58,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "3. Para lembrar porque é que",
+      false
+     ]
+    ],
+    [
+     [
+      "vale a pena levantar-se.",
+      false
+     ]
+    ]
+   ],
+   "cover": "ikigai",
+   "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 10,
+   "bg_blur": 12
+  },
+  {
+   "kind": "outro",
+   "dur": 4.0,
+   "sub": "Qual lê em Dezembro: 1, 2 ou 3?",
+   "bg_clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 2
+  }
+ ]
+}
