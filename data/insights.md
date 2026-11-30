@@ -14,9 +14,9 @@ Top 5 (14 dias): 25/11 06:55 reel lista "7 livros que toda a pessoa deveria ler"
 26/11 13:15 fila Carnegie "mente precisa de descanso" (21,1; 399) · 28/11 19:53 reel A Brené Brown "Há quem nunca tente nada…" (19,9; 221; skip 73%) ·
 23/11 13:15 trial "Valorizam quem é muito inteligente" (19,1; 1 440) · 24/11 06:54 humor "Imagine tentar manipular-me" (18,2; 1 196).
 Piores 3: 25/11 13:21 trial Garota que Ora (1,7; 117; skip 86%) · 27/11 06:55 reel Black Friday com preços (4,5; 224) · 28/11 13:15 redirect Colleen (4,5 – mas ver abaixo).
-Ontem (28/11): melhor Score = reel 19:53 Brené Brown (19,9; só 221 de alcance – conteúdo bom, hook/hora fracos) e reel 06:56 Housel (16,4; 415; 12 guardados; skip 51%; 7,3 s).
-Maior alcance = reel do Yuri 13:15 "redirect" Colleen (1 474; skip 33,8% – MELHOR RETENÇÃO DE SEMPRE; 8,1 s), mas só 3 guardados/1 partilha → o formato trend "redirect" com vídeo real prende o dedo; faltou recompensa para guardar.
-Hoje (29/11): reel B "Amar alguém não devia custar a sua paz." – Como Mandar à Merda (Alba Cardalda), limites sem culpa, tendência "Este é o seu sinal", som_09, calmo, CASA na legenda.
+Actualizado 30/11 (seg). Ontem (29/11) – dia fraco: reel 06:58 "Amar alguém não devia custar a sua paz" (Como Mandar à Merda) = ALCANCE 28, 0 interacções (Score 0) – quase de certeza distribuição limitada pelo palavrão no título do livro/legenda; trial 13:20 12 Regras "conversa com o livro" = 8,1 (197; skip 77%); reel 19:55 POV Pense Rápido = 5,8 (138; skip 78%; 2,7 s de visualização).
+Melhor de ontem: trial 12 Regras (8,1). Pior: Como Mandar à Merda (0). → Hoje: copiar o que ainda funciona (1 livro + frases curtas com humor de leitor, como "Imagine tentar manipular-me" 18,2) e cortar o que falhou (nada de palavrões, hooks POV abstractos).
+Hoje (30/11): reel A capa "Este livro tem um defeito grave: não deixa ninguém dormir." – O Código Da Vinci (mistério/suspense, humor de leitor), som_02.
 
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
@@ -39,6 +39,8 @@ Hoje (29/11): reel B "Amar alguém não devia custar a sua paz." – Como Mandar
 - Temas: romance intenso, clássicos com emoção, reflexão sobre a vida.
 
 ## A evitar
+- Palavrões no título/hook/legenda (29/11 "Como Mandar à Merda": alcance 28, Score 0 – o Instagram cortou a distribuição). Esse livro só em story ou com o título escrito de forma neutra ("o livro de Alba Cardalda sobre limites").
+- Hooks "POV:" sobre situações abstractas (29/11 Pense Rápido: alcance 138, skip 78%).
 - Trend "redirect" sem recompensa: muito alcance (1 474) mas 3 guardados – juntar sempre 1 ideia útil/lista ao vídeo do Yuri.
 - Reel da manhã com preços/promoção (Black Friday 27/11: 214 alcance, 0 guardados, Score 1,9).
 - Trial reel de fé com hook "A sua filha…" – 25/11 Garota que Ora: 110 alcance, skip 86%.

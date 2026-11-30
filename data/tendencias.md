@@ -28,6 +28,12 @@ Marcar na coluna "Usado" a data em que saiu. Apagar o que tiver > 3 semanas e n�
 | Época de Natal (Mariah Carey em alta nos Reels) | Listas "presente que não vai parar numa gaveta" a partir de 1/12 | |
 Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Mariah Carey), "Upside Down" (Diana Ross), "November Rain" (Guns N' Roses – calmo), "My Own Universe" (PattiJ North – calmo), "Luminary" (instrumental épico); top da semana na Virlo: "Flower In A Hurricane" (GTA VI score). Não descarregar: pedir ao Yuri que envie reels com estes sons.
 
+## 30/11/2026 (pesquisa rápida: Later, SocialBee, Buffer, Estante Virtual – sem novidades fortes)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| "Este livro tem um defeito" (elogio disfarçado de crítica) | "Este livro tem um defeito grave: não deixa ninguém dormir." | 30/11 feed_manha (O Código Da Vinci) |
+| Época de presentes a partir de 1/12 (já listada) | Listas por pessoa – usar esta semana no reel/carrossel | |
+
 ## Procurar todos os dias (slot feed_manha, 2–3 pesquisas rápidas) e ao domingo (revisão completa)
 - Instagram/TikTok: "instagram reels trends this week", "virlo trending tiktok this week", "socialbee instagram trends".
 - Livros: "booktok trend", "livros virais tiktok instagram", notícias de livros/autores/filmes da semana.

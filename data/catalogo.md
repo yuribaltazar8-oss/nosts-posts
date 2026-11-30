@@ -3,7 +3,10 @@
 Actualizar no início de cada execução: Meta Ads, conta "Yuri e marketing" (2119139675179880),
 anúncios com estado ACTIVE. Ignorar anúncios da Dézir (boxer, renda, fio, algodão, ajustáveis).
 
-Última actualização: 2026-11-23
+Última actualização: 2026-11-30
+
+Anúncios de livros ACTIVE em 30/11/2026: "anucio acervo", "anucio classico", "Novo anúncio carrossel cicatrizes", "Vídeo 5 livros Colleen Hoover – presente", "Novo anúncio de Vendas" (campanha Como Mandar à Merda). "anucio 50 livros fbs" já não está ACTIVE.
+
 
 Anúncios de livros ACTIVE em 23/11/2026: "anucio acervo", "anucio classico", "Novo anúncio carrossel cicatrizes",
 "6 anucio Colleen", "anucio 50 livros fbs". (Os anúncios Yarros/Hazelwood, Dinheiro é Emocional, Rick Warren e
