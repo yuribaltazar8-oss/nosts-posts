@@ -33,6 +33,7 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 |---|---|---|
 | "Este livro tem um defeito" (elogio disfarçado de crítica) | "Este livro tem um defeito grave: não deixa ninguém dormir." | 30/11 feed_manha (O Código Da Vinci) |
 | Época de presentes a partir de 1/12 (já listada) | Listas por pessoa – usar esta semana no reel/carrossel | |
+| Início de Dezembro / "ainda há 31 dias" | "Amanhã começa Dezembro. E aquela promessa de Janeiro?" + 3 livros | 30/11 feed_tarde (Cury, Dobelli, Ikigai) |
 
 ## Procurar todos os dias (slot feed_manha, 2–3 pesquisas rápidas) e ao domingo (revisão completa)
 - Instagram/TikTok: "instagram reels trends this week", "virlo trending tiktok this week", "socialbee instagram trends".
