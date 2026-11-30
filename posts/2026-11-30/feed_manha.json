@@ -1,0 +1,196 @@
+{
+ "out": "posts/2026-11-30/feed_manha.mp4",
+ "audio": "sons/som_02_curto.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {
+   "kind": "cover",
+   "cover": "o-codigo-da-vinci",
+   "dur": 4.8,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 2,
+   "bg_blur": 12,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Este livro tem um defeito grave:",
+      false
+     ]
+    ],
+    [
+     [
+      "não deixa ninguém dormir.",
+      false
+     ]
+    ]
+   ],
+   "focus": 0.8,
+   "type": 1.6
+  },
+  {
+   "kind": "cover",
+   "cover": "o-codigo-da-vinci",
+   "dur": 3.8,
+   "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 4,
+   "bg_blur": 12,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Começa com um homicídio",
+      false
+     ]
+    ],
+    [
+     [
+      "dentro do Louvre.",
+      false
+     ]
+    ]
+   ],
+   "text_y": 320,
+   "align": "left"
+  },
+  {
+   "kind": "cover",
+   "cover": "o-codigo-da-vinci",
+   "dur": 3.6,
+   "bg_clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 3,
+   "bg_blur": 12,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Cada capítulo acaba",
+      false
+     ]
+    ],
+    [
+     [
+      "num segredo.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "o-codigo-da-vinci",
+   "dur": 3.9,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 12,
+   "bg_blur": 12,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Você diz «só mais um»…",
+      false
+     ]
+    ],
+    [
+     [
+      "e já são 3h da manhã.",
+      false
+     ]
+    ]
+   ],
+   "text_y": 320,
+   "align": "left"
+  },
+  {
+   "kind": "cover",
+   "cover": "o-codigo-da-vinci",
+   "dur": 4.0,
+   "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 14,
+   "bg_blur": 12,
+   "size": 58,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Símbolos, códigos e uma fuga",
+      false
+     ]
+    ],
+    [
+     [
+      "por Paris e Londres.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "o-codigo-da-vinci",
+   "dur": 4.2,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 20,
+   "bg_blur": 12,
+   "size": 58,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Um livro-casa para quem",
+      false
+     ]
+    ],
+    [
+     [
+      "quer voltar a gostar de ler.",
+      false
+     ]
+    ]
+   ],
+   "text_y": 320,
+   "align": "left"
+  },
+  {
+   "kind": "outro",
+   "dur": 3.8,
+   "sub": "Que livro já lhe roubou uma noite de sono?"
+  }
+ ]
+}

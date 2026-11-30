@@ -258,5 +258,18 @@
    302,
    1178
   ]
+ },
+ "o-codigo-da-vinci": {
+  "photo": "fotos/livros/o-codigo-da-vinci_anuncio.jpg",
+  "quad": [
+   418,
+   229,
+   950,
+   262,
+   984,
+   1046,
+   413,
+   1067
+  ]
  }
 }
