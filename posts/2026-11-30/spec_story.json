@@ -1,0 +1,23 @@
+{
+ "style": "nota",
+ "size": "story",
+ "out": "posts/2026-11-30",
+ "name": "story",
+ "pages": [
+  {
+   "kicker": "Página que fica · amizade",
+   "text": "Há um amigo que viu em si o que mais ninguém viu.\n\n«Só se vê bem com o coração. O essencial é invisível aos olhos.»\n\nQuem é esse amigo?",
+   "size": 72,
+   "highlight": [
+    "coração.",
+    "Quem"
+   ],
+   "book": {
+    "title": "O Pequeno Príncipe",
+    "author": "Antoine de Saint-Exupéry · cap. XXI",
+    "cover": "fotos/livros/capas/o-pequeno-principe.png",
+    "kicker": "Leia. Regresse a si."
+   }
+  }
+ ]
+}
