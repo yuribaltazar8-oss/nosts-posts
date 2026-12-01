@@ -1,0 +1,254 @@
+{
+ "out": "posts/2026-12-01/feed_manha.mp4",
+ "audio": "sons/som_09_mente_descanso.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "sfx": "sons/sfx/whoosh.m4a",
+ "scenes": [
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 12,
+   "dur": 4.4,
+   "type": 1.4,
+   "size": 64,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Há pessoas que só o amam",
+      false
+     ]
+    ],
+    [
+     [
+      "enquanto é ",
+      false
+     ],
+     [
+      "útil.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 9,
+   "dur": 4.0,
+   "align": "left",
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Gregor sustentava a casa.",
+      false
+     ]
+    ],
+    [
+     [
+      "Pagava ",
+      false
+     ],
+     [
+      "as dívidas do pai.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 17,
+   "dur": 4.0,
+   "align": "right",
+   "text_y": 330,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Sonhava pôr a irmã",
+      false
+     ]
+    ],
+    [
+     [
+      "no ",
+      false
+     ],
+     [
+      "conservatório.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/a-metamorfose_anuncio.jpg",
+   "crop": [
+    345,
+    430,
+    990,
+    1475
+   ],
+   "dur": 4.0,
+   "lines": [
+    [
+     [
+      "Um dia acordou",
+      false
+     ]
+    ],
+    [
+     [
+      "transformado num ",
+      false
+     ],
+     [
+      "insecto.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 0.5,
+   "dur": 3.6,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "E deixou de poder",
+      false
+     ]
+    ],
+    [
+     [
+      "trabalhar.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 36.6,
+   "dur": 4.0,
+   "align": "left",
+   "text_y": 330,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Primeiro veio o nojo.",
+      false
+     ]
+    ],
+    [
+     [
+      "Depois, ",
+      false
+     ],
+     [
+      "a porta fechada.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 33,
+   "dur": 3.6,
+   "align": "right",
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Mas o pior",
+      false
+     ]
+    ],
+    [
+     [
+      "ainda ",
+      false
+     ],
+     [
+      "não é isso.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 21.0,
+   "dur": 4.2,
+   "text_y": 330,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Quando ele morreu,",
+      false
+     ]
+    ],
+    [
+     [
+      "a família sentiu ",
+      false
+     ],
+     [
+      "alívio.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/a-metamorfose_anuncio.jpg",
+   "crop": [
+    345,
+    430,
+    990,
+    1475
+   ],
+   "dur": 4.4,
+   "align": "left",
+   "lines": [
+    [
+     [
+      "Kafka publicou isto em 1915.",
+      false
+     ]
+    ],
+    [
+     [
+      "Continua a acontecer ",
+      false
+     ],
+     [
+      "hoje.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "outro",
+   "dur": 4.0,
+   "sub": "É amado ou só é útil?"
+  }
+ ]
+}
