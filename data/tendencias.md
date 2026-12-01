@@ -39,7 +39,7 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 | Tendência / formato | Como adaptar | Usado |
 |---|---|---|
 | "Verdade incómoda" contada como história de um clássico (hook de dor + reviravolta no fim) | "Há pessoas que só o amam enquanto é útil." – A Metamorfose | 01/12 feed_manha |
-| Leitura como "vitrine" nas redes ("se não postou, não leu") – conversa em alta no Brasil | Humor: "Leu 3 livros este ano. Postou 40 fotos de livros." – Sim/Não? | |
+| Leitura como "vitrine" nas redes ("se não postou, não leu") – conversa em alta no Brasil | Humor: "Leu 3 livros este ano. Postou 40 fotos de livros." – Sim/Não? | 01/12 story (Sobre a Brevidade da Vida) |
 | Época de presentes (Dezembro) – ainda por usar | "O presente que não vai parar numa gaveta" – listas por pessoa | |
 
 ## Procurar todos os dias (slot feed_manha, 2–3 pesquisas rápidas) e ao domingo (revisão completa)
