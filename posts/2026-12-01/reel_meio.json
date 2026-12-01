@@ -1,0 +1,196 @@
+{
+ "out": "posts/2026-12-01/reel_meio.mp4",
+ "audio": "sons/som_06_11_livros.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {
+   "kind": "cover",
+   "cover": "habitos-atomicos",
+   "dur": 4.8,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 2,
+   "bg_blur": 12,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "O seu problema não é falta",
+      false
+     ]
+    ],
+    [
+     [
+      "de força de vontade.",
+      false
+     ]
+    ]
+   ],
+   "focus": 0.8,
+   "type": 1.6
+  },
+  {
+   "kind": "cover",
+   "cover": "habitos-atomicos",
+   "dur": 4.0,
+   "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 4,
+   "bg_blur": 12,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "1. Melhore 1% por dia.",
+      false
+     ]
+    ],
+    [
+     [
+      "Num ano, fica 37 vezes melhor.",
+      false
+     ]
+    ]
+   ],
+   "text_y": 320,
+   "align": "left"
+  },
+  {
+   "kind": "cover",
+   "cover": "habitos-atomicos",
+   "dur": 3.8,
+   "bg_clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 3,
+   "bg_blur": 12,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "2. Esqueça a meta.",
+      false
+     ]
+    ],
+    [
+     [
+      "Mude o que faz todos os dias.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "habitos-atomicos",
+   "dur": 3.8,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 12,
+   "bg_blur": 12,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "3. Não diga «quero ler».",
+      false
+     ]
+    ],
+    [
+     [
+      "Diga «sou alguém que lê».",
+      false
+     ]
+    ]
+   ],
+   "text_y": 320,
+   "align": "left"
+  },
+  {
+   "kind": "cover",
+   "cover": "habitos-atomicos",
+   "dur": 3.8,
+   "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 14,
+   "bg_blur": 12,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "4. Comece com 2 minutos:",
+      false
+     ]
+    ],
+    [
+     [
+      "1 página no chapa já conta.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "habitos-atomicos",
+   "dur": 4.0,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 20,
+   "bg_blur": 12,
+   "size": 58,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Um livro-casa para quem já",
+      false
+     ]
+    ],
+    [
+     [
+      "recomeçou vezes demais.",
+      false
+     ]
+    ]
+   ],
+   "text_y": 320,
+   "align": "left"
+  },
+  {
+   "kind": "outro",
+   "dur": 3.8,
+   "sub": "Qual vai começar hoje: 1, 2, 3 ou 4?"
+  }
+ ]
+}
