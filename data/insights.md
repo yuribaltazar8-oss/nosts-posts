@@ -18,6 +18,10 @@ Actualizado 30/11 (seg). Ontem (29/11) – dia fraco: reel 06:58 "Amar alguém n
 Melhor de ontem: trial 12 Regras (8,1). Pior: Como Mandar à Merda (0). → Hoje: copiar o que ainda funciona (1 livro + frases curtas com humor de leitor, como "Imagine tentar manipular-me" 18,2) e cortar o que falhou (nada de palavrões, hooks POV abstractos).
 Hoje (30/11): reel A capa "Este livro tem um defeito grave: não deixa ninguém dormir." – O Código Da Vinci (mistério/suspense, humor de leitor), som_02.
 
+Actualizado 01/12 (ter). Ontem (30/11): reel 06:51 Código Da Vinci "defeito grave" = 13,1 (alcance 268; 6 guardados; skip 75%) · reel 13:23 Epicteto "Foi escravo…" 1 livro 4 lições = 11,5 (331 – maior alcance do dia; skip 55%, 7,5 s de visualização – melhor retenção) · reel 19:56 "Amanhã começa Dezembro" 3 livros = 10,3 (185; skip 73%).
+Melhor de ontem: Da Vinci (Score) / Epicteto (retenção). Pior: lista de Dezembro. → Hoje: copiar 1 livro só + história com tensão (clássico, como Epicteto) e frases curtas; nada de listas de calendário.
+Hoje (01/12): reel B mão "Há pessoas que só o amam enquanto é útil." – A Metamorfose (Kafka), família/verdades incómodas, som_09.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.

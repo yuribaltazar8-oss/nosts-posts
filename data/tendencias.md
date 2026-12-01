@@ -35,6 +35,13 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 | Época de presentes a partir de 1/12 (já listada) | Listas por pessoa – usar esta semana no reel/carrossel | |
 | Início de Dezembro / "ainda há 31 dias" | "Amanhã começa Dezembro. E aquela promessa de Janeiro?" + 3 livros | 30/11 feed_tarde (Cury, Dobelli, Ikigai) |
 
+## 01/12/2026 (pesquisa rápida: Estante Virtual, Neofeed "Se não postar não leu", RTP cultura – sem trend nova forte)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| "Verdade incómoda" contada como história de um clássico (hook de dor + reviravolta no fim) | "Há pessoas que só o amam enquanto é útil." – A Metamorfose | 01/12 feed_manha |
+| Leitura como "vitrine" nas redes ("se não postou, não leu") – conversa em alta no Brasil | Humor: "Leu 3 livros este ano. Postou 40 fotos de livros." – Sim/Não? | |
+| Época de presentes (Dezembro) – ainda por usar | "O presente que não vai parar numa gaveta" – listas por pessoa | |
+
 ## Procurar todos os dias (slot feed_manha, 2–3 pesquisas rápidas) e ao domingo (revisão completa)
 - Instagram/TikTok: "instagram reels trends this week", "virlo trending tiktok this week", "socialbee instagram trends".
 - Livros: "booktok trend", "livros virais tiktok instagram", notícias de livros/autores/filmes da semana.
