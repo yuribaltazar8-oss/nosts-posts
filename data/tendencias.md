@@ -15,7 +15,7 @@ Marcar na coluna "Usado" a data em que saiu. Apagar o que tiver > 3 semanas e n�
 | "Os meus fracassos" (carrossel honesto) | "Livros que comecei 3 vezes e só à 4.ª percebi" – humor de leitor | |
 | Adaptações ao cinema 2026 (Verity, Uma Segunda Chance) | "Leia antes de ver o filme" – confirmar datas na web antes de afirmar estreias | |
 | Época de presentes (Dezembro) | "O presente que não vai parar numa gaveta" – listas por pessoa (mãe, namorado, chefe) | |
-| Backlist que volta a viralizar | "Este livro tem X anos e continua a mudar vidas" – clássicos do catálogo | |
+| Backlist que volta a viralizar | "Este livro tem X anos e continua a mudar vidas" – clássicos do catálogo | 02/12 reel_meio (O Poder do Agora, 29 anos) |
 
 ## Revisão de domingo 29/11/2026 (Virlo semana 23/11, Buffer Nov 2026)
 | Tendência / formato | Como adaptar | Usado |
