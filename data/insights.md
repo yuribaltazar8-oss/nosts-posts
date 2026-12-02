@@ -22,6 +22,10 @@ Actualizado 01/12 (ter). Ontem (30/11): reel 06:51 Código Da Vinci "defeito gra
 Melhor de ontem: Da Vinci (Score) / Epicteto (retenção). Pior: lista de Dezembro. → Hoje: copiar 1 livro só + história com tensão (clássico, como Epicteto) e frases curtas; nada de listas de calendário.
 Hoje (01/12): reel B mão "Há pessoas que só o amam enquanto é útil." – A Metamorfose (Kafka), família/verdades incómodas, som_09.
 
+Actualizado 02/12 (qua). Ontem (01/12) – dia fraco (alcance 146–195 nos 3 reels): reel 06:54 A Metamorfose "Há pessoas que só o amam enquanto é útil" = 3,1 (195; 1 guardado; skip 62%) · trial 13:22 Hábitos Atômicos 4 lições = 8,9 (146; skip 76%) · reel 19:52 48 Leis "festa de fim de ano" = 4,7 (149; skip 64%, 6,0 s de visualização).
+Melhor de ontem: Hábitos Atômicos (lista numerada de lições). Pior: Metamorfose (história sombria de clássico sem recompensa útil). Melhor dos últimos 7 dias: Housel 28/11 "1 livro, 4 lições" (23,4) e Epicteto 30/11 (20,6). Alcance a cair há 4 dias (todos < 300) → voltar à fórmula do recorde (lista com 1 frase por livro, vídeo real de abertura).
+Hoje (02/12): reel A capa "O perfume acaba em Janeiro. O livro certo fica para a vida." – 4 livros por pessoa difícil de presentear (Retórica, 1984, Haemin Sunim, Garota que Ora), abertura com o vídeo real do embrulho, som_02. Natal = tendência da época.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.
@@ -43,6 +47,7 @@ Hoje (01/12): reel B mão "Há pessoas que só o amam enquanto é útil." – A 
 - Temas: romance intenso, clássicos com emoção, reflexão sobre a vida.
 
 ## A evitar
+- Clássico sombrio contado como história, sem lição útil (01/12 A Metamorfose: Score 3,1, 1 guardado).
 - Palavrões no título/hook/legenda (29/11 "Como Mandar à Merda": alcance 28, Score 0 – o Instagram cortou a distribuição). Esse livro só em story ou com o título escrito de forma neutra ("o livro de Alba Cardalda sobre limites").
 - Hooks "POV:" sobre situações abstractas (29/11 Pense Rápido: alcance 138, skip 78%).
 - Trend "redirect" sem recompensa: muito alcance (1 474) mas 3 guardados – juntar sempre 1 ideia útil/lista ao vídeo do Yuri.

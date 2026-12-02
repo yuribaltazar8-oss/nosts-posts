@@ -40,7 +40,13 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 |---|---|---|
 | "Verdade incómoda" contada como história de um clássico (hook de dor + reviravolta no fim) | "Há pessoas que só o amam enquanto é útil." – A Metamorfose | 01/12 feed_manha |
 | Leitura como "vitrine" nas redes ("se não postou, não leu") – conversa em alta no Brasil | Humor: "Leu 3 livros este ano. Postou 40 fotos de livros." – Sim/Não? | 01/12 story (Sobre a Brevidade da Vida) |
-| Época de presentes (Dezembro) – ainda por usar | "O presente que não vai parar numa gaveta" – listas por pessoa | |
+| Época de presentes (Dezembro) | "O presente que não vai parar numa gaveta" – listas por pessoa | 02/12 feed_manha |
+
+## 02/12/2026 (pesquisa rápida: Later, SocialPilot, The Bookseller "festive bells ringing" no BookTok – sem trend nova forte; época de presentes em alta)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| Guia de presentes por pessoa (BookTok festivo) | "O perfume acaba em Janeiro. O livro certo fica para a vida." – 1 livro por pessoa difícil de presentear | 02/12 feed_manha (Retórica, 1984, Haemin Sunim, Garota que Ora) |
+| Mesma ideia, outras pessoas (pai, chefe, namorado, quem não lê) | Repetir em 5–7 dias com outros livros (Colleen para a namorada, Housel para o pai…) | |
 
 ## Procurar todos os dias (slot feed_manha, 2–3 pesquisas rápidas) e ao domingo (revisão completa)
 - Instagram/TikTok: "instagram reels trends this week", "virlo trending tiktok this week", "socialbee instagram trends".
