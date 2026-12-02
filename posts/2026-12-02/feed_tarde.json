@@ -1,0 +1,251 @@
+{
+ "out": "posts/2026-12-02/feed_tarde.mp4",
+ "audio": "sons/som_04_sextante_vida_com_proposito.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "sfx": "sons/sfx/whoosh.m4a",
+ "scenes": [
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 0,
+   "dur": 4.6,
+   "type": 1.5,
+   "size": 62,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Em Dezembro, toda a família",
+      false
+     ]
+    ],
+    [
+     [
+      "tem opinião sobre a sua vida.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 3.8,
+   "dur": 3.8,
+   "size": 58,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "align": "left",
+   "text_y": 330,
+   "lines": [
+    [
+     [
+      "E o casamento? E o emprego?",
+      false
+     ]
+    ],
+    [
+     [
+      "E os filhos, para quando?",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "deixa-pra-la",
+   "dur": 4.2,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 3,
+   "bg_blur": 12,
+   "size": 58,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Este livro responde",
+      false
+     ]
+    ],
+    [
+     [
+      "com duas palavras.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "deixa-pra-la",
+   "dur": 4.4,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 20,
+   "bg_blur": 12,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "align": "left",
+   "text_y": 320,
+   "lines": [
+    [
+     [
+      "1. Deixe-os julgar.",
+      false
+     ]
+    ],
+    [
+     [
+      "A opinião deles não é a sua vida.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "deixa-pra-la",
+   "dur": 4.2,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 9,
+   "bg_blur": 12,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "align": "right",
+   "lines": [
+    [
+     [
+      "2. Deixe-os não ligar,",
+      false
+     ]
+    ],
+    [
+     [
+      "não convidar, não concordar.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "deixa-pra-la",
+   "dur": 4.0,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 13,
+   "bg_blur": 12,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Mas a parte mais forte",
+      false
+     ]
+    ],
+    [
+     [
+      "é a que quase todos esquecem.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "deixa-pra-la",
+   "dur": 4.2,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 23,
+   "bg_blur": 12,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "3. Deixe-me.",
+      false
+     ]
+    ],
+    [
+     [
+      "Eu escolho o que faço a seguir.",
+      false
+     ]
+    ]
+   ],
+   "align": "left",
+   "text_y": 330
+  },
+  {
+   "kind": "cover",
+   "cover": "deixa-pra-la",
+   "dur": 4.2,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 7,
+   "bg_blur": 12,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Menos discussões à mesa.",
+      false
+     ]
+    ],
+    [
+     [
+      "Mais paz para si.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "outro",
+   "dur": 3.8,
+   "sub": "Este Natal: «Deixe-os» ou «Deixe-me»?"
+  }
+ ]
+}
