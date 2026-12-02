@@ -191,3 +191,19 @@ Leia. Regresse a si.
 🚚 Entregas em Maputo, Matola e todo o país
 📲 WhatsApp: 87 943 1217
 #nostoslivraria #regresseasi #colleenhoover #livros #presente #mocambique #maputo
+
+## 10. Carrossel – homenagem Warren Buffett (morreu a 1/12/2026, 96 anos) · estado: pendente (slot: feed_tarde de 02/12/2026, 19:47) – pedido do Yuri, SEM vendas
+- Imagens: `posts/2026-12-02/feed_tarde_1.jpg` … `feed_tarde_8.jpg` → `create_carousel_post`. Estilo `calmo`. Sem foto de Buffett (cartão tipográfico).
+- Hoje o feed_tarde é ESTE carrossel (não fazer reel nesse slot).
+- Legenda:
+Morreu Warren Buffett, aos 96 anos. E a lição mais simples dele não era sobre dinheiro.
+
+O investidor mais respeitado do mundo dizia passar a maior parte do dia a ler. Aos 19 anos, um livro – O Investidor Inteligente, de Benjamin Graham – mudou a forma como pensava. E a estudantes de Columbia explicou que o conhecimento se acumula como juros: todos conseguem, poucos o fazem.
+
+Concorda com ele? Ler um pouco todos os dias muda uma vida? Escreva SIM ou NÃO nos comentários. 👇
+
+Leia. Regresse a si.
+
+Fontes: Berkshire Hathaway via CNBC e ABC News (1/12/2026); Fortune; Time; Fórum Económico Mundial; CNBC (2017).
+
+#regresseasi #warrenbuffett #leitura #nostoslivraria

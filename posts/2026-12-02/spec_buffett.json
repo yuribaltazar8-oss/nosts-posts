@@ -1,0 +1,63 @@
+{
+ "style": "nota",
+ "size": "feed",
+ "out": "posts/2026-12-02",
+ "name": "feed_tarde",
+ "pages": [
+  {
+   "kicker": "Warren Buffett · 1930 – 2026",
+   "text": "Morreu Warren Buffett.\n\nE deixou uma lição que não tem nada a ver com dinheiro.",
+   "highlight": [
+    "lição"
+   ],
+   "bold": true
+  },
+  {
+   "text": "Ele próprio calculava que passava cerca de 80% do dia a ler.\n\nRelatórios. Jornais. Livros.",
+   "highlight": [
+    "80%"
+   ]
+  },
+  {
+   "text": "Aos 19 anos, um livro mudou a sua forma de pensar:\n\nO Investidor Inteligente, de Benjamin Graham.",
+   "highlight": [
+    "19",
+    "anos,"
+   ]
+  },
+  {
+   "text": "Chamou-lhe um dos dias mais afortunados da sua vida.\n\nE foi estudar com o próprio autor.",
+   "highlight": [
+    "afortunados"
+   ]
+  },
+  {
+   "text": "Anos depois, apontou a estudantes uma pilha de papéis:\n\nera aquilo que deviam ler, todos os dias.",
+   "highlight": [
+    "todos",
+    "dias."
+   ]
+  },
+  {
+   "text": "O conhecimento, explicou, acumula como juros.\n\nTodos conseguem fazê-lo.\nPoucos o farão.",
+   "highlight": [
+    "Poucos"
+   ]
+  },
+  {
+   "text": "Não se guiava por opiniões alheias.\n\nPrimeiro, os factos.\nDepois, pensar.",
+   "highlight": [
+    "pensar."
+   ]
+  },
+  {
+   "kicker": "E você?",
+   "text": "Ler um pouco todos os dias muda uma vida.\n\nConcorda? Escreva SIM ou NÃO nos comentários.\n\nLeia. Regresse a si.",
+   "highlight": [
+    "SIM",
+    "NÃO",
+    "Regresse"
+   ]
+  }
+ ]
+}
