@@ -1,0 +1,29 @@
+{
+ "out": "posts/2026-12-02/reel_meio.mp4",
+ "audio": "sons/som_03_sextante_proposito_profissional.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "sfx": "sons/sfx/whoosh.m4a",
+ "scenes": [
+  {"kind": "clip", "clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4", "start": 10, "dur": 4.4, "type": 1.3, "size": 66, "boxed": true,
+   "lines": [[["A voz na sua cabeça", false]], [["não é ", false], ["você.", true]]]},
+  {"kind": "clip", "clip": "fotos/videos/carnegie-preocupar-folhear.mp4", "start": 28, "dur": 3.8, "align": "left", "text_y": 330, "boxed": true,
+   "lines": [[["No chapa. No trabalho.", false]], [["Na cama, ", false], ["às 2 da manhã.", true]]]},
+  {"kind": "clip", "clip": "fotos/videos/embrulho-presente-separadores.mp4", "start": 0.5, "dur": 3.6, "align": "right", "boxed": true,
+   "lines": [[["Repete o passado.", false]], [["Ensaia ", false], ["o futuro.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/o-poder-do-agora_anuncio.jpg", "crop": [405, 150, 1075, 1160], "dur": 4.4,
+   "lines": [[["Este livro tem 29 anos.", false]], [["E continua a ", false], ["mudar vidas.", true]]]},
+  {"kind": "clip", "clip": "fotos/videos/carnegie-preocupar-folhear.mp4", "start": 20, "dur": 4.2, "align": "right", "boxed": true,
+   "lines": [[["1. Observe o que pensa.", false]], [["Você é ", false], ["quem observa.", true]]]},
+  {"kind": "clip", "clip": "fotos/videos/carnegie-preocupar-folhear.mp4", "start": 32.8, "dur": 4.2, "align": "left", "text_y": 330, "boxed": true,
+   "lines": [[["2. A dor cresce quando", false]], [["luta contra ", false], ["o que já é.", true]]]},
+  {"kind": "clip", "clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4", "start": 4, "dur": 4.2, "boxed": true,
+   "lines": [[["3. O relógio é para planear.", false]], [["Não para ", false], ["viver ansioso.", true]]]},
+  {"kind": "clip", "clip": "fotos/videos/embrulho-presente-separadores.mp4", "start": 3.8, "dur": 4.0, "align": "right", "text_y": 330, "boxed": true,
+   "lines": [[["4. Primeiro aceite o agora.", false]], [["Depois, ", false], ["aja.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/o-poder-do-agora_anuncio.jpg", "crop": [405, 150, 1075, 1160], "dur": 4.2, "align": "left",
+   "lines": [[["Para ler devagar.", false]], [["E voltar ", false], ["ao agora.", true]]]},
+  {"kind": "outro", "dur": 3.8, "sub": "Qual é o mais difícil para si: 1, 2, 3 ou 4?"}
+ ]
+}
