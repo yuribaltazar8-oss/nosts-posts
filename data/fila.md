@@ -193,7 +193,7 @@ Leia. Regresse a si.
 #nostoslivraria #regresseasi #colleenhoover #livros #presente #mocambique #maputo
 
 ## 10. Carrossel – homenagem Warren Buffett (morreu a 1/12/2026, 96 anos) · estado: pendente (slot: feed_tarde de 02/12/2026, 19:47) – pedido do Yuri, SEM vendas
-- Imagens: `posts/2026-12-02/feed_tarde_1.jpg` … `feed_tarde_7.jpg` → `create_carousel_post`. Estilo `calmo`, motor novo `engine/escuro.py` (fundo azul quase preto, Anton + Inter, aprovado pelo Yuri). Capa com foto de Buffett pedida pelo Yuri (02/12).
+- Imagens: `posts/2026-12-02/feed_tarde_1.jpg` … `feed_tarde_7.jpg` → `create_carousel_post`. Estilo `calmo`, motor `engine/escuro.py` com `"light": true` (capa preta com foto; restantes em papel claro, letra de máquina Special Elite em azul quase preto, sem pílulas nem rodapés – pedido do Yuri 02/12). Capa com foto de Buffett pedida pelo Yuri (02/12).
 - Hoje o feed_tarde é ESTE carrossel (não fazer reel nesse slot).
 - Legenda:
 Morreu Warren Buffett, aos 96 anos. E a lição mais simples dele não era sobre dinheiro.

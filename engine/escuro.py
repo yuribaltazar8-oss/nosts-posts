@@ -118,7 +118,8 @@ def pill(d, text):
 
 
 def cover(s):
-    img = Image.new("RGBA", (W, H), BG + (255,))
+    bgc = tuple(s.get("bg", BG))
+    img = Image.new("RGBA", (W, H), bgc + (255,))
     ph = Image.open(s["photo"]).convert("RGB")
     pw = s.get("photo_w", W)
     ph = ph.resize((pw, int(pw * ph.height / ph.width)))
@@ -130,7 +131,7 @@ def cover(s):
     for yy in range(H):
         a = int(255 * max(0, min(1, (yy - 520) / 520)) ** 1.1)
         gd.line((0, yy, W, yy), fill=a)
-    dark = Image.new("RGBA", (W, H), BG + (255,))
+    dark = Image.new("RGBA", (W, H), bgc + (255,))
     img = Image.composite(dark, img, g)
     # vinheta lateral
     v = Image.new("L", (W, H), 0); vd = ImageDraw.Draw(v)
@@ -143,7 +144,8 @@ def cover(s):
     for ln in s["title_lines"]:
         d.text((M, y), ln.upper(), font=ANTON(176), fill=CREAM); y += 168
     d.text((M, y + 58), s["sub"], font=INTER(42), fill=SOFT)
-    pill(d, s["pill"])
+    if s.get("pill"):
+        pill(d, s["pill"])
     watermark(img)
     return img
 
@@ -179,5 +181,90 @@ def main(path):
     print(json.dumps(files))
 
 
+
+
+
+# ---------- Variante "clara" (Yuri, 02/12/2026): só a capa é escura (preto); restantes em papel claro,
+# letra de máquina de escrever (Special Elite) em azul quase preto, sem pílulas nem rodapés.
+PAPER = (246, 239, 224)
+INK = (14, 20, 42)
+MARK = (214, 178, 96)
+TYPE = lambda s: F("SpecialElite-Regular.ttf", s)
+
+
+def typed(d, text, y, size, lh_k=1.32, width=W - 2 * M, under=None):
+    """Texto em máquina de escrever; **palavras** ficam sublinhadas com marcador dourado."""
+    parts = text.split("**")
+    toks = []
+    for i, p in enumerate(parts):
+        for w in p.split(" "):
+            if w:
+                toks.append((w, i % 2 == 1))
+    f = TYPE(size); lh = int(size * lh_k); x = M; sp = d.textlength(" ", font=f)
+    marks = []
+    for w, b in toks:
+        tw = d.textlength(w, font=f)
+        if x > M and x + tw > M + width:
+            x = M; y += lh
+        if b:
+            r = (x - 4, y + int(size * 0.62), x + tw + 4, y + int(size * 0.98))
+            if marks and marks[-1][1] == r[1] and marks[-1][2] >= x - sp - 8:
+                marks[-1] = (marks[-1][0], r[1], r[2], r[3])
+            else:
+                marks.append(r)
+        d.text((x, y), w, font=f, fill=INK)
+        x += tw + sp
+    return y + lh, marks
+
+
+def ImageChops_offset(im, dy):
+    out = Image.new("RGBA", im.size, (0, 0, 0, 0)); out.paste(im, (0, dy)); return out
+
+
+def light_slide(s, n, total):
+    img = Image.new("RGBA", (W, H), PAPER + (255,))
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+    tmp = Image.new("RGBA", (W, H), (0, 0, 0, 0)); td = ImageDraw.Draw(tmp)
+    allm = []
+    y = s.get("top", 190)
+    if s.get("title"):
+        y, m = typed(td, s["title"], y, s.get("title_size", 96), 1.16); allm += m; y += 64
+    if s.get("big"):
+        td.text((M - 4, y - 20), s["big"], font=TYPE(300), fill=INK); y += 330
+    if s.get("quote"):
+        y, m = typed(td, "“" + s["quote"] + "”", y, 62, 1.3, W - 2 * M - 40); allm += m
+        if s.get("quote_by"):
+            td.text((M, y + 6), "— " + s["quote_by"], font=TYPE(32), fill=(90, 96, 112)); y += 60
+        y += 44
+    for p in s.get("body", []):
+        y, m = typed(td, p, y, s.get("body_size", 54)); allm += m; y += 38
+    for r in allm:
+        ld.rectangle(r, fill=MARK + (120,))
+    bb = tmp.getbbox()
+    if bb:
+        dy = (H - 60 - (bb[3] - bb[1])) // 2 - bb[1]
+        lay = ImageChops_offset(lay, dy); tmp = ImageChops_offset(tmp, dy)
+    img.alpha_composite(lay); img.alpha_composite(tmp)
+    # marca discreta
+    w = Image.new("RGBA", (W, H), (0, 0, 0, 0)); wd = ImageDraw.Draw(w)
+    wd.text((W // 2, H - 70), "Nostos Livraria", font=TYPE(28), fill=INK + (70,), anchor="mm")
+    img.alpha_composite(w)
+    return img
+
+
+def main_light(path):
+    spec = json.load(open(path)); out = spec["out"]; os.makedirs(out, exist_ok=True)
+    sl = spec["slides"]; files = []
+    for i, s in enumerate(sl, 1):
+        if s.get("photo"):
+            s = dict(s); s.pop("pill", None)
+            img = cover(s)
+        else:
+            img = light_slide(s, i, len(sl))
+        fn = os.path.join(out, f"{spec['name']}_{i}.jpg"); img.convert("RGB").save(fn, quality=94); files.append(fn)
+    print(json.dumps(files))
+
+
 if __name__ == "__main__":
-    main(sys.argv[1])
+    spec = json.load(open(sys.argv[1]))
+    (main_light if spec.get("light") else main)(sys.argv[1])
