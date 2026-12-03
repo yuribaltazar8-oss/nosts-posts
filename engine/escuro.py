@@ -40,7 +40,7 @@ def watermark(img, n=None, total=None):
     img.alpha_composite(lay)
 
 
-def title(d, text, y, size=118, width=W - 2 * M):
+def title(d, text, y, size=118, width=W - 2 * M, lh_k=0.95):
     f = ANTON(size)
     words = text.split()
     line, lines = [], []
@@ -51,7 +51,7 @@ def title(d, text, y, size=118, width=W - 2 * M):
         else:
             line.append(w)
     lines.append(line)
-    lh = int(size * 0.95)
+    lh = int(size * lh_k)
     for ln in lines:
         x = M
         for w in ln:
@@ -155,7 +155,7 @@ def slide(s, n, total):
     d = ImageDraw.Draw(img)
     y = 150
     if s.get("title"):
-        y = title(d, s["title"], y, s.get("title_size", 118)) + 92
+        y = title(d, s["title"], y, s.get("title_size", 118), lh_k=s.get("title_lh", 0.95)) + 92
     if s.get("big"):
         d.text((M - 6, y - 40), s["big"], font=ANTON(300), fill=GOLD)
         y += 370
@@ -163,6 +163,20 @@ def slide(s, n, total):
         y = quote(d, s["quote"], s.get("quote_by"), y) + 20
     for p in s.get("body", []):
         y = rich(d, p, y, s.get("body_size", 46)) + 26
+    if s.get("book"):
+        # capa de frente recortada (fotos/livros/capas/*.png) com sombra suave
+        from PIL import ImageFilter
+        bk = Image.open(s["book"]).convert("RGBA")
+        bh = s.get("book_h", 520)
+        bk = bk.resize((int(bk.width * bh / bk.height), bh), Image.LANCZOS)
+        bx = s.get("book_x", (W - bk.width) // 2)
+        by = s.get("book_y", y + 10)
+        sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rectangle((bx + 14, by + 22, bx + bk.width + 14, by + bh + 22), fill=(0, 0, 0, 170))
+        sh = sh.filter(ImageFilter.GaussianBlur(22))
+        img.alpha_composite(sh)
+        img.alpha_composite(bk, (bx, by))
+        d = ImageDraw.Draw(img)
     if s.get("pill"):
         pill(d, s["pill"])
     watermark(img, n, total)
