@@ -1,0 +1,282 @@
+{
+ "out": "posts/2026-12-03/feed_manha.mp4",
+ "audio": "sons/som_06_11_livros.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "sfx": "sons/sfx/whoosh.m4a",
+ "scenes": [
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 10,
+   "dur": 4.6,
+   "type": 1.3,
+   "size": 64,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "O padeiro do bairro não acorda",
+      false
+     ]
+    ],
+    [
+     [
+      "às 4h por ",
+      false
+     ],
+     [
+      "amor a si.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 28,
+   "dur": 3.8,
+   "align": "left",
+   "text_y": 330,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Acorda porque quer vender.",
+      false
+     ]
+    ],
+    [
+     [
+      "E Adam Smith diz: ",
+      false
+     ],
+     [
+      "ainda bem.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/riqueza-das-nacoes_anuncio.jpg",
+   "crop": [
+    180,
+    110,
+    1000,
+    1310
+   ],
+   "dur": 4.2,
+   "lines": [
+    [
+     [
+      "Escrito em 1776.",
+      false
+     ]
+    ],
+    [
+     [
+      "E continua a ",
+      false
+     ],
+     [
+      "ter razão.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 20,
+   "dur": 4.0,
+   "align": "right",
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "1. Quer que o ajudem?",
+      false
+     ]
+    ],
+    [
+     [
+      "Fale do que ",
+      false
+     ],
+     [
+      "o outro ganha.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 0.5,
+   "dur": 3.8,
+   "align": "left",
+   "text_y": 330,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Nunca das suas necessidades.",
+      false
+     ]
+    ],
+    [
+     [
+      "Das ",
+      false
+     ],
+     [
+      "vantagens dele.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 32.8,
+   "dur": 4.2,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "2. Sozinho, um homem mal fazia",
+      false
+     ]
+    ],
+    [
+     [
+      "20 alfinetes por dia.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 4,
+   "dur": 4.0,
+   "align": "right",
+   "text_y": 330,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Dez, cada um na sua parte:",
+      false
+     ]
+    ],
+    [
+     [
+      "48 000 por dia.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 3.8,
+   "dur": 3.6,
+   "align": "left",
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Escolha uma coisa.",
+      false
+     ]
+    ],
+    [
+     [
+      "E seja ",
+      false
+     ],
+     [
+      "muito bom nela.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/riqueza-das-nacoes_capa_mao.jpg",
+   "crop": [
+    150,
+    300,
+    1180,
+    1600
+   ],
+   "dur": 4.4,
+   "align": "right",
+   "text_y": 330,
+   "lines": [
+    [
+     [
+      "3. Quem cuida bem do seu trabalho",
+      false
+     ]
+    ],
+    [
+     [
+      "serve os outros ",
+      false
+     ],
+     [
+      "sem dar por isso.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/riqueza-das-nacoes_anuncio.jpg",
+   "crop": [
+    180,
+    110,
+    1000,
+    1310
+   ],
+   "dur": 4.0,
+   "align": "left",
+   "lines": [
+    [
+     [
+      "Um livro de 1776",
+      false
+     ]
+    ],
+    [
+     [
+      "para quem ",
+      false
+     ],
+     [
+      "trabalha hoje.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "outro",
+   "dur": 3.8,
+   "sub": "Concorda com Adam Smith? Sim ou não?"
+  }
+ ]
+}
