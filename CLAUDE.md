@@ -53,6 +53,24 @@ aprovado pelo Yuri, publicar esse (como está) em vez de criar um novo, e seguir
   slot em dias seguidos, nem o mesmo livro em destaque. Se o post planeado se parece com um dos últimos 7 dias,
   trocar o formato por uma tendência nova. Campanhas (Black Friday, etc.) no máximo 2 posts por dia.
 
+## Variedade de imagens – NADA de repetir os mesmos vídeos (Yuri, 03/12/2026: "tem muita repetição, sempre aquela coisa com embrulho")
+Nos últimos 40 posts, 3 vídeos (`carnegie-preocupar-folhear`, `embrulho-presente-separadores`, `a-unica-coisa-folhear-sublinhar`)
+apareceram mais de 50 vezes. A partir de agora, em TODOS os slots (reels, carrosséis e stories):
+- **Contar no log (coluna `photo`, últimos 7 dias) antes de escolher a imagem/vídeo.** Cada vídeo de `fotos/videos/` no
+  máximo **2 vezes por semana** e nunca em 2 posts seguidos (story incluído). `embrulho-presente-separadores.mp4`:
+  **máx. 1 vez por semana** e só em temas de presente/Natal.
+- Rodar os tipos de imagem: capa recortada (`cover`), recorte do livro na mão (`photo`+`crop`), carrossel tipográfico
+  (`engine/escuro.py`, `render.py`), foto do anúncio, cartão com frase, vídeo real – nunca o mesmo tipo de abertura em
+  2 posts seguidos.
+- Stories também variam: pergunta, A ou B, frase, capa em destaque, bastidor, contagem – nunca o mesmo fundo/vídeo 2 dias seguidos.
+- Quando a quota de vídeos acabar, usar outros formatos e, no aviso da manhã, pedir ao Yuri vídeos novos (livros a
+  folhear, estante, entregas, leitores, mercadoria nova).
+- **Imagens da internet** (Yuri, 03/12: "por vezes baixar imagens relacionadas"): permitido **às vezes (máx. 2 por semana)**
+  e só quando ligadas ao assunto do momento: bancos livres (Pexels, Unsplash, Pixabay, Wikimedia Commons com licença
+  livre) – indicar a fonte no log. Fotos de figuras públicas em notícias (ex.: homenagem a Warren Buffett) só quando o
+  Yuri pedir. Nunca imagens geradas por IA, logótipos de marcas ou capas descarregadas. Se o download for recusado pela
+  rede, não contornar: usar material próprio.
+
 ## Voz: formal (pedido do Yuri, 18/11/2026)
 - Escrever **sempre de forma formal, na 3.ª pessoa / "você"**: "Recebe no dia 25…", "A maioria das pessoas…",
   "Quem lê…", "Você já reparou…". Português cuidado, sem gíria.
