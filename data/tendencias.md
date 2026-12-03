@@ -48,6 +48,11 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 | Guia de presentes por pessoa (BookTok festivo) | "O perfume acaba em Janeiro. O livro certo fica para a vida." – 1 livro por pessoa difícil de presentear | 02/12 feed_manha (Retórica, 1984, Haemin Sunim, Garota que Ora) |
 | Mesma ideia, outras pessoas (pai, chefe, namorado, quem não lê) | Repetir em 5–7 dias com outros livros (Colleen para a namorada, Housel para o pai…) | |
 
+## 03/12/2026 (pesquisa rápida: Later, SocialBee, Buffer, Estante Virtual, Marketeer – sem trend nova forte)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| "Opinião impopular de um clássico" + pergunta Sim ou não? (gera comentários de 1 palavra) | Ideia de um clássico que choca à primeira e convence no fim | 03/12 feed_manha (Adam Smith – padeiro) |
+
 ## Procurar todos os dias (slot feed_manha, 2–3 pesquisas rápidas) e ao domingo (revisão completa)
 - Instagram/TikTok: "instagram reels trends this week", "virlo trending tiktok this week", "socialbee instagram trends".
 - Livros: "booktok trend", "livros virais tiktok instagram", notícias de livros/autores/filmes da semana.

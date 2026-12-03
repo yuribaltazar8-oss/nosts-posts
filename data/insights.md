@@ -26,6 +26,10 @@ Actualizado 02/12 (qua). Ontem (01/12) – dia fraco (alcance 146–195 nos 3 re
 Melhor de ontem: Hábitos Atômicos (lista numerada de lições). Pior: Metamorfose (história sombria de clássico sem recompensa útil). Melhor dos últimos 7 dias: Housel 28/11 "1 livro, 4 lições" (23,4) e Epicteto 30/11 (20,6). Alcance a cair há 4 dias (todos < 300) → voltar à fórmula do recorde (lista com 1 frase por livro, vídeo real de abertura).
 Hoje (02/12): reel A capa "O perfume acaba em Janeiro. O livro certo fica para a vida." – 4 livros por pessoa difícil de presentear (Retórica, 1984, Haemin Sunim, Garota que Ora), abertura com o vídeo real do embrulho, som_02. Natal = tendência da época.
 
+Actualizado 03/12 (qui). Ontem (02/12) – alcance continua baixo nos reels (140–277): reel 06:47 presentes "O perfume acaba em Janeiro" = 7,6 (277; skip 60%, 6,0 s) · carrossel extra Buffett 10:16 = 15,9 (270; 4 guardados, 2 partilhas – MELHOR de ontem: atualidade forte + lições) · reel 13:18 O Poder do Agora = 3,7 (161; skip 69%) · reel 20:00 Deixa pra Lá = 0,7 (140, só 11 h de vida; skip 77% – PIOR).
+Melhores dos últimos 7 dias: Housel 28/11 (23,3) · Epicteto 30/11 (19,5) · Brené Brown 28/11 (19,1) – todos "1 livro, N lições" sobre um livro com autor forte. → Hoje: copiar "1 livro, 3 lições" com clássico (Adam Smith) e gancho concreto do dia a dia; cortar ganchos de família/Dezembro repetidos.
+Hoje (03/12): reel B mão "O padeiro do bairro não acorda às 4h por amor a si." – A Riqueza das Nações, som_06.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.
