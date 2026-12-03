@@ -1,0 +1,247 @@
+{
+ "out": "posts/2026-12-03/reel_meio.mp4",
+ "audio": "sons/som_05_manipular_arte_da_guerra.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "sfx": "sons/sfx/whoosh.m4a",
+ "scenes": [
+  {
+   "kind": "cover",
+   "cover": "verity",
+   "dur": 4.4,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Ela encontrou o diário secreto",
+      false
+     ]
+    ],
+    [
+     [
+      "da mulher dele.",
+      false
+     ]
+    ]
+   ],
+   "type": 1.6,
+   "focus": 0.8
+  },
+  {
+   "kind": "cover",
+   "cover": "verity",
+   "dur": 3.6,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Devia ter parado",
+      false
+     ]
+    ],
+    [
+     [
+      "na primeira página.",
+      false
+     ]
+    ]
+   ],
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 4,
+   "bg_blur": 12,
+   "align": "left",
+   "text_y": 320
+  },
+  {
+   "kind": "cover",
+   "cover": "verity",
+   "dur": 3.6,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Lowen é escritora",
+      false
+     ]
+    ],
+    [
+     [
+      "e está quase falida.",
+      false
+     ]
+    ]
+   ],
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 12,
+   "bg_blur": 12,
+   "align": "right"
+  },
+  {
+   "kind": "cover",
+   "cover": "verity",
+   "dur": 4.2,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Jeremy contrata-a para acabar",
+      false
+     ]
+    ],
+    [
+     [
+      "os livros da mulher, Verity.",
+      false
+     ]
+    ]
+   ],
+   "text_y": 320
+  },
+  {
+   "kind": "cover",
+   "cover": "verity",
+   "dur": 4.0,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Verity já não pode escrever.",
+      false
+     ]
+    ],
+    [
+     [
+      "Um acidente mudou tudo.",
+      false
+     ]
+    ]
+   ],
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 20,
+   "bg_blur": 12,
+   "align": "left"
+  },
+  {
+   "kind": "cover",
+   "cover": "verity",
+   "dur": 4.4,
+   "size": 52,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "No escritório dela, Lowen encontra",
+      false
+     ]
+    ],
+    [
+     [
+      "uma autobiografia escondida.",
+      false
+     ]
+    ]
+   ],
+   "text_y": 330
+  },
+  {
+   "kind": "cover",
+   "cover": "verity",
+   "dur": 4.0,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Página a página,",
+      false
+     ]
+    ],
+    [
+     [
+      "confissões que gelam o sangue.",
+      false
+     ]
+    ]
+   ],
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 28,
+   "bg_blur": 12,
+   "align": "right"
+  },
+  {
+   "kind": "cover",
+   "cover": "verity",
+   "dur": 4.2,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "E o final vai pô-lo",
+      false
+     ]
+    ],
+    [
+     [
+      "a duvidar de tudo o que leu.",
+      false
+     ]
+    ]
+   ],
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 36,
+   "bg_blur": 12
+  },
+  {
+   "kind": "outro",
+   "dur": 3.8,
+   "sub": "Leria o diário? Sim ou não?"
+  }
+ ]
+}

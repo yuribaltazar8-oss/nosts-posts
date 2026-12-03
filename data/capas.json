@@ -271,5 +271,18 @@
    413,
    1067
   ]
+ },
+ "verity": {
+  "photo": "fotos/livros/verity_anuncio.jpg",
+  "quad": [
+   388,
+   252,
+   856,
+   193,
+   1040,
+   938,
+   535,
+   1063
+  ]
  }
 }
