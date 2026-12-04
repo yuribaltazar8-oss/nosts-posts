@@ -25,13 +25,14 @@ FD = os.path.join(R, "engine", "fonts")
 W, H, FPS = 1080, 1920, 30
 PAPER = (250, 247, 240)
 INK = (16, 22, 44)
-BLUE = (22, 52, 120)      # caneta azul Nostos
-RED = (186, 52, 44)       # caneta vermelha
+BLUE = (12, 24, 64)       # caneta azul muito escuro
+RED = (12, 24, 64)        # (sem vermelho/laranja – Yuri 04/12) caneta azul muito escura
 MARK = (247, 222, 92)     # marcador amarelo
-GREY = (120, 118, 112)
+GREY = (70, 72, 80)
 TB = lambda s: ImageFont.truetype(os.path.join(FD, "CourierPrime-Bold.ttf"), s)
 TR = lambda s: ImageFont.truetype(os.path.join(FD, "CourierPrime-Regular.ttf"), s)
 CPS = 17
+WPS = 3.2   # palavras/s no modo "words"
 M = 96
 
 
@@ -140,9 +141,16 @@ def note_frame(sc, t, clicks, t0):
         d.text((M, top), sc["kicker"], font=TB(96), fill=RED + (int(255 * a),))
     y0 = top + kick_h
     start = sc.get("type_start", 0.25)
+    words_mode = sc.get("reveal", "type") == "words"
     n = int(max(0, t - start) * CPS)
     shown = 0; boxes = {}
     for i, (w, x, y, tw) in enumerate(words):
+        if words_mode:
+            a = ease((t - start - i / WPS) / 0.18)
+            if a > 0:
+                d.text((M + x, y0 + y + int(8 * (1 - a))), w, font=f, fill=INK + (int(255 * a),))
+            boxes.setdefault(w, []).append((M + x, y0 + y + size * 0.08, M + x + tw, y0 + y + size * 0.98))
+            continue
         k = max(0, min(len(w), n - shown)); shown += len(w) + 1
         if k:
             d.text((M + x, y0 + y), w[:k], font=f, fill=INK)
@@ -150,9 +158,9 @@ def note_frame(sc, t, clicks, t0):
         if 0 < k < len(w) or (k == len(w) and n - shown == -1):
             pass
     total_chars = sum(len(w) + 1 for w, *_ in words)
-    t_typed = start + total_chars / CPS
+    t_typed = start + (len(words) / WPS + 0.2 if words_mode else total_chars / CPS)
     # cursor
-    if t < t_typed + 0.6 and int(t * 2.4) % 2 == 0:
+    if not words_mode and t < t_typed + 0.6 and int(t * 2.4) % 2 == 0:
         shown = 0; cx, cy = M, y0
         for (w, x, y, tw) in words:
             if n <= shown + len(w):
@@ -177,8 +185,7 @@ def note_frame(sc, t, clicks, t0):
             for bx in boxes.get(w, [])[:1]:
                 draw_mark(under, over, mk["type"], bx, p, hash(w) % 1000 + j, tuple(mk["color"]) if mk.get("color") else None)
     img.alpha_composite(under); img.alpha_composite(txt); img.alpha_composite(over)
-    # cliques (registar 1x por carácter)
-    return img.convert("RGB"), start, total_chars
+    return img.convert("RGB"), start, (0 if words_mode else total_chars)
 
 
 def type_white(img, text, t, start, y, size=84, shadow=True, align="center"):
@@ -208,9 +215,12 @@ def photo_frame(sc, t, src_img):
         bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H))
         img = ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(28))).enhance(0.7)
         fw = int(W * 0.86 * z); fh = int(fw * src_img.height / src_img.width)
-        if fh > H * 0.62 * z: fh = int(H * 0.62 * z); fw = int(fh * src_img.width / src_img.height)
+        if fh > H * 0.54 * z: fh = int(H * 0.54 * z); fw = int(fh * src_img.width / src_img.height)
         fg = src_img.resize((fw, fh))
-        img.paste(fg, ((W - fw) // 2, int(H * 0.36) + (int(H * 0.62) - fh) // 2))
+        cx, cy = (W - fw) // 2, int(H * 0.6) - fh // 2
+        shd = Image.new("L", (W, H), 0); ImageDraw.Draw(shd).rectangle((cx + 12, cy + 22, cx + fw + 12, cy + fh + 22), fill=120)
+        img = Image.composite(Image.new("RGB", (W, H)), img, shd.filter(ImageFilter.GaussianBlur(24)))
+        img.paste(fg, (cx, cy))
         n = type_white(img, sc.get("hook", ""), t, sc.get("type_start", -0.5), sc.get("hook_y", 200), sc.get("hook_size", 76))
         return img, 0.0, n
     z = 1.0 + 0.07 * t / dur
@@ -252,7 +262,7 @@ def cover_frame(sc, t):
         a = ease((t - 0.5 - n / CPS - 0.2) / 0.5)
         td.text((W // 2, yb + 120), sc.get("cta", "Leia. Regresse a si."), font=TB(60), fill=BLUE + (int(255 * a),), anchor="mm")
         if sc.get("question"):
-            td.text((W // 2, yb + 220), sc["question"], font=TR(48), fill=RED + (int(255 * a),), anchor="mm")
+            td.text((W // 2, yb + 220), sc["question"], font=TR(48), fill=INK + (int(255 * a),), anchor="mm")
     img.alpha_composite(tx)
     return img.convert("RGB"), 0.5, n
 
@@ -291,6 +301,8 @@ def main(path):
         if sc["kind"] == "photo":
             src = Image.open(os.path.join(R, sc["src"])).convert("RGB")
             if sc.get("crop"): src = src.crop(tuple(sc["crop"]))
+        if sc.get("cover_png"):
+            src = Image.open(os.path.join(R, "fotos/livros/capas", sc["cover_png"] + ".png")).convert("RGB")
             src = ImageEnhance.Contrast(src).enhance(1.05)
         frames_dir = None
         if sc["kind"] == "clip":
@@ -332,21 +344,28 @@ def main(path):
                 mark_times.append(T0 + t_typed + 0.15 + j * 0.55)
         T0 += dur
     p.stdin.close(); p.wait()
-    # ---- áudio: música + cliques subtis + traço de caneta
+    # ---- áudio: música + (opcional) teclado REAL gravado (sons/sfx/teclado*.m4a) só durante a digitação.
+    # Nada de cliques sintéticos nem "whoosh"/vento (Yuri 04/12: "parece cera… som não bate").
+    import wave
     sr = 44100; N = int(T0 * sr) + sr
     fx = np.zeros(N)
-    bank = click_bank(sr); rnd = random.Random(3)
-    for i, tc in enumerate(click_times):
-        if rnd.random() < 0.12: continue  # espaços/irregularidade
-        c = bank[rnd.randrange(len(bank))] * rnd.uniform(0.10, 0.18)
-        a = int(tc * sr); fx[a:a + len(c)] += c[: max(0, N - a)]
-    nrnd = np.random.default_rng(11)
-    for tm in mark_times:  # risco de caneta/marcador muito baixo
-        n = int(0.5 * sr); t = np.arange(n) / sr
-        s = nrnd.normal(0, 1, n) * np.sin(np.pi * t / 0.5) * 0.035
-        s = np.convolve(s, np.ones(6) / 6, mode="same")
-        a = int(tm * sr); fx[a:a + n] += s[: max(0, N - a)]
-    import wave
+    kb = spec.get("typing_sound")
+    if kb and os.path.exists(os.path.join(R, kb)) and click_times:
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", os.path.join(R, kb), "-f", "s16le", "-ac", "1",
+                              "-ar", str(sr), "-"], capture_output=True, check=True).stdout
+        kbs = np.frombuffer(raw, np.int16).astype(np.float32) / 32768 * spec.get("typing_vol", 0.6)
+        # janelas contínuas de digitação
+        wins = []; ct = sorted(click_times); s0 = ct[0]; prev = ct[0]
+        for tc in ct[1:]:
+            if tc - prev > 0.3: wins.append((s0, prev + 0.08)); s0 = tc
+            prev = tc
+        wins.append((s0, prev + 0.08))
+        off = 0
+        for (ws, we) in wins:
+            n = int((we - ws) * sr); seg = np.resize(kbs[off:], n) if len(kbs) > off else np.resize(kbs, n)
+            fade = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.03 * sr)); seg = seg * fade
+            a0 = int(ws * sr); fx[a0:a0 + n] += seg[: max(0, N - a0)]
+            off = (off + n) % max(1, len(kbs) - sr)
     fxw = os.path.join(out, name + "_fx.wav")
     with wave.open(fxw, "wb") as wv:
         wv.setnchannels(1); wv.setsampwidth(2); wv.setframerate(sr)

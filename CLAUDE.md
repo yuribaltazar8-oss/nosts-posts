@@ -96,6 +96,12 @@ marcar, sublinhar, como se estivesse a sublinhar o livro. Limpos, minimalistas, 
 - Som: música instrumental de `sons/` por baixo (volume 0.5) – variar sempre; quando o Yuri mandar instrumentais novos,
   usá-los primeiro. Efeitos (teclado/caneta) sempre discretos.
 - Alternar com o estilo Sextante (`engine/sextante.py`) – nunca 2 reels explicativos seguidos.
+- **Cores (Yuri 04/12): só preto, amarelo/dourado, azul muito escuro e branco/creme. NUNCA laranja nem vermelho**
+  (nem em canetas, números, círculos ou perguntas) – vale para TODOS os posts.
+- Texto nem sempre a escrever-se: alternar `"reveal": "type"` e `"reveal": "words"` (palavras a aparecer suaves).
+- Som de digitação: só teclado de computador REAL gravado (`"typing_sound": "sons/sfx/teclado.m4a"`, se existir).
+  Nada de cliques sintéticos, "whoosh"/vento ou efeitos de transição.
+- Livro na abertura: capa limpa e inteira, centrada (`"cover_png": "<slug>"`), nunca recorte com bordas cortadas.
 
 ## Atualidade SEMPRE (Yuri, 04/12/2026: "preste atenção sempre nas informações da atualidade, mundiais, nacionais")
 Em todos os slots de feed, antes de escolher o tema, fazer 1–2 pesquisas rápidas das notícias das últimas 24–48 h
