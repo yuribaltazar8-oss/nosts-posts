@@ -84,7 +84,7 @@ apareceram mais de 50 vezes. A partir de agora, em TODOS os slots (reels, carros
 - Capa escura/preta com foto só quando o tema pede (homenagem, notícia forte); no resto, a capa também é em papel.
 - Continua a valer: hook na 1.ª imagem, uma ideia por imagem, letra grande, CTA e livro só no fim.
 
-## Reels EXPLICATIVOS minimalistas (Yuri, 04/12/2026) – novo formato, ~1 em cada 3 reels
+## Reels EXPLICATIVOS minimalistas (Yuri, 04/12/2026) – formato PRINCIPAL dos reels: pelo menos 1 por dia
 "Ao explicar o que o livro fala… fundo branco, escrevendo, som de digitação, hooks básicos, partes a circundar,
 marcar, sublinhar, como se estivesse a sublinhar o livro. Limpos, minimalistas, nada que pareça IA."
 - **Motor: `engine/explica.py`** (ver cabeçalho). Exemplo aprovado para mostrar: `posts/demo/explica_essencialismo.json`.
@@ -102,6 +102,10 @@ marcar, sublinhar, como se estivesse a sublinhar o livro. Limpos, minimalistas, 
 - Som de digitação: só teclado de computador REAL gravado (`"typing_sound": "sons/sfx/teclado.m4a"`, se existir).
   Nada de cliques sintéticos, "whoosh"/vento ou efeitos de transição.
 - Livro na abertura: capa limpa e inteira, centrada (`"cover_png": "<slug>"`), nunca recorte com bordas cortadas.
+- **Cada vez mais aprofundados** (Yuri 04/12): além de "3 lições", variar com "o que o livro explica sobre X",
+  "5 ideias de…", contexto do autor (1 facto confirmado), exemplo da vida em Moçambique para cada ideia.
+- **Página de livro (foto/vídeo de uma página aberta) = SÓ SOM, sem texto por cima** (Yuri 04/12: "os textos
+  atrapalham a leitura"). O texto vai na legenda.
 - **v2 aprovada para seguir (Yuri 04/12): `posts/demo/explica_essencialismo_v2.json`** – formato "3 lições de <livro>",
   `"font": "montserrat"` (letra parecida com a da Sextante), `"loop": true` (o fim dissolve-se no 1.º frame e a música
   cruza sem costura: a pessoa não percebe que o vídeo recomeçou), som enviado pelo Yuri.
