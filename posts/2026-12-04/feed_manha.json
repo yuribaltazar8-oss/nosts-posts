@@ -1,0 +1,254 @@
+{
+ "out": "posts/2026-12-04/feed_manha.mp4",
+ "audio": "sons/som_09_mente_descanso.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "sfx": "sons/sfx/whoosh.m4a",
+ "scenes": [
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/essencialismo_anuncio.jpg",
+   "crop": [
+    390,
+    220,
+    1010,
+    1130
+   ],
+   "dur": 4.4,
+   "type": 1.3,
+   "size": 66,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Não é insónia.",
+      false
+     ]
+    ],
+    [
+     [
+      "É o ",
+      false
+     ],
+     [
+      "telemóvel",
+      true
+     ],
+     [
+      " na cama.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/colleen-hoover-5-livros.mp4",
+   "start": 1,
+   "dur": 4.6,
+   "align": "left",
+   "text_y": 330,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Harvard testou: ler num ecrã",
+      false
+     ]
+    ],
+    [
+     [
+      "antes de dormir ou ler em ",
+      false
+     ],
+     [
+      "papel.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/colleen-hoover-5-livros.mp4",
+   "start": 6,
+   "dur": 4.0,
+   "boxed": true,
+   "text_y": 330,
+   "lines": [
+    [
+     [
+      "Com o ecrã, demoraram",
+      false
+     ]
+    ],
+    [
+     [
+      "mais a ",
+      false
+     ],
+     [
+      "adormecer.",
+      true
+     ]
+    ]
+   ],
+   "align": "right"
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/essencialismo_anuncio.jpg",
+   "crop": [
+    420,
+    300,
+    980,
+    1060
+   ],
+   "dur": 4.2,
+   "align": "right",
+   "text_y": 250,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Menos melatonina,",
+      false
+     ]
+    ],
+    [
+     [
+      "a hormona do ",
+      false
+     ],
+     [
+      "sono.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/essencialismo_anuncio.jpg",
+   "crop": [
+    390,
+    220,
+    1010,
+    1130
+   ],
+   "dur": 4.2,
+   "boxed": true,
+   "text_y": 250,
+   "lines": [
+    [
+     [
+      "E na manhã seguinte?",
+      false
+     ]
+    ],
+    [
+     [
+      "Mais ",
+      false
+     ],
+     [
+      "cansados.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/colleen-hoover-5-livros.mp4",
+   "start": 10,
+   "dur": 4.4,
+   "align": "center",
+   "text_y": 330,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "10 páginas por noite.",
+      false
+     ]
+    ],
+    [
+     [
+      "12 livros",
+      true
+     ],
+     [
+      " por ano.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/essencialismo_anuncio.jpg",
+   "crop": [
+    390,
+    220,
+    1010,
+    1130
+   ],
+   "dur": 4.6,
+   "boxed": true,
+   "text_y": 250,
+   "lines": [
+    [
+     [
+      "Essencialismo tem um",
+      false
+     ]
+    ],
+    [
+     [
+      "capítulo só sobre o ",
+      false
+     ],
+     [
+      "sono.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/essencialismo_anuncio.jpg",
+   "crop": [
+    420,
+    300,
+    980,
+    1060
+   ],
+   "dur": 4.2,
+   "boxed": true,
+   "text_y": 250,
+   "lines": [
+    [
+     [
+      "Proteja o que mais vale:",
+      false
+     ]
+    ],
+    [
+     [
+      "você.",
+      true
+     ]
+    ]
+   ],
+   "align": "left"
+  },
+  {
+   "kind": "outro",
+   "dur": 3.6,
+   "sub": "Telemóvel ou livro na cama?"
+  }
+ ]
+}
