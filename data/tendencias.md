@@ -54,6 +54,12 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 | "Opinião impopular de um clássico" + pergunta Sim ou não? (gera comentários de 1 palavra) | Ideia de um clássico que choca à primeira e convence no fim | 03/12 feed_manha (Adam Smith – padeiro) |
 | Retrospectiva do ano (Wrapped de música em Dezembro) → "retrospectiva de leitura" em perguntas | "Toda a gente mostra o que ouviu. Quase ninguém mostra o que leu." – 5 perguntas, comentário com o número | 03/12 feed_tarde (A Revolução dos Bichos) |
 
+## 04/12/2026 (pesquisa rápida: Later, SocialBee, SocialPilot, Marketeer/Estante Virtual BookTok – sem trend nova forte)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| "Uma vez por dia / por ano" (pequeno hábito → grande número) | "10 páginas por noite. 12 livros por ano." | 04/12 feed_manha (Essencialismo – telemóvel na cama) |
+| Ecrã vs papel / detox digital antes de dormir (conversa de fim de ano) | "Não é insónia. É o telemóvel na cama." + estudo real | 04/12 feed_manha |
+
 ## Procurar todos os dias (slot feed_manha, 2–3 pesquisas rápidas) e ao domingo (revisão completa)
 - Instagram/TikTok: "instagram reels trends this week", "virlo trending tiktok this week", "socialbee instagram trends".
 - Livros: "booktok trend", "livros virais tiktok instagram", notícias de livros/autores/filmes da semana.

@@ -30,6 +30,10 @@ Actualizado 03/12 (qui). Ontem (02/12) – alcance continua baixo nos reels (140
 Melhores dos últimos 7 dias: Housel 28/11 (23,3) · Epicteto 30/11 (19,5) · Brené Brown 28/11 (19,1) – todos "1 livro, N lições" sobre um livro com autor forte. → Hoje: copiar "1 livro, 3 lições" com clássico (Adam Smith) e gancho concreto do dia a dia; cortar ganchos de família/Dezembro repetidos.
 Hoje (03/12): reel B mão "O padeiro do bairro não acorda às 4h por amor a si." – A Riqueza das Nações, som_06.
 
+Actualizado 04/12 (sex). Ontem (03/12) – PIOR DIA DA QUINZENA em alcance: reel 06:58 Adam Smith "O padeiro do bairro…" = 2,5 (alcance 200; 1 guardado; skip 70%) · trial 13:33 Verity "diário secreto" = 0 (alcance 70; skip 82% – PIOR) · carrossel 19:52 retrospectiva de leitura (escuro) = 35,6 (só 73 de alcance em ~11 h, mas 4 partilhas e 1 guardado – MELHOR de ontem em proporção).
+Leitura: os reels feitos com os mesmos 3 vídeos estão a perder distribuição (alcance dos reels caiu de ~600–1 900 em 22–25/11 para 70–300 desde 29/11). O carrossel de perguntas para comentar/enviar teve a melhor taxa de partilha. → Hoje: reel sem os 3 vídeos gastos (foto do livro + vídeo real Colleen ainda não usado), gancho de dor do dia a dia (telemóvel na cama) + estudo real; à noite, repetir o carrossel de perguntas (partilhável) em vez de mais um reel.
+Hoje (04/12): reel B mão "Não é insónia. É o telemóvel na cama." – estudo PNAS (ecrã vs papel antes de dormir) + Essencialismo (capítulo sobre o sono), som_09.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.
