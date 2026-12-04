@@ -84,6 +84,24 @@ apareceram mais de 50 vezes. A partir de agora, em TODOS os slots (reels, carros
 - Capa escura/preta com foto só quando o tema pede (homenagem, notícia forte); no resto, a capa também é em papel.
 - Continua a valer: hook na 1.ª imagem, uma ideia por imagem, letra grande, CTA e livro só no fim.
 
+## Reels EXPLICATIVOS minimalistas (Yuri, 04/12/2026) – novo formato, ~1 em cada 3 reels
+"Ao explicar o que o livro fala… fundo branco, escrevendo, som de digitação, hooks básicos, partes a circundar,
+marcar, sublinhar, como se estivesse a sublinhar o livro. Limpos, minimalistas, nada que pareça IA."
+- **Motor: `engine/explica.py`** (ver cabeçalho). Exemplo aprovado para mostrar: `posts/demo/explica_essencialismo.json`.
+- Estrutura: 1) imagem REAL do livro (`photo` com `fit: contain` + recorte de `recortes.json`, ou `clip` de `fotos/videos/`)
+  com gancho curto a escrever-se em cima; 2) 3–5 páginas `note` (papel quase branco, letra de máquina lisa a
+  escrever-se com cliques de teclado baixinhos), cada uma com UMA ideia do livro numerada e 1–2 anotações à mão
+  (`underline`, `double`, `highlight`, `circle`, `box`); 3) `cover` com a capa, "Leia. Regresse a si." e a pergunta.
+- Ideias do livro confirmadas em ≥ 2 fontes; escritas com palavras nossas (autores modernos).
+- Som: música instrumental de `sons/` por baixo (volume 0.5) – variar sempre; quando o Yuri mandar instrumentais novos,
+  usá-los primeiro. Efeitos (teclado/caneta) sempre discretos.
+- Alternar com o estilo Sextante (`engine/sextante.py`) – nunca 2 reels explicativos seguidos.
+
+## Atualidade SEMPRE (Yuri, 04/12/2026: "preste atenção sempre nas informações da atualidade, mundiais, nacionais")
+Em todos os slots de feed, antes de escolher o tema, fazer 1–2 pesquisas rápidas das notícias das últimas 24–48 h
+(Moçambique + mundo + livros/autores). Se houver um assunto forte e seguro (ver regras da "Pesquisa de atualidade"),
+ligá-lo ao livro do post ou fazer um post dedicado (ex.: homenagem a Warren Buffett, 02/12). Registar a fonte no log.
+
 ## Voz: formal (pedido do Yuri, 18/11/2026)
 - Escrever **sempre de forma formal, na 3.ª pessoa / "você"**: "Recebe no dia 25…", "A maioria das pessoas…",
   "Quem lê…", "Você já reparou…". Português cuidado, sem gíria.

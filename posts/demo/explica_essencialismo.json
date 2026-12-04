@@ -1,0 +1,10 @@
+{"out":"posts/demo","name":"explica_essencialismo","music":"sons/som_06_11_livros.m4a","music_vol":0.5,
+"scenes":[
+{"kind":"photo","fit":"contain","src":"fotos/livros/essencialismo_anuncio.jpg","crop":[390,220,1010,1130],"dur":4.2,"hook":"Você diz sim a tudo.\nNo fim, nada sai bem feito.","hook_size":66},
+{"kind":"note","kicker":"1.","text":"Menos, porém melhor.","sub":"É a ideia central do livro.","marks":[{"words":["Menos,"],"type":"underline"},{"words":["melhor."],"type":"highlight"}]},
+{"kind":"note","kicker":"2.","text":"Cada sim é um não a outra coisa.","marks":[{"words":["sim"],"type":"underline"},{"words":["não"],"type":"circle"}]},
+{"kind":"note","kicker":"3.","text":"Se não for um sim claro, é um não.","marks":[{"words":["claro,"],"type":"highlight"},{"words":["não."],"type":"box"}]},
+{"kind":"note","kicker":"4.","text":"Dormir não é preguiça. É proteger o seu maior bem: você.","size":86,"marks":[{"words":["Dormir"],"type":"underline"},{"words":["você."],"type":"circle"}]},
+{"kind":"note","text":"Se você não escolher as suas prioridades, outra pessoa escolhe por si.","size":86,"marks":[{"words":["outra","pessoa"],"type":"highlight"}]},
+{"kind":"cover","slug":"essencialismo","dur":5,"title":"Essencialismo","author":"Greg McKeown","cta":"Leia. Regresse a si.","question":"Qual precisa mais: 1, 2, 3 ou 4?"}
+]}
