@@ -63,6 +63,8 @@ apareceram mais de 50 vezes. A partir de agora, em TODOS os slots (reels, carros
   (`engine/escuro.py`, `render.py`), foto do anúncio, cartão com frase, vídeo real – nunca o mesmo tipo de abertura em
   2 posts seguidos.
 - Stories também variam: pergunta, A ou B, frase, capa em destaque, bastidor, contagem – nunca o mesmo fundo/vídeo 2 dias seguidos.
+- Vídeos/fotos novos (04/12): `fotos/videos/cicatrizes-pagina-aberta.mp4` (página de "Somente Quem Carrega Cicatrizes"),
+  `fotos/a-unica-coisa-cafe-multitarefas.jpg` (A Única Coisa aberto no cap. 5 "multitarefas", com café) – usar primeiro.
 - Quando a quota de vídeos acabar, usar outros formatos e, no aviso da manhã, pedir ao Yuri vídeos novos (livros a
   folhear, estante, entregas, leitores, mercadoria nova).
 - **Imagens da internet** (Yuri, 03/12: "por vezes baixar imagens relacionadas"): permitido **às vezes (máx. 2 por semana)**
@@ -70,6 +72,17 @@ apareceram mais de 50 vezes. A partir de agora, em TODOS os slots (reels, carros
   livre) – indicar a fonte no log. Fotos de figuras públicas em notícias (ex.: homenagem a Warren Buffett) só quando o
   Yuri pedir. Nunca imagens geradas por IA, logótipos de marcas ou capas descarregadas. Se o download for recusado pela
   rede, não contornar: usar material próprio.
+
+## Carrosséis: tom de PAPEL DE LIVRO (Yuri, 04/12/2026 – aprovado no carrossel do Warren Buffett)
+"Ao invés de preto, essa tonalidade é melhor… cor de livro ou meio creme. Por vezes parecer o próprio livro."
+- **Os carrosséis do feed_tarde usam por defeito `engine/escuro.py` com `"light": true`**: fundo creme de papel
+  (#F6EFE0), letra de máquina de escrever **lisa** (Courier Prime Bold – nunca a Special Elite "gasta"), em azul quase
+  preto, com 1–3 palavras sublinhadas a marcador dourado (`**palavra**`). Sem pílulas, botões nem rodapés; só
+  "Nostos Livraria" discreto em baixo.
+- **Às vezes (≈ 1 em cada 3 carrosséis) "parecer o próprio livro"**: `"book_page": true` em cada imagem (grão de papel,
+  sombra da lombada, cabeçalho corrido `"running"` e número de página `"page_no"`).
+- Capa escura/preta com foto só quando o tema pede (homenagem, notícia forte); no resto, a capa também é em papel.
+- Continua a valer: hook na 1.ª imagem, uma ideia por imagem, letra grande, CTA e livro só no fim.
 
 ## Voz: formal (pedido do Yuri, 18/11/2026)
 - Escrever **sempre de forma formal, na 3.ª pessoa / "você"**: "Recebe no dia 25…", "A maioria das pessoas…",

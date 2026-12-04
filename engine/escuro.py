@@ -203,7 +203,9 @@ def main(path):
 PAPER = (246, 239, 224)
 INK = (14, 20, 42)
 MARK = (214, 178, 96)
-TYPE = lambda s: F("SpecialElite-Regular.ttf", s)
+# Letra de máquina LISA (Yuri 02/12: a Special Elite parecia "falhada"); Special Elite só se o spec pedir "worn": true
+TYPE = lambda s: F("CourierPrime-Bold.ttf", s)
+TYPE_R = lambda s: F("CourierPrime-Regular.ttf", s)
 
 
 def typed(d, text, y, size, lh_k=1.32, width=W - 2 * M, under=None):
@@ -235,6 +237,27 @@ def ImageChops_offset(im, dy):
     out = Image.new("RGBA", im.size, (0, 0, 0, 0)); out.paste(im, (0, dy)); return out
 
 
+def book_page(img, s, n):
+    """Aspecto de página de livro: grão subtil, sombra da lombada, cabeçalho corrido e nº de página."""
+    import random
+    rnd = random.Random(n)
+    g = Image.effect_noise((W // 2, H // 2), 9).resize((W, H)).convert("L")
+    grain = Image.merge("RGBA", (g, g, g, Image.new("L", (W, H), 10)))
+    img.alpha_composite(grain)
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(sh)
+    left = n % 2 == 0  # páginas pares: lombada à direita
+    for i in range(70):
+        a = int(40 * (1 - i / 70) ** 2)
+        x = W - 1 - i if left else i
+        sd.line((x, 0, x, H), fill=(60, 45, 20, a))
+    img.alpha_composite(sh)
+    d = ImageDraw.Draw(img)
+    head = s.get("running", "")
+    if head:
+        d.text((W // 2, 92), head.upper(), font=TYPE_R(26), fill=(110, 104, 92), anchor="mm")
+    d.text((W // 2, H - 80), str(s.get("page_no", 100 + n)), font=TYPE_R(30), fill=(110, 104, 92), anchor="mm")
+
+
 def light_slide(s, n, total):
     img = Image.new("RGBA", (W, H), PAPER + (255,))
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
@@ -259,10 +282,12 @@ def light_slide(s, n, total):
         dy = (H - 60 - (bb[3] - bb[1])) // 2 - bb[1]
         lay = ImageChops_offset(lay, dy); tmp = ImageChops_offset(tmp, dy)
     img.alpha_composite(lay); img.alpha_composite(tmp)
-    # marca discreta
-    w = Image.new("RGBA", (W, H), (0, 0, 0, 0)); wd = ImageDraw.Draw(w)
-    wd.text((W // 2, H - 70), "Nostos Livraria", font=TYPE(28), fill=INK + (70,), anchor="mm")
-    img.alpha_composite(w)
+    if s.get("book_page"):
+        book_page(img, s, n)
+    else:
+        w = Image.new("RGBA", (W, H), (0, 0, 0, 0)); wd = ImageDraw.Draw(w)
+        wd.text((W // 2, H - 70), "Nostos Livraria", font=TYPE_R(28), fill=INK + (70,), anchor="mm")
+        img.alpha_composite(w)
     return img
 
 
