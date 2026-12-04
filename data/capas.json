@@ -284,5 +284,18 @@
    535,
    1063
   ]
+ },
+ "somente-quem-carrega-cicatrizes": {
+  "photo": "fotos/livros/somente-quem-carrega-cicatrizes-capa_anuncio.jpg",
+  "quad": [
+   347,
+   67,
+   1082,
+   65,
+   1098,
+   1180,
+   347,
+   1180
+  ]
  }
 }
