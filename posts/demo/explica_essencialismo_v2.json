@@ -1,0 +1,9 @@
+{"out":"posts/demo","name":"explica_essencialismo_v2","music":"sons/som_10_slowed_version.m4a","music_start":2,"music_vol":0.85,"font":"montserrat","loop":true,
+"scenes":[
+{"kind":"photo","fit":"contain","cover_png":"essencialismo","src":"fotos/livros/essencialismo_anuncio.jpg","dur":4.6,"reveal":"words","type_start":0.05,"hook":"Se anda sempre ocupado e nada avança, estas 3 lições são para si.","hook_size":70,"hook_y":190},
+{"kind":"note","reveal":"type","size":100,"text":"3 lições de Essencialismo, de Greg McKeown","marks":[{"words":["3"],"type":"circle"},{"words":["Essencialismo,"],"type":"underline"}]},
+{"kind":"note","reveal":"words","kicker":"Lição 1","text":"Faça menos coisas, e faça-as bem.","marks":[{"words":["menos"],"type":"underline"},{"words":["bem."],"type":"highlight"}]},
+{"kind":"note","reveal":"type","kicker":"Lição 2","size":84,"text":"Cada vez que diz sim a um pedido, está a dizer não a outra coisa. Escolha com cuidado.","marks":[{"words":["sim"],"type":"underline"},{"words":["não"],"type":"circle"}]},
+{"kind":"note","reveal":"words","kicker":"Lição 3","text":"Se a resposta não for um sim claro, então é não.","marks":[{"words":["claro,"],"type":"highlight"},{"words":["não."],"type":"box"}]},
+{"kind":"cover","slug":"essencialismo","dur":5,"title":"Essencialismo","author":"Greg McKeown","cta":"Leia. Regresse a si.","question":"Qual destas lhe faz mais falta? 1, 2 ou 3?"}
+]}

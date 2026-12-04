@@ -29,8 +29,17 @@ BLUE = (12, 24, 64)       # caneta azul muito escuro
 RED = (12, 24, 64)        # (sem vermelho/laranja – Yuri 04/12) caneta azul muito escura
 MARK = (247, 222, 92)     # marcador amarelo
 GREY = (70, 72, 80)
-TB = lambda s: ImageFont.truetype(os.path.join(FD, "CourierPrime-Bold.ttf"), s)
-TR = lambda s: ImageFont.truetype(os.path.join(FD, "CourierPrime-Regular.ttf"), s)
+_FONT = {"name": "courier"}
+from functools import lru_cache
+@lru_cache(maxsize=64)
+def _mont(size, var):
+    f = ImageFont.truetype(os.path.join(FD, "Montserrat-VF.ttf"), size); f.set_variation_by_name(var); return f
+def TB(s):
+    if _FONT["name"] == "montserrat": return _mont(s, "Bold")
+    return ImageFont.truetype(os.path.join(FD, "CourierPrime-Bold.ttf"), s)
+def TR(s):
+    if _FONT["name"] == "montserrat": return _mont(s, "Medium")
+    return ImageFont.truetype(os.path.join(FD, "CourierPrime-Regular.ttf"), s)
 CPS = 17
 WPS = 3.2   # palavras/s no modo "words"
 M = 96
@@ -138,7 +147,7 @@ def note_frame(sc, t, clicks, t0):
     # kicker (número à mão)
     if sc.get("kicker"):
         a = ease((t - 0.05) / 0.3)
-        d.text((M, top), sc["kicker"], font=TB(96), fill=RED + (int(255 * a),))
+        d.text((M, top), sc["kicker"], font=TB(sc.get("kicker_size", 64)), fill=RED + (int(255 * a),))
     y0 = top + kick_h
     start = sc.get("type_start", 0.25)
     words_mode = sc.get("reveal", "type") == "words"
@@ -188,9 +197,21 @@ def note_frame(sc, t, clicks, t0):
     return img.convert("RGB"), start, (0 if words_mode else total_chars)
 
 
-def type_white(img, text, t, start, y, size=84, shadow=True, align="center"):
+def type_white(img, text, t, start, y, size=84, shadow=True, align="center", mode="type"):
     d = ImageDraw.Draw(img); f = TB(size)
     words, th = layout(d, text, f, W - 2 * M)
+    if mode == "words":
+        rows = {}
+        for (w, x, yy, tw) in words: rows[yy] = max(rows.get(yy, 0), x + tw)
+        lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+        for i, (w, x, yy, tw) in enumerate(words):
+            a = ease((t - start - i / WPS) / 0.18)
+            if a <= 0: continue
+            ox = (W - rows[yy]) / 2 if align == "center" else M
+            ld.text((ox + x + 3, y + yy + 3), w, font=f, fill=(0, 0, 0, int(200 * a)))
+            ld.text((ox + x, y + yy), w, font=f, fill=(255, 255, 255, int(255 * a)))
+        img.paste(lay, (0, 0), lay)
+        return 0
     n = int(max(0, t - start) * CPS); shown = 0
     # largura por linha para centrar
     rows = {}
@@ -221,7 +242,7 @@ def photo_frame(sc, t, src_img):
         shd = Image.new("L", (W, H), 0); ImageDraw.Draw(shd).rectangle((cx + 12, cy + 22, cx + fw + 12, cy + fh + 22), fill=120)
         img = Image.composite(Image.new("RGB", (W, H)), img, shd.filter(ImageFilter.GaussianBlur(24)))
         img.paste(fg, (cx, cy))
-        n = type_white(img, sc.get("hook", ""), t, sc.get("type_start", -0.5), sc.get("hook_y", 200), sc.get("hook_size", 76))
+        n = type_white(img, sc.get("hook", ""), t, sc.get("type_start", -0.5), sc.get("hook_y", 200), sc.get("hook_size", 76), mode=sc.get("reveal", "type"))
         return img, 0.0, n
     z = 1.0 + 0.07 * t / dur
     iw = int(W * z); ih = int(iw * src_img.height / src_img.width)
@@ -285,6 +306,7 @@ def click_bank(sr=44100):
 
 def main(path):
     spec = json.load(open(path))
+    _FONT["name"] = spec.get("font", "courier")
     out = os.path.join(R, spec["out"]); os.makedirs(out, exist_ok=True)
     name = spec["name"]
     vtmp = os.path.join(out, name + "_v.mp4")
@@ -332,6 +354,8 @@ def main(path):
             # fade curto de entrada
             if t < 0.18 and T0 > 0:
                 fr = Image.blend(Image.new("RGB", (W, H), PAPER if sc["kind"] in ("note", "cover") else (0, 0, 0)), fr, t / 0.18)
+            if T0 == 0 and k == 0: first_frame = fr.copy()
+            last_frame = fr
             p.stdin.write(fr.tobytes())
             info = (st, nch)
         st, nch = info
@@ -343,6 +367,12 @@ def main(path):
             for j, mk in enumerate(sc.get("marks", [])):
                 mark_times.append(T0 + t_typed + 0.15 + j * 0.55)
         T0 += dur
+    if spec.get("loop"):
+        # vídeo "infinito": o último frame dissolve-se no 1.º, para o recomeço não se notar
+        LX = spec.get("loop_xfade", 0.6); nx = int(LX * FPS)
+        for k in range(nx):
+            p.stdin.write(Image.blend(last_frame, first_frame, ease((k + 1) / nx)).tobytes())
+        T0 += nx / FPS
     p.stdin.close(); p.wait()
     # ---- áudio: música + (opcional) teclado REAL gravado (sons/sfx/teclado*.m4a) só durante a digitação.
     # Nada de cliques sintéticos nem "whoosh"/vento (Yuri 04/12: "parece cera… som não bate").
@@ -373,11 +403,33 @@ def main(path):
     mus = os.path.join(R, spec["music"])
     final = os.path.join(out, name + ".mp4")
     vol = spec.get("music_vol", 0.55)
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", vtmp, "-stream_loop", "-1", "-ss", str(spec.get("music_start", 0)),
-                    "-i", mus, "-i", fxw, "-filter_complex",
-                    f"[1:a]atrim=0:{T0},afade=t=in:d=0.8,afade=t=out:st={T0-2}:d=2,volume={vol}[m];"
-                    f"[2:a]atrim=0:{T0},volume=1.0[f];[m][f]amix=inputs=2:normalize=0:duration=first[a]",
-                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", final], check=True)
+    ms = spec.get("music_start", 0)
+    if spec.get("loop"):
+        # música: o fim cruza com o que vem ANTES do início, para o loop soar contínuo
+        X = 0.8; ms = max(ms, X)
+        rawm = subprocess.run(["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-ss", str(ms - X), "-t", str(T0 + X),
+                               "-i", mus, "-f", "f32le", "-ac", "2", "-ar", str(sr), "-"], capture_output=True, check=True).stdout
+        m = np.frombuffer(rawm, np.float32).reshape(-1, 2).copy()
+        nX = int(X * sr); body = m[nX:nX + int(T0 * sr)].copy(); pre = m[:nX]
+        if len(body) >= nX:
+            ramp = np.linspace(0, 1, nX)[:, None]
+            body[-nX:] = body[-nX:] * (1 - ramp) + pre * ramp
+        body *= vol
+        fxa = np.resize(fx, len(body))[:, None]
+        mix = np.clip(body + fxa, -1, 1)
+        aw = os.path.join(out, name + "_a.wav")
+        with wave.open(aw, "wb") as wv:
+            wv.setnchannels(2); wv.setsampwidth(2); wv.setframerate(sr)
+            wv.writeframes((mix * 32767).astype(np.int16).tobytes())
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", vtmp, "-i", aw, "-map", "0:v", "-map", "1:a",
+                        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", final], check=True)
+        os.remove(aw)
+    else:
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", vtmp, "-stream_loop", "-1", "-ss", str(ms),
+                        "-i", mus, "-i", fxw, "-filter_complex",
+                        f"[1:a]atrim=0:{T0},afade=t=in:d=0.8,afade=t=out:st={T0-2}:d=2,volume={vol}[m];"
+                        f"[2:a]atrim=0:{T0},volume=1.0[f];[m][f]amix=inputs=2:normalize=0:duration=first[a]",
+                        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", final], check=True)
     os.remove(vtmp); os.remove(fxw)
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", "1.2", "-i", final, "-frames:v", "1", "-q:v", "2",
                     os.path.join(out, name + "_capa.jpg")], check=True)

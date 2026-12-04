@@ -102,6 +102,11 @@ marcar, sublinhar, como se estivesse a sublinhar o livro. Limpos, minimalistas, 
 - Som de digitação: só teclado de computador REAL gravado (`"typing_sound": "sons/sfx/teclado.m4a"`, se existir).
   Nada de cliques sintéticos, "whoosh"/vento ou efeitos de transição.
 - Livro na abertura: capa limpa e inteira, centrada (`"cover_png": "<slug>"`), nunca recorte com bordas cortadas.
+- **v2 aprovada para seguir (Yuri 04/12): `posts/demo/explica_essencialismo_v2.json`** – formato "3 lições de <livro>",
+  `"font": "montserrat"` (letra parecida com a da Sextante), `"loop": true` (o fim dissolve-se no 1.º frame e a música
+  cruza sem costura: a pessoa não percebe que o vídeo recomeçou), som enviado pelo Yuri.
+- **Textos sem "vícios de IA"**: nada de "Não é X. É Y.", travessões dramáticos, listas de três adjectivos, "No fim,…",
+  "A verdade é que…", "E é aqui que…", dois-pontos de revelação. Frases simples, como uma pessoa escreveria.
 
 ## Atualidade SEMPRE (Yuri, 04/12/2026: "preste atenção sempre nas informações da atualidade, mundiais, nacionais")
 Em todos os slots de feed, antes de escolher o tema, fazer 1–2 pesquisas rápidas das notícias das últimas 24–48 h
