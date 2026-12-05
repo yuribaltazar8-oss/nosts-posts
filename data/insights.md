@@ -34,6 +34,10 @@ Actualizado 04/12 (sex). Ontem (03/12) – PIOR DIA DA QUINZENA em alcance: reel
 Leitura: os reels feitos com os mesmos 3 vídeos estão a perder distribuição (alcance dos reels caiu de ~600–1 900 em 22–25/11 para 70–300 desde 29/11). O carrossel de perguntas para comentar/enviar teve a melhor taxa de partilha. → Hoje: reel sem os 3 vídeos gastos (foto do livro + vídeo real Colleen ainda não usado), gancho de dor do dia a dia (telemóvel na cama) + estudo real; à noite, repetir o carrossel de perguntas (partilhável) em vez de mais um reel.
 Hoje (04/12): reel B mão "Não é insónia. É o telemóvel na cama." – estudo PNAS (ecrã vs papel antes de dormir) + Essencialismo (capítulo sobre o sono), som_09.
 
+Actualizado 05/12 (sáb). Ontem (04/12): carrossel 19:52 Noites Brancas em papel de livro "500 contactos… ninguém a quem ligar" = 14,1 (alcance 455 – MAIOR alcance dos últimos 7 dias; 6 partilhas, 3 guardados – MELHOR) · reel extra 15:10 explicativo Essencialismo = 6,5 (138; skip 78%) · reel 13:19 Cicatrizes "Há quem leve a culpa de tudo" = 3,3 (184; skip 69% – PIOR). O reel 06:54 "Não é insónia" (18079935782742377) NÃO aparece no Windsor – confirmar no Instagram se foi publicado.
+Leitura: os carrosséis de perguntas/clássico com emoção em papel ultrapassaram os reels em alcance há 2 noites seguidas (Retrospectiva 21,9 · Noites Brancas 14,1); os reels continuam abaixo de 250 de alcance. → Hoje de manhã: reel "1 livro, N lições numeradas" (fórmula com mais guardados) com livro nunca destacado e sem os vídeos gastos; à noite manter carrossel em papel com perguntas partilháveis.
+Hoje (05/12): reel B mão "A primeira frase deste livro incomoda muita gente." – Uma Vida com Propósitos (Rick Warren), 5 propósitos, som_04.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.
@@ -42,6 +46,7 @@ Hoje (04/12): reel B mão "Não é insónia. É o telemóvel na cama." – estud
 - A evitar confirmado: preço/promoção no reel da manhã; trial de fé; carrossel-anúncio e perfil 3D à noite.
 
 ## Fórmulas vencedoras (copiar e variar)
+- Carrossel em papel de livro (escuro.py light + book_page) com clássico emotivo + pergunta SIM/NÃO + "envie a quem…" – 04/12 Noites Brancas: alcance 455, 6 partilhas, Score 14,1 (melhor carrossel da quinzena).
 - Reel lista "X livros que toda a pessoa deveria ler" com clássicos, 1 frase por livro, modelo B mão, 06:55 – 25/11: Score 34,9, 1 637 alcance, 95 guardados, 19 partilhas (recorde).
 - Humor "Imagine tentar manipular-me enquanto leio…" (som_05) – 24/11: Score 18,9, 1 088 alcance, 33 guardados.
 - Vídeo real do Yuri a mostrar livros (Colleen) – 24/11: skip 52,8% (melhor retenção).

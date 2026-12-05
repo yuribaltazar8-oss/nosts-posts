@@ -60,6 +60,12 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 | "Uma vez por dia / por ano" (pequeno hábito → grande número) | "10 páginas por noite. 12 livros por ano." | 04/12 feed_manha (Essencialismo – telemóvel na cama) |
 | Ecrã vs papel / detox digital antes de dormir (conversa de fim de ano) | "Não é insónia. É o telemóvel na cama." + estudo real | 04/12 feed_manha |
 
+## 05/12/2026 (pesquisa rápida: Later, SocialBee, SocialPilot; notícias de Moçambique = OE2026/política, evitadas – sem trend nova forte)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| "A primeira frase deste livro…" (frase de abertura que choca à primeira) + lista numerada | 1.ª frase famosa + o que o livro propõe + SIM/NÃO | 05/12 feed_manha (Uma Vida com Propósitos) |
+| Mesma ideia noutros livros com 1.ª frase famosa (clássicos em domínio público) | Ex.: Anna Karénina («Todas as famílias felizes…»), Orgulho e Preconceito | |
+
 ## Procurar todos os dias (slot feed_manha, 2–3 pesquisas rápidas) e ao domingo (revisão completa)
 - Instagram/TikTok: "instagram reels trends this week", "virlo trending tiktok this week", "socialbee instagram trends".
 - Livros: "booktok trend", "livros virais tiktok instagram", notícias de livros/autores/filmes da semana.
