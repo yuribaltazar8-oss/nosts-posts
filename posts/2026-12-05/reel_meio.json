@@ -1,0 +1,9 @@
+{"out":"posts/2026-12-05","name":"reel_meio","music":"sons/som_10_slowed_version.m4a","music_start":2,"music_vol":0.85,"font":"montserrat","loop":true,
+"scenes":[
+{"kind":"photo","fit":"contain","cover_png":"12-regras-para-a-vida","src":"fotos/livros/12-regras-para-a-vida_anuncio.jpg","dur":4.6,"reveal":"words","type_start":0.05,"hook":"Cuida de toda a gente.\nE de si, quem cuida?","hook_size":64,"hook_y":190},
+{"kind":"note","reveal":"type","size":96,"text":"3 lições de 12 Regras para a Vida, de Jordan Peterson","marks":[{"words":["3"],"type":"circle"},{"words":["Vida,"],"type":"underline"}]},
+{"kind":"note","reveal":"words","kicker":"Lição 1","size":88,"text":"Trate-se como alguém que tem a obrigação de ajudar.","sub":"Há quem cuide melhor do cão do que de si próprio.","marks":[{"words":["Trate-se"],"type":"underline"},{"words":["ajudar."],"type":"highlight"}]},
+{"kind":"note","reveal":"type","kicker":"Lição 2","size":84,"text":"Compare-se com quem era ontem, e não com o que os outros mostram hoje.","sub":"O carro novo do vizinho não é a sua régua.","marks":[{"words":["ontem,"],"type":"highlight"},{"words":["outros"],"type":"circle"}]},
+{"kind":"note","reveal":"words","kicker":"Lição 3","size":88,"text":"Arrume a sua casa antes de criticar o mundo.","sub":"Comece pelo quarto, pela palavra dada, pelo dia de amanhã.","marks":[{"words":["casa"],"type":"underline"},{"words":["mundo."],"type":"box"}]},
+{"kind":"cover","slug":"12-regras-para-a-vida","dur":5,"title":"12 Regras para a Vida","author":"Jordan B. Peterson","cta":"Leia. Regresse a si.","question":"Qual destas lhe custa mais? 1, 2 ou 3?"}
+]}
