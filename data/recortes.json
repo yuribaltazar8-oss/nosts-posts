@@ -155,5 +155,21 @@
   110,
   1000,
   1310
- ]
+ ],
+ "uma-vida-com-propositos": {
+  "photo": "fotos/livros/uma-vida-com-propositos_mao_hd.jpg",
+  "crop": [
+   300,
+   220,
+   1060,
+   1215
+  ],
+  "crop2": [
+   340,
+   330,
+   1040,
+   1215
+  ],
+  "nota": "seta do preço retirada (inpaint) em _mao_hd; sem preço/WhatsApp no recorte"
+ }
 }
