@@ -275,6 +275,15 @@ def light_slide(s, n, total):
         y += 44
     for p in s.get("body", []):
         y, m = typed(td, p, y, s.get("body_size", 54)); allm += m; y += 38
+    if s.get("book"):  # capa plana (fotos/livros/capas/*.png) com sombra suave, centrada por baixo do texto
+        from PIL import ImageFilter
+        bk = Image.open(s["book"]).convert("RGBA")
+        bh = s.get("book_h", 420); bk = bk.resize((int(bk.width * bh / bk.height), bh), Image.LANCZOS)
+        bx = (W - bk.width) // 2; by = y + 10
+        shd = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(shd).rectangle((bx + 10, by + 16, bx + bk.width + 10, by + bh + 16), fill=(40, 30, 10, 90))
+        tmp.alpha_composite(shd.filter(ImageFilter.GaussianBlur(14)))
+        tmp.paste(bk, (bx, by), bk); y = by + bh
     for r in allm:
         ld.rectangle(r, fill=MARK + (120,))
     bb = tmp.getbbox()
