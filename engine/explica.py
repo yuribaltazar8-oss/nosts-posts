@@ -278,7 +278,9 @@ def cover_frame(sc, t):
     line = f'{sc.get("title","")} · {sc.get("author","")}'
     k = int(max(0, t - 0.5) * CPS); n = len(line)
     s1 = line[:k]
-    td.text((W // 2 - td.textlength(line, font=TB(48)) / 2, yb), s1, font=TB(48), fill=INK)
+    fs = 48
+    while fs > 32 and td.textlength(line, font=TB(fs)) > W - 2 * M + 60: fs -= 2
+    td.text((W // 2 - td.textlength(line, font=TB(fs)) / 2, yb), s1, font=TB(fs), fill=INK)
     if t > 0.5 + n / CPS + 0.2:
         a = ease((t - 0.5 - n / CPS - 0.2) / 0.5)
         td.text((W // 2, yb + 120), sc.get("cta", "Leia. Regresse a si."), font=TB(60), fill=BLUE + (int(255 * a),), anchor="mm")
