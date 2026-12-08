@@ -304,7 +304,9 @@ def main_light(path):
     spec = json.load(open(path)); out = spec["out"]; os.makedirs(out, exist_ok=True)
     sl = spec["slides"]; files = []
     for i, s in enumerate(sl, 1):
-        if s.get("photo"):
+        if s.get("photo_full"):
+            img = ImageOps.fit(Image.open(s["photo_full"]).convert("RGB"), (W, H), centering=tuple(s.get("center", (0.5, 0.5)))).convert("RGBA")
+        elif s.get("photo"):
             s = dict(s); s.pop("pill", None)
             img = cover(s)
         else:

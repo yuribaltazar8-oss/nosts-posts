@@ -207,3 +207,22 @@ Leia. Regresse a si.
 Fontes: Berkshire Hathaway via CNBC e ABC News (1/12/2026); Fortune; Time; Fórum Económico Mundial; CNBC (2017).
 
 #regresseasi #warrenbuffett #leitura #nostoslivraria
+
+## 11. Carrossel – A Única Coisa: multitarefa (Nass, Stanford 2009 + pergunta de foco) · estado: pendente (slot: feed_tarde de 08/12/2026, 19:47) – aprovado pela regra de stock (5 un.)
+- Imagens: `posts/2026-12-08/feed_tarde_1.jpg` … `feed_tarde_8.jpg` → `create_carousel_post`. Estilo `calmo`, `escuro.py` light + `book_page`; imagem 4 = foto real do livro com café.
+- Legenda:
+Responde a mensagens, ouve a reunião e almoça, tudo ao mesmo tempo. E ao fim do dia nada ficou feito.
+
+Em 2009, Clifford Nass, professor em Stanford, estudou pessoas que se achavam boas a fazer várias coisas de uma vez. Saíam-se mal em quase tudo. Gary Keller e Jay Papasan partem desta história em A Única Coisa e propõem uma pergunta simples para cada manhã: qual é a única coisa que posso fazer hoje que torna o resto mais fácil, ou desnecessário? Depois, guarde um bloco de horas só para ela.
+
+E você, quantas coisas faz ao mesmo tempo? 1, 2 ou mais?
+
+A Única Coisa – 1 800 MT
+Fonte: Gary Keller e Jay Papasan, A Única Coisa (2012); estudo de Clifford Nass, Universidade de Stanford (2009).
+
+Leia. Regresse a si.
+
+📍 Nostos Livraria | Maputo
+🚚 Entregas em Maputo, Matola e todo o país
+📲 WhatsApp: 87 943 1217
+#nostoslivraria #livros #leitura #mocambique #maputo #produtividade #regresseasi

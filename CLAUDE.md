@@ -117,6 +117,14 @@ Em todos os slots de feed, antes de escolher o tema, fazer 1–2 pesquisas rápi
 (Moçambique + mundo + livros/autores). Se houver um assunto forte e seguro (ver regras da "Pesquisa de atualidade"),
 ligá-lo ao livro do post ou fazer um post dedicado (ex.: homenagem a Warren Buffett, 02/12). Registar a fonte no log.
 
+## STOCK MANDA (Yuri, 08/12/2026: "Faça conteúdo com base no que tem mais stock")
+- Antes de escolher o livro de QUALQUER post, ler `data/stock.md` (o Yuri actualiza-o). **Esgotados: nunca** – nem em
+  listas, nem anúncios, nem respostas a comentários (aí: "esgotou, mas temos X parecido" e WhatsApp).
+- ≈ 70 % dos posts com livro usam livros de MUITO STOCK; stock médio de vez em quando; pouco stock (1–2) só em listas.
+- Esta regra vem antes de "livros que saíram há mais tempo": entre os de muito stock, escolher o que saiu há mais tempo.
+- Livros de muito stock sem foto (Café com Deus Pai, A Sutil Arte…, Homem Mais Rico da Babilónia, Acolhendo Sua Criança
+  Interior, As Mil Partes do Meu Coração, Como Fazer Amigos…): usar cartão tipográfico e pedir a foto no aviso da manhã.
+
 ## Voz: formal (pedido do Yuri, 18/11/2026)
 - Escrever **sempre de forma formal, na 3.ª pessoa / "você"**: "Recebe no dia 25…", "A maioria das pessoas…",
   "Quem lê…", "Você já reparou…". Português cuidado, sem gíria.
