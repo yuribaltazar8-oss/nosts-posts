@@ -208,7 +208,7 @@ Fontes: Berkshire Hathaway via CNBC e ABC News (1/12/2026); Fortune; Time; Fóru
 
 #regresseasi #warrenbuffett #leitura #nostoslivraria
 
-## 11. Carrossel – A Única Coisa: multitarefa (Nass, Stanford 2009 + pergunta de foco) · estado: pendente (slot: feed_tarde de 08/12/2026, 19:47) – aprovado pela regra de stock (5 un.)
+## 11. Carrossel – A Única Coisa: multitarefa (Nass, Stanford 2009 + pergunta de foco) · estado: publicado 2026-12-08 19:48 (18119985554020567) – aprovado pela regra de stock (5 un.)
 - Imagens: `posts/2026-12-08/feed_tarde_1.jpg` … `feed_tarde_8.jpg` → `create_carousel_post`. Estilo `calmo`, `escuro.py` light + `book_page`; imagem 4 = foto real do livro com café.
 - Legenda:
 Responde a mensagens, ouve a reunião e almoça, tudo ao mesmo tempo. E ao fim do dia nada ficou feito.
