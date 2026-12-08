@@ -66,6 +66,12 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 | "A primeira frase deste livro…" (frase de abertura que choca à primeira) + lista numerada | 1.ª frase famosa + o que o livro propõe + SIM/NÃO | 05/12 feed_manha (Uma Vida com Propósitos) |
 | Mesma ideia noutros livros com 1.ª frase famosa (clássicos em domínio público) | Ex.: Anna Karénina («Todas as famílias felizes…»), Orgulho e Preconceito | |
 
+## 08/12/2026 (pesquisa rápida: SocialPilot, Later, SocialBee, Marketeer/Estante Virtual BookTok; notícias de Moçambique = cimeira Portugal–Moçambique e OE2026, políticas – sem trend nova forte)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| Frase da rosa de O Pequeno Príncipe a circular de novo em portais (Correio do Estado 15/11, Correio Braziliense) | "Livro infantil com verdades para adultos" – 1 clássico, N verdades numeradas | 08/12 feed_manha (O Pequeno Príncipe) |
+| Mesma fórmula noutros "livros de criança" para adultos | A Revolução dos Bichos, Ikigai em versão simples… | |
+
 ## Procurar todos os dias (slot feed_manha, 2–3 pesquisas rápidas) e ao domingo (revisão completa)
 - Instagram/TikTok: "instagram reels trends this week", "virlo trending tiktok this week", "socialbee instagram trends".
 - Livros: "booktok trend", "livros virais tiktok instagram", notícias de livros/autores/filmes da semana.

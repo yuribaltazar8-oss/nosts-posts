@@ -38,6 +38,11 @@ Actualizado 05/12 (sáb). Ontem (04/12): carrossel 19:52 Noites Brancas em papel
 Leitura: os carrosséis de perguntas/clássico com emoção em papel ultrapassaram os reels em alcance há 2 noites seguidas (Retrospectiva 21,9 · Noites Brancas 14,1); os reels continuam abaixo de 250 de alcance. → Hoje de manhã: reel "1 livro, N lições numeradas" (fórmula com mais guardados) com livro nunca destacado e sem os vídeos gastos; à noite manter carrossel em papel com perguntas partilháveis.
 Hoje (05/12): reel B mão "A primeira frase deste livro incomoda muita gente." – Uma Vida com Propósitos (Rick Warren), 5 propósitos, som_04.
 
+Actualizado 08/12 (ter). 06/12 e 07/12 quase sem publicações: só o carrossel 07/12 19:51 Psicologia Financeira «humano» = 6,3 (alcance 142; 1 guardado – único post de ontem, logo melhor e pior). O reel 04/12 06:54 "Não é insónia" continua sem aparecer no Windsor.
+Números maduros: carrossel Noites Brancas 04/12 subiu para alcance 951 (o MAIOR desde 28/11; 6 partilhas, Score 8,2) · retrospectiva 03/12 = 13,9 · Buffett 02/12 = 11,3 · reels de 01–05/12 todos entre 86 e 372 de alcance (Score 1–12).
+Leitura: os carrosséis em papel com clássico emotivo/perguntas continuam a dar mais alcance do que os reels; os reels só sobem com "1 livro, N lições" + livro forte. → Hoje: reel modelo A "1 livro, 4 verdades numeradas" com clássico de amor/amizade (O Pequeno Príncipe), sem os vídeos gastos; à noite manter carrossel em papel com pergunta e "envie a quem…".
+Hoje (08/12): reel A capa "Escreveram-no para crianças. Os adultos é que precisam dele." – O Pequeno Príncipe, 4 verdades, som_06.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.
