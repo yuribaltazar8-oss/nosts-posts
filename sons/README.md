@@ -10,7 +10,7 @@
 | som_06_11_livros.m4a | reel "11 livros que toda pessoa deveria ler" (Yuri) | 47,2 s | 23/11/2026 | 6 (7 livros uma vez na vida 25/11; Black Friday 27/11; Pense Rápido 29/11; Hábitos Atômicos 01/12; Adam Smith 03/12; Pequeno Príncipe 08/12) |
 | som_07_fala_valorizam_inteligente.m4a | **FALA (excepção aprovada pelo Yuri, 23/11)** – só os 1.os 3 s do reel do podcast: "As pessoas valorizam quem é muito inteligente." (o resto tem palavrão, não usar) | 3,0 s | 23/11/2026 | 0 |
 | som_08_fala_livros_mulher.m4a | **FALA** – reel de uma criadora a apresentar livros (O Poder do Hábito, Mindset, Hábitos Atómicos, Essencialismo, Como Fazer Amigos…) – aprovado pelo Yuri 23/11; usar só um trecho curto, à espera de o Yuri dizer qual | 44,4 s | 23/11/2026 | 0 |
-| som_09_mente_descanso.m4a | reel "Sua mente precisa de descanso" (52 Reflexões, Carnegie) – música calma (Yuri) | 18,6 s | 23/11/2026 | 5 (fila Carnegie 26/11; Clarice 27/11; Alba Cardalda 29/11; Kafka 01/12; Essencialismo sono 04/12) |
+| som_09_mente_descanso.m4a | reel "Sua mente precisa de descanso" (52 Reflexões, Carnegie) – música calma (Yuri) | 18,6 s | 23/11/2026 | 6 (fila Carnegie 26/11; Clarice 27/11; Alba Cardalda 29/11; Kafka 01/12; Essencialismo sono 04/12; 5 livros cansou de ser forte 09/12) |
 | som_10_slowed_version.m4a | vídeo "Slowed version" enviado pelo Yuri (04/12) – música lenta | 30,6 s | 04/12/2026 | 3 (Essencialismo 3 lições – demo; 12 Regras explicativo 05/12; Carnegie explicativo 08/12) |
 
 Actualizar a coluna "Usos" sempre que um som for usado. Sons novos: `ffmpeg -i reel.mp4 -vn -c:a aac sons/som_NN_<nome>.m4a`.

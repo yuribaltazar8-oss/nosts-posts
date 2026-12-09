@@ -72,6 +72,12 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 | Frase da rosa de O Pequeno Príncipe a circular de novo em portais (Correio do Estado 15/11, Correio Braziliense) | "Livro infantil com verdades para adultos" – 1 clássico, N verdades numeradas | 08/12 feed_manha (O Pequeno Príncipe) |
 | Mesma fórmula noutros "livros de criança" para adultos | A Revolução dos Bichos, Ikigai em versão simples… | |
 
+## 09/12/2026 (pesquisa rápida: SocialPilot, Later, SocialBee, Buffer; notícias de Moçambique/livros = nada novo nas últimas 48 h – sem trend nova forte)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| Lista de identificação "X livros para quem…" com 1 frase de dor por livro (formato do recorde 25/11, ainda em alta no BookTok) | "5 livros para quem se cansou de ser forte." | 09/12 feed_manha (Cicatrizes, Deixa pra Lá, Lado Calmo, A Vida É Curta Demais, Ikigai) |
+| Mesma fórmula noutras dores | "…para quem chora no banho e sorri no trabalho", "…para quem ama demais" | |
+
 ## Procurar todos os dias (slot feed_manha, 2–3 pesquisas rápidas) e ao domingo (revisão completa)
 - Instagram/TikTok: "instagram reels trends this week", "virlo trending tiktok this week", "socialbee instagram trends".
 - Livros: "booktok trend", "livros virais tiktok instagram", notícias de livros/autores/filmes da semana.
