@@ -1,0 +1,85 @@
+{
+ "light": true,
+ "out": "posts/2026-12-10",
+ "name": "feed_manha",
+ "slides": [
+  {
+   "book_page": true,
+   "running": "Página que fica",
+   "page_no": 37,
+   "title_size": 100,
+   "title": "Quem ganha todas as **discussões** costuma perder as pessoas.",
+   "body": [
+    "Dale Carnegie explicou porquê."
+   ],
+   "body_size": 56
+  },
+  {
+   "book_page": true,
+   "running": "Dale Carnegie",
+   "page_no": 38,
+   "title": "Ele escreveu um livro inteiro sobre como lidar com **pessoas.**",
+   "body": [
+    "Ficam 4 ideias que valem em casa, no trabalho e no grupo da família.",
+    "A 3.ª é a que mais custa."
+   ],
+   "body_size": 60
+  },
+  {
+   "book_page": true,
+   "running": "Como Fazer Amigos",
+   "page_no": 39,
+   "title": "1. Uma discussão não se ganha.",
+   "body": [
+    "Se perde, perdeu.",
+    "Se ganha, a outra pessoa sai ferida no orgulho e fica contra si.",
+    "A única forma de ganhar é **evitá-la.**"
+   ],
+   "body_size": 60
+  },
+  {
+   "book_page": true,
+   "running": "Como Fazer Amigos",
+   "page_no": 40,
+   "title": "2. Criticar quase nunca muda ninguém.",
+   "body": [
+    "A crítica põe a pessoa na **defensiva.**",
+    "E ela gasta a energia a justificar-se em vez de mudar."
+   ],
+   "body_size": 60
+  },
+  {
+   "book_page": true,
+   "running": "Como Fazer Amigos",
+   "page_no": 41,
+   "title": "3. Quando errar, admita **depressa.**",
+   "body": [
+    "Antes que o outro tenha de o provar.",
+    "No trabalho, em casa, no grupo da família no WhatsApp.",
+    "Quem admite primeiro tira a força à discussão."
+   ],
+   "body_size": 60
+  },
+  {
+   "book_page": true,
+   "running": "Como Fazer Amigos",
+   "page_no": 42,
+   "title": "4. Deixe a outra pessoa **falar.**",
+   "body": [
+    "Faça perguntas. Ouça até ao fim.",
+    "Quem sabe ouvir é lembrado com mais carinho do que quem fala bem."
+   ],
+   "body_size": 60
+  },
+  {
+   "title_size": 88,
+   "title": "Ter razão é fácil. Difícil é ter razão e **continuar a ter amigos.**",
+   "body": [
+    "Qual destas lhe custa mais? 1, 2, 3 ou 4?",
+    "Como Fazer Amigos e Influenciar Pessoas, de Dale Carnegie.",
+    "Leia. **Regresse a si.**"
+   ],
+   "body_size": 50
+  }
+ ]
+}
