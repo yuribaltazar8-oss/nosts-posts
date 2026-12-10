@@ -48,6 +48,11 @@ Melhor de ontem: explicativo Carnegie (Score) / Pequeno Príncipe (alcance). Pio
 Leitura: alcance geral em queda há 3 dias; o que ainda funciona é emoção forte + identificação ("Há quem tenha 500 contactos…") e listas com 1 frase por livro (recorde 25/11). → Hoje: reel B mão lista "5 livros para quem se cansou de ser forte" (1 frase de identificação por livro, livros de muito stock), pergunta 1–5 + "envie a quem…" + CASA. À noite: carrossel em papel com emoção/pergunta SIM-NÃO (fórmula Noites Brancas), nada de estudo/produtividade.
 Hoje (09/12): reel B mão "5 livros para quem se cansou de ser forte." – Cicatrizes, Deixa pra Lá, O Lado Calmo da Vida, A Vida É Curta Demais, Ikigai, som_09.
 
+Actualizado 10/12 (qui). Ontem (09/12): reel 06:49 lista "5 livros para quem se cansou de ser forte" = 10,7 (alcance 262; 3 guardados; 2 partilhas; skip 58,9% – MELHOR retenção desde 28/11) · reel explicativo 13:23 Ikigai = 12,9 (139; 2 guardados; 2 partilhas; skip 75%) · carrossel 19:50 Criança Interior = 6,4 (172 em ~11 h; 1 guardado; 0 partilhas).
+Melhor de ontem: Ikigai explicativo (Score) / lista 5 livros (alcance e retenção). Pior: carrossel Criança Interior (sem foto, tema pesado). Números maduros: Noites Brancas 04/12 = 1 073 de alcance (7 partilhas, 8 guardados) continua o melhor dos 14 dias; Uma Vida com Propósitos 05/12 = 466 (melhor reel).
+Leitura: a lista com 1 frase por livro voltou a baixar o skip (59%); os carrosséis em papel com clássico + lições numeradas são o formato com mais alcance. → Hoje: "Página que fica" com grande autor de MUITO stock nunca destacado (Carnegie) – como o livro não tem foto, sai em carrossel papel de livro (regra: sem imagem real não há vídeo) com 4 lições numeradas + pergunta 1–4 + "envie a quem…".
+Hoje (10/12): carrossel papel book_page "Quem ganha todas as discussões costuma perder as pessoas." – Como Fazer Amigos e Influenciar Pessoas (Dale Carnegie), 4 ideias.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.

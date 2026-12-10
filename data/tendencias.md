@@ -82,3 +82,9 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 - Instagram/TikTok: "instagram reels trends this week", "virlo trending tiktok this week", "socialbee instagram trends".
 - Livros: "booktok trend", "livros virais tiktok instagram", notícias de livros/autores/filmes da semana.
 - Moçambique/lusofonia: assuntos do momento que liguem a ler, pensar, decidir (regras de atualidade do CLAUDE.md).
+
+## 10/12/2026 (pesquisa rápida: Later, SocialPilot, Buffer – sem trend nova forte; notícias de Moçambique 48 h = cimeira Portugal–Moçambique e FMI, políticas)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| "Opinião impopular de um clássico" (repetida – ainda rende comentários de 1 palavra) | "Quem ganha todas as discussões costuma perder as pessoas." – 4 ideias numeradas | 10/12 feed_manha (Carnegie) |
+| Época de presentes (faltam 15 dias para o Natal) | "O presente que não vai parar numa gaveta" – listas por pessoa (pai, chefe, quem não lê) | |
