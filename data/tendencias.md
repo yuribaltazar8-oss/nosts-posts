@@ -88,3 +88,9 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 |---|---|---|
 | "Opinião impopular de um clássico" (repetida – ainda rende comentários de 1 palavra) | "Quem ganha todas as discussões costuma perder as pessoas." – 4 ideias numeradas | 10/12 feed_manha (Carnegie) |
 | Época de presentes (faltam 15 dias para o Natal) | "O presente que não vai parar numa gaveta" – listas por pessoa (pai, chefe, quem não lê) | |
+
+## 11/12/2026 (pesquisa rápida: SocialPilot, Later, SocialBee – sem trend nova forte; notícias de Moçambique 48 h = FMI, cimeira Portugal–Moçambique, OE2026 – políticas, evitadas)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| "Let Them Theory" (Mel Robbins) – continua a circular em TikTok/Instagram (Daily Dot, SCMP) | estudo real + "deixe os outros serem quem são" | 11/12 feed_manha (Deixa pra Lá) |
+| Época de presentes (faltam 14 dias para o Natal) | listas por pessoa ("para o pai que não lê", "para quem tem tudo") | |

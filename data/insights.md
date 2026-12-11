@@ -53,6 +53,11 @@ Melhor de ontem: Ikigai explicativo (Score) / lista 5 livros (alcance e retenç�
 Leitura: a lista com 1 frase por livro voltou a baixar o skip (59%); os carrosséis em papel com clássico + lições numeradas são o formato com mais alcance. → Hoje: "Página que fica" com grande autor de MUITO stock nunca destacado (Carnegie) – como o livro não tem foto, sai em carrossel papel de livro (regra: sem imagem real não há vídeo) com 4 lições numeradas + pergunta 1–4 + "envie a quem…".
 Hoje (10/12): carrossel papel book_page "Quem ganha todas as discussões costuma perder as pessoas." – Como Fazer Amigos e Influenciar Pessoas (Dale Carnegie), 4 ideias.
 
+Actualizado 11/12 (sex). Ontem (10/12) – alcance baixo nos 3 posts: carrossel 06:50 Carnegie "Quem ganha todas as discussões" (book_page, sem foto) = 7,9 (alcance 151; 2 guardados; 0 partilhas) · trial 13:21 A Vida É Curta Demais "para o ano é que é" = 14,0 (114; 3 guardados; skip 68%) · carrossel 19:53 As Mil Partes do Meu Coração = 3,5 (143 em ~13 h; 0 guardados).
+Melhor de ontem: trial A Vida É Curta Demais (Score). Pior: carrossel As Mil Partes (romance contado sem foto do livro). Números maduros: Noites Brancas 04/12 = 1 112 de alcance continua o melhor dos 14 dias; os carrosséis tipográficos SEM foto do livro (Criança Interior 366, Carnegie 151, Mil Partes 143) rendem menos do que os que têm foto/clássico forte.
+Leitura: carrossel sem imagem real do livro está a perder; o reel com livro na mão + lista/lições continua a ter melhor retenção. → Hoje: reel B mão (último reel foi A capa) com estudo real + dor pessoal (cabeça noutro sítio) e livro de muito stock com foto; voltar a pedir ao Yuri fotos dos livros de muito stock sem foto.
+Hoje (11/12): reel B mão "A sua cabeça passa quase metade do dia noutro sítio." – Harvard 2010 (Killingsworth & Gilbert) + Deixa pra Lá (Mel Robbins), som_03.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.
