@@ -58,6 +58,10 @@ Melhor de ontem: trial A Vida É Curta Demais (Score). Pior: carrossel As Mil Pa
 Leitura: carrossel sem imagem real do livro está a perder; o reel com livro na mão + lista/lições continua a ter melhor retenção. → Hoje: reel B mão (último reel foi A capa) com estudo real + dor pessoal (cabeça noutro sítio) e livro de muito stock com foto; voltar a pedir ao Yuri fotos dos livros de muito stock sem foto.
 Hoje (11/12): reel B mão "A sua cabeça passa quase metade do dia noutro sítio." – Harvard 2010 (Killingsworth & Gilbert) + Deixa pra Lá (Mel Robbins), som_03.
 
+Actualizado 12/12 (sáb). Ontem (11/12) – dia fraco: reel 06:53 Deixa pra Lá "A sua cabeça passa quase metade do dia noutro sítio" = 8,1 (alcance 173; 2 partilhas; 0 guardados; skip 66%, 4,5 s) – MELHOR · explicativo 13:24 A Única Coisa "3 mentiras sobre produtividade" = 1,1 (88; skip 76%) · carrossel 19:54 presentes "alguém vai fingir que gostou do seu presente" = 0,7 (138 em ~11 h; 0 guardados) – PIOR.
+Leitura: produtividade/A Única Coisa voltou a falhar (08/12 e 11/12, 0 guardados) – deixar de lado por 2 semanas; o carrossel de presentes com fotos também não pegou (ainda novo). Melhor dos últimos 7 dias continua o carrossel Criança Interior 09/12 (448 de alcance, 4 partilhas) e a lista 5 livros 09/12 (323, skip 58%): emoção + identificação. → Hoje: reel A capa com dor de identificação do dia a dia (dia cheio, sem paz) + fé, livro nunca destacado.
+Hoje (12/12): reel A capa "Deus raramente grita. E o seu dia não se cala." – O Lado Calmo da Vida (Lucas Wilde), som_10.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.

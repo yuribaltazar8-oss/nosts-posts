@@ -94,3 +94,9 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 |---|---|---|
 | "Let Them Theory" (Mel Robbins) – continua a circular em TikTok/Instagram (Daily Dot, SCMP) | estudo real + "deixe os outros serem quem são" | 11/12 feed_manha (Deixa pra Lá) |
 | Época de presentes (faltam 14 dias para o Natal) | listas por pessoa ("para o pai que não lê", "para quem tem tudo") | |
+
+## 12/12/2026 (pesquisa rápida: BookTok 2026 – Rolling Stone, Meltwater; notícias de Moçambique 48 h = FMI, cimeira Portugal–Moçambique, OE2026 – políticas, evitadas; sem trend nova forte)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| Cansaço de fim de ano / "dezembro a correr" (compras, festas, telemóvel) | dor do dia cheio → livro de paz/fé | 12/12 feed_manha (O Lado Calmo da Vida) |
+| Época de presentes (faltam 13 dias para o Natal) | listas por pessoa – mas o carrossel 11/12 rendeu pouco; tentar em reel com vídeo real | |
