@@ -1,0 +1,261 @@
+{
+ "out": "posts/2026-12-12/feed_manha.mp4",
+ "audio": "sons/som_10_slowed_version.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {
+   "kind": "cover",
+   "cover": "o-lado-calmo-da-vida",
+   "dur": 4.4,
+   "focus": 0.8,
+   "type": 1.4,
+   "size": 66,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 9,
+   "bg_blur": 14,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Deus raramente grita.",
+      false
+     ]
+    ],
+    [
+     [
+      "E o seu dia não se cala.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "o-lado-calmo-da-vida",
+   "dur": 4.0,
+   "size": 58,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 13,
+   "bg_blur": 14,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "align": "left",
+   "text_y": 300,
+   "lines": [
+    [
+     [
+      "Acorda e a primeira coisa",
+      false
+     ]
+    ],
+    [
+     [
+      "que vê é o telemóvel.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "o-lado-calmo-da-vida",
+   "dur": 4.0,
+   "size": 58,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 17,
+   "bg_blur": 14,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "align": "right",
+   "text_y": 270,
+   "lines": [
+    [
+     [
+      "Depois o chapa, o trabalho,",
+      false
+     ]
+    ],
+    [
+     [
+      "o grupo da família.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "o-lado-calmo-da-vida",
+   "dur": 4.0,
+   "size": 58,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 21,
+   "bg_blur": 14,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "text_y": 250,
+   "lines": [
+    [
+     [
+      "À noite, cansado, ainda",
+      false
+     ]
+    ],
+    [
+     [
+      "a deslizar o dedo no ecrã.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "o-lado-calmo-da-vida",
+   "dur": 3.8,
+   "size": 60,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 6,
+   "bg_blur": 14,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "align": "left",
+   "text_y": 300,
+   "lines": [
+    [
+     [
+      "E não percebe porque",
+      false
+     ]
+    ],
+    [
+     [
+      "anda sem paz.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "o-lado-calmo-da-vida",
+   "dur": 4.6,
+   "size": 58,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 7,
+   "bg_blur": 14,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "text_y": 260,
+   "lines": [
+    [
+     [
+      "«Entre o caos e a calma,",
+      false
+     ]
+    ],
+    [
+     [
+      "há um lugar onde Deus sussurra.»",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "o-lado-calmo-da-vida",
+   "dur": 4.4,
+   "size": 56,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 11,
+   "bg_blur": 14,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "align": "center",
+   "text_y": 280,
+   "lines": [
+    [
+     [
+      "Lucas Wilde escreve sobre fé",
+      false
+     ]
+    ],
+    [
+     [
+      "e o valor das pequenas coisas.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "o-lado-calmo-da-vida",
+   "dur": 4.0,
+   "size": 58,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 15,
+   "bg_blur": 14,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "text_y": 250,
+   "lines": [
+    [
+     [
+      "Para quem anda cansado de correr",
+      false
+     ]
+    ],
+    [
+     [
+      "e quer voltar a ouvir.",
+      false
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "outro",
+   "dur": 4.2,
+   "sub": "Hoje: barulho ou calma? Uma palavra.",
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 19
+  }
+ ]
+}
