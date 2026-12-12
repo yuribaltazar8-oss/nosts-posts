@@ -1,0 +1,28 @@
+{
+ "light": true,
+ "out": "posts/2026-12-12",
+ "name": "feed_tarde",
+ "slides": [
+  {"book_page": true, "running": "Página que fica", "page_no": 51, "title_size": 104,
+   "title": "Quanto mais tenta ser **feliz,** mais infeliz se sente.",
+   "body": ["Há um livro inteiro sobre isto.", "E o título não se diz em voz alta."], "body_size": 56},
+  {"book_page": true, "running": "Mark Manson", "page_no": 52,
+   "title": "Ele chama-lhe o ciclo do **inferno.**",
+   "body": ["Fica ansioso. Depois fica ansioso por estar ansioso.", "Sente-se mal por se sentir mal.", "Querer estar sempre bem também faz sofrer."], "body_size": 58},
+  {"book_page": true, "running": "Mark Manson", "page_no": 53,
+   "title": "1. A vida nunca fica sem problemas.",
+   "body": ["Paga a renda e chega a conta da escola. Arranja o carro e avaria o telemóvel.", "A paz vem de **resolver** problemas, não de fugir deles."], "body_size": 58},
+  {"book_page": true, "running": "Mark Manson", "page_no": 54,
+   "title": "2. Escolha os seus **problemas.**",
+   "body": ["Toda a gente quer o corpo, o negócio, o casamento bonito.", "Pergunte antes: que esforço estou disposto a aguentar por isso?"], "body_size": 58},
+  {"book_page": true, "running": "Mark Manson", "page_no": 55,
+   "title": "3. A sua atenção tem **limite.**",
+   "body": ["O comentário da vizinha, a mensagem visualizada sem resposta, a opinião do primo.", "Guarde-a para o que combina com os seus valores."], "body_size": 58},
+  {"book_page": true, "running": "Mark Manson", "page_no": 56,
+   "title": "4. Nem tudo é culpa sua. A resposta é **sua.**",
+   "body": ["Não escolheu tudo o que lhe aconteceu.", "Escolhe o que faz a seguir."], "body_size": 58},
+  {"title_size": 84,
+   "title": "Importar-se menos com o que não importa também é **cuidar de si.**",
+   "body": ["Qual destas precisava de ler hoje? 1, 2, 3 ou 4?", "Envie a quem se preocupa com tudo.", "A Sutil Arte de Ligar o F*da-se, de Mark Manson.", "Leia. **Regresse a si.**"], "body_size": 48}
+ ]
+}
