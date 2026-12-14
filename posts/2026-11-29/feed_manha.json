@@ -1,0 +1,202 @@
+{
+ "out": "posts/2026-11-29/feed_manha.mp4",
+ "audio": "sons/som_09_mente_descanso.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "sfx": "sons/sfx/whoosh.m4a",
+ "scenes": [
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 4.5,
+   "dur": 4.4,
+   "type": 1.4,
+   "size": 66,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Amar alguém não devia",
+      false
+     ]
+    ],
+    [
+     [
+      "custar a sua ",
+      false
+     ],
+     [
+      "paz.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 4,
+   "dur": 3.8,
+   "align": "left",
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Há quem diga sim a tudo",
+      false
+     ]
+    ],
+    [
+     [
+      "para não perder ",
+      false
+     ],
+     [
+      "ninguém.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 12,
+   "dur": 3.6,
+   "text_y": 330,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "E, sem dar por isso,",
+      false
+     ]
+    ],
+    [
+     [
+      "perde-se ",
+      false
+     ],
+     [
+      "a si mesmo.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/como-mandar-a-merda_anuncio.jpg",
+   "crop": [
+    365,
+    365,
+    1055,
+    1390
+   ],
+   "dur": 4.4,
+   "lines": [
+    [
+     [
+      "Alba Cardalda, psicóloga,",
+      false
+     ]
+    ],
+    [
+     [
+      "ensina a pôr ",
+      false
+     ],
+     [
+      "limites.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 20,
+   "dur": 3.8,
+   "align": "right",
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Sem culpa.",
+      false
+     ]
+    ],
+    [
+     [
+      "E sem ",
+      false
+     ],
+     [
+      "medo de perder.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 40,
+   "dur": 3.8,
+   "align": "left",
+   "text_y": 330,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Dizer não também é",
+      false
+     ]
+    ],
+    [
+     [
+      "amor-próprio.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/como-mandar-a-merda_anuncio.jpg",
+   "crop": [
+    365,
+    365,
+    1055,
+    1390
+   ],
+   "dur": 4.2,
+   "align": "left",
+   "lines": [
+    [
+     [
+      "Este é o seu sinal",
+      false
+     ]
+    ],
+    [
+     [
+      "para ",
+      false
+     ],
+     [
+      "recomeçar por si.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "outro",
+   "dur": 3.8,
+   "sub": "Já perdeu a paz por alguém? Sim ou não?"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "style": "nota",
+ "size": "story",
+ "out": "posts/2026-12-02",
+ "name": "story",
+ "pages": [
+  {
+   "kicker": "Curiosidades de leitura",
+   "text": "Publicado em 1977.\nMeses depois, Clarice morreu.\n\nFoi o seu último romance.\nCurto. E inesquecível.\n\nJá leu Clarice?",
+   "size": 72,
+   "highlight": [
+    "1977.",
+    "último"
+   ],
+   "book": {
+    "title": "A Hora da Estrela",
+    "author": "Clarice Lispector",
+    "cover": "fotos/livros/capas/a-hora-da-estrela.png",
+    "kicker": "Leia. Regresse a si."
+   }
+  }
+ ]
+}

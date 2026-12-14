@@ -1,0 +1,84 @@
+{
+"light": true,
+"out": "posts/2026-12-04",
+"name": "feed_tarde",
+"slides": [
+{
+"book_page": true,
+"running": "Noites Brancas",
+"page_no": 9,
+"title_size": 92,
+"title": "Há quem tenha 500 contactos no telemóvel.",
+"body": [
+"E **ninguém a quem ligar** numa sexta à noite."
+],
+"body_size": 70
+},
+{
+"book_page": true,
+"running": "Noites Brancas",
+"page_no": 10,
+"title": "Dostoiévski escreveu sobre isto em **1848.**",
+"body": [
+"Um jovem vive sozinho numa grande cidade.",
+"Conhece cada rua, cada casa, cada janela.",
+"Mas não conhece **ninguém.**"
+]
+},
+{
+"book_page": true,
+"running": "Noites Brancas",
+"page_no": 11,
+"title": "Uma noite, vê uma rapariga a chorar junto ao canal.",
+"body": [
+"Chama-se Nastenka.",
+"Conversam até tarde.",
+"Pela primeira vez em anos, alguém o **ouve.**"
+]
+},
+{
+"book_page": true,
+"running": "Noites Brancas",
+"page_no": 12,
+"title": "Quatro noites. **Quatro conversas.**",
+"body": [
+"Ela conta que espera um homem que prometeu voltar.",
+"Ele apaixona-se em silêncio.",
+"E ajuda-a a esperar **o outro.**"
+]
+},
+{
+"book_page": true,
+"running": "Noites Brancas",
+"page_no": 13,
+"title": "Na quarta noite, o outro **volta.**",
+"body": [
+"Ela corre para os braços dele.",
+"O jovem fica sozinho outra vez.",
+"Mas o que ele diz no fim surpreende."
+]
+},
+{
+"book_page": true,
+"running": "Noites Brancas",
+"page_no": 14,
+"quote": "Um momento inteiro de **felicidade!** Será pouco, mesmo para toda a vida de um homem?",
+"quote_by": "Dostoiévski, Noites Brancas",
+"body": [
+"Ele não guarda rancor. **Agradece.**"
+]
+},
+{
+"book_page": true,
+"running": "Noites Brancas",
+"page_no": 15,
+"title_size": 76,
+"title": "Às vezes, uma conversa verdadeira vale mais do que **500 contactos.**",
+"body": [
+"Noites Brancas, de Dostoiévski. Lê-se numa noite.",
+"Já se sentiu sozinho no meio de muita gente? **SIM ou NÃO?**",
+"Leia. Regresse a si."
+]
+}
+]
+}

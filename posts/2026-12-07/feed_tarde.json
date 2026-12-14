@@ -1,0 +1,61 @@
+{
+"light": true,
+"out": "posts/2026-12-07",
+"name": "feed_tarde",
+"slides": [
+{
+"title_size": 92,
+"title": "Num ano cheio de IA, o dicionário escolheu a palavra de 2026:",
+"body": ["**humano.**"],
+"body_size": 120
+},
+{
+"title": "E há uma área da vida onde somos humanos **demais.**",
+"body": [
+"As escolhas com dinheiro.",
+"Morgan Housel explica porquê em 3 ideias. A 3.ª é a que mais custa."
+],
+"body_size": 62
+},
+{
+"title": "1. Ninguém é uma **folha de cálculo.**",
+"body": [
+"Decidimos com medo, orgulho e a família na cabeça.",
+"Housel aconselha: mais do que racional, seja **razoável.**"
+],
+"body_size": 62
+},
+{
+"title": "2. Quem olha para o seu carro não pensa em **si.**",
+"body": [
+"Imagina-se a si próprio ao volante.",
+"Muita gente gasta para ser admirada. E quase ninguém repara."
+],
+"body_size": 62
+},
+{
+"title": "3. O mais difícil é saber quando **chega.**",
+"body": [
+"A meta sobe sempre mais um pouco.",
+"E quem nunca tem o suficiente acaba por arriscar o que já tem."
+],
+"body_size": 62
+},
+{
+"title_size": 84,
+"title": "Uma máquina calcula. Só um humano sabe dizer **«chega».**",
+"body": ["A Psicologia Financeira, de Morgan Housel."],
+"body_size": 50,
+"book": "fotos/livros/capas/psicologia-financeira.png",
+"book_h": 430
+},
+{
+"title": "Qual destas lhe custa mais? **1, 2 ou 3?**",
+"body": [
+"Envie a quem vai às compras de Natal esta semana.",
+"Leia. Regresse a si."
+],
+"body_size": 62
+}
+]
+}

@@ -1,0 +1,191 @@
+{
+ "out": "posts/2026-12-02/feed_manha.mp4",
+ "audio": "sons/som_02_curto.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {
+   "kind": "clip",
+   "dur": 4.6,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "O perfume acaba em Janeiro.",
+      false
+     ]
+    ],
+    [
+     [
+      "O livro certo fica para a vida.",
+      false
+     ]
+    ]
+   ],
+   "clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 0,
+   "type": 1.6
+  },
+  {
+   "kind": "clip",
+   "dur": 3.3,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "4 livros para quem é",
+      false
+     ]
+    ],
+    [
+     [
+      "difícil de presentear.",
+      false
+     ]
+    ]
+   ],
+   "clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 4.5,
+   "text_y": 320,
+   "align": "left"
+  },
+  {
+   "kind": "cover",
+   "dur": 4.4,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "1. Para quem ganha todas",
+      false
+     ]
+    ],
+    [
+     [
+      "as discussões: Aristóteles.",
+      false
+     ]
+    ]
+   ],
+   "cover": "retorica",
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 2,
+   "bg_blur": 12
+  },
+  {
+   "kind": "cover",
+   "dur": 4.2,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "2. Para quem acredita em",
+      false
+     ]
+    ],
+    [
+     [
+      "tudo o que vê no telemóvel.",
+      false
+     ]
+    ]
+   ],
+   "cover": "1984",
+   "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 6,
+   "bg_blur": 12,
+   "text_y": 320,
+   "align": "left"
+  },
+  {
+   "kind": "cover",
+   "dur": 4.2,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "3. Para a mãe que nunca pára:",
+      false
+     ]
+    ],
+    [
+     [
+      "um monge ensina a abrandar.",
+      false
+     ]
+    ]
+   ],
+   "cover": "as-coisas-que-voce-so-ve-quando-desacelera",
+   "bg_clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 1,
+   "bg_blur": 12
+  },
+  {
+   "kind": "cover",
+   "dur": 4.2,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "4. Para a amiga que reza",
+      false
+     ]
+    ],
+    [
+     [
+      "por todos, menos por si.",
+      false
+     ]
+    ]
+   ],
+   "cover": "o-poder-da-garota-que-ora",
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 14,
+   "bg_blur": 12,
+   "text_y": 320,
+   "align": "left"
+  },
+  {
+   "kind": "outro",
+   "dur": 3.8,
+   "sub": "A quem oferecia primeiro: 1, 2, 3 ou 4?"
+  }
+ ]
+}

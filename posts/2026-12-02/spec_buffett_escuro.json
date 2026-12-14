@@ -1,0 +1,75 @@
+{
+ "out": "posts/2026-12-02",
+ "name": "feed_tarde",
+ "slides": [
+  {
+   "photo": "posts/2026-12-02/buffett_foto.jpg",
+   "photo_x": -10,
+   "photo_y": -70,
+   "kicker": "Morreu",
+   "title_lines": [
+    "Warren",
+    "Buffett"
+   ],
+   "sub": "1930 – 2026  ·  o Oráculo de Omaha",
+   "pill": "O que ele deixou vale mais que dinheiro",
+   "photo_w": 1220
+  },
+  {
+   "title": "Partiu aos 96 anos o ^“Oráculo ^de ^Omaha”",
+   "body": [
+    "A Berkshire Hathaway anunciou a sua morte esta terça-feira, **1 de Dezembro.**",
+    "Pegou numa **fábrica têxtil em dificuldades** e fez dela um dos maiores impérios do mundo.",
+    "Mesmo assim, viveu décadas na **mesma casa simples** e prometeu doar **quase toda a fortuna.**"
+   ],
+   "pill": "Mas o segredo dele não era o dinheiro"
+  },
+  {
+   "title": "O segredo dele? ^Ler.",
+   "big": "80%",
+   "body": [
+    "**do dia a ler.** Era o que ele próprio calculava: relatórios, jornais, livros.",
+    "Passava mais tempo a **ler e a pensar** do que a fazer negócios."
+   ],
+   "pill": "E porquê ler tanto?"
+  },
+  {
+   "title": "Conhecimento rende ^juros",
+   "quote": "É assim que o conhecimento funciona: acumula-se, como juros compostos.",
+   "quote_by": "Warren Buffett, a estudantes de Columbia",
+   "body": [
+    "Cada livro soma-se ao anterior. Hoje parece pouco. Daqui a 10 anos, **é outra pessoa.**",
+    "E avisou: todos conseguem. **Poucos o farão.**"
+   ],
+   "pill": "O livro que mudou a vida dele"
+  },
+  {
+   "title": "Aos 19 anos leu ^um ^livro que mudou tudo",
+   "body": [
+    "**“O Investidor Inteligente”,** de Benjamin Graham.",
+    "Chamou a esse dia **um dos mais afortunados da sua vida.** Depois foi estudar com o próprio autor.",
+    "Um livro. Uma decisão. **Uma vida inteira diferente.**"
+   ],
+   "pill": "A regra que guiava cada decisão"
+  },
+  {
+   "title": "Primeiro os factos. ^Depois, ^pensar.",
+   "body": [
+    "Não se guiava pelas **opiniões dos outros.**",
+    "Lia, juntava os factos e **parava para pensar,** quase todos os dias, antes de decidir.",
+    "Num mundo de opiniões rápidas, isto é raro."
+   ],
+   "pill": "E você, concorda com ele?",
+   "body_size": 52
+  },
+  {
+   "title": "Ler um pouco todos os dias ^muda ^uma ^vida.",
+   "body": [
+    "Warren Buffett acreditava nisto até ao fim.",
+    "**Concorda?** Escreva **SIM** ou **NÃO** nos comentários.",
+    "**Leia. Regresse a si.**"
+   ],
+   "body_size": 52
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+"light": true,
+"out": "posts/2026-12-11",
+"name": "feed_tarde",
+"slides": [
+{"title_size": 100, "title": "Este Natal, alguém vai **fingir** que gostou do seu presente.", "body": ["Faltam 14 dias. Ainda vai a tempo de não ser você."], "body_size": 58},
+{"title_size": 80, "title": "1. Para a mãe que cuida de **toda a gente.**", "body": ["O Lado Calmo da Vida, de Lucas Wilde. Fé e calma no meio do caos."], "body_size": 50, "book": "posts/2026-12-11/rec/o-lado-calmo-da-vida.jpg", "book_h": 560},
+{"title_size": 80, "title": "2. Para o pai que diz **«não preciso de nada».**", "body": ["A Arte de Gastar Dinheiro, de Morgan Housel. Escolhas simples para uma vida equilibrada."], "body_size": 50, "book": "posts/2026-12-11/rec/a-arte-de-gastar-dinheiro.jpg", "book_h": 540},
+{"title_size": 80, "title": "3. Para quem jura que **não gosta de ler.**", "body": ["O Pequeno Príncipe. Lê-se numa tarde e fica para a vida inteira."], "body_size": 50, "book": "posts/2026-12-11/rec/o-pequeno-principe.jpg", "book_h": 560},
+{"title_size": 80, "title": "4. Para quem vai entrar em 2027 com **mil planos.**", "body": ["Essencialismo, de Greg McKeown. Escolher menos coisas e fazê-las melhor."], "body_size": 50, "book": "posts/2026-12-11/rec/essencialismo.jpg", "book_h": 560},
+{"title": "Qual destes vai oferecer? **1, 2, 3 ou 4?**", "body": ["Envie a quem ainda não sabe o que dar este Natal.", "Leia. Regresse a si."], "body_size": 62}
+]
+}

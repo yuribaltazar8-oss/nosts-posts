@@ -1,0 +1,23 @@
+{
+ "style": "nota",
+ "size": "story",
+ "out": "posts/2026-12-01",
+ "name": "story",
+ "pages": [
+  {
+   "kicker": "Humor de leitor",
+   "text": "Livros lidos este ano: 3.\nFotos de livros publicadas: 40.\n\nSem julgamentos.\nAinda faltam 30 dias.\n\nQuantos leu de verdade?",
+   "size": 72,
+   "highlight": [
+    "40.",
+    "30"
+   ],
+   "book": {
+    "title": "Sobre a Brevidade da Vida",
+    "author": "Séneca · lê-se num fim de semana",
+    "cover": "fotos/livros/capas/sobre-a-brevidade-da-vida.png",
+    "kicker": "Leia. Regresse a si."
+   }
+  }
+ ]
+}

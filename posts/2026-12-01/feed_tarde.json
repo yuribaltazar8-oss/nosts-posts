@@ -1,0 +1,276 @@
+{
+ "out": "posts/2026-12-01/feed_tarde.mp4",
+ "audio": "sons/som_05_manipular_arte_da_guerra.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "sfx": "sons/sfx/whoosh.m4a",
+ "scenes": [
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/embrulho-presente-separadores.mp4",
+   "start": 0.2,
+   "dur": 4.4,
+   "type": 1.4,
+   "size": 64,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Na festa de fim de ano,",
+      false
+     ]
+    ],
+    [
+     [
+      "quem fala de mais ",
+      false
+     ],
+     [
+      "perde.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/48-leis-do-poder_anuncio.jpg",
+   "crop": [
+    370,
+    285,
+    960,
+    1190
+   ],
+   "dur": 4.2,
+   "align": "left",
+   "lines": [
+    [
+     [
+      "Robert Greene explica",
+      false
+     ]
+    ],
+    [
+     [
+      "porquê em ",
+      false
+     ],
+     [
+      "48 Leis do Poder.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 12,
+   "dur": 4.0,
+   "boxed": true,
+   "align": "left",
+   "lines": [
+    [
+     [
+      "Lei 1: nunca ofusque",
+      false
+     ]
+    ],
+    [
+     [
+      "quem está ",
+      false
+     ],
+     [
+      "acima de si.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 9,
+   "dur": 4.0,
+   "boxed": true,
+   "align": "right",
+   "text_y": 330,
+   "lines": [
+    [
+     [
+      "Brilhar de mais à frente",
+      false
+     ]
+    ],
+    [
+     [
+      "do chefe pode ",
+      false
+     ],
+     [
+      "sair caro.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 17,
+   "dur": 4.0,
+   "boxed": true,
+   "lines": [
+    [
+     [
+      "Lei 4: diga sempre",
+      false
+     ]
+    ],
+    [
+     [
+      "menos do que o necessário.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 15,
+   "dur": 4.0,
+   "boxed": true,
+   "align": "left",
+   "text_y": 330,
+   "lines": [
+    [
+     [
+      "Quanto mais se fala,",
+      false
+     ]
+    ],
+    [
+     [
+      "mais se ",
+      false
+     ],
+     [
+      "expõe.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 33,
+   "dur": 3.8,
+   "boxed": true,
+   "align": "right",
+   "lines": [
+    [
+     [
+      "Mas a terceira é a que",
+      false
+     ]
+    ],
+    [
+     [
+      "ninguém ",
+      false
+     ],
+     [
+      "leva a sério.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 21,
+   "dur": 4.2,
+   "boxed": true,
+   "text_y": 330,
+   "lines": [
+    [
+     [
+      "Lei 5: a reputação",
+      false
+     ]
+    ],
+    [
+     [
+      "guarda-se com a vida.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "clip",
+   "clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4",
+   "start": 22,
+   "dur": 4.2,
+   "boxed": true,
+   "align": "left",
+   "lines": [
+    [
+     [
+      "Um vídeo de 10 segundos",
+      false
+     ]
+    ],
+    [
+     [
+      "pode apagar ",
+      false
+     ],
+     [
+      "anos de trabalho.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/48-leis-do-poder_anuncio.jpg",
+   "crop": [
+    370,
+    285,
+    960,
+    1190
+   ],
+   "dur": 4.4,
+   "lines": [
+    [
+     [
+      "As 48 Leis do Poder.",
+      false
+     ]
+    ],
+    [
+     [
+      "Para ler ",
+      false
+     ],
+     [
+      "antes da festa.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "outro",
+   "dur": 4.0,
+   "sub": "Qual já quebrou: 1, 4 ou 5?"
+  }
+ ]
+}

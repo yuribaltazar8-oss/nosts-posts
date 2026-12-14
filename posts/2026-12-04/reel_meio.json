@@ -1,0 +1,161 @@
+{
+ "out": "posts/2026-12-04/reel_meio.mp4",
+ "audio": "sons/som_03_sextante_proposito_profissional.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {
+   "kind": "clip",
+   "dur": 4.6,
+   "size": 60,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Há quem leve a culpa de tudo.",
+      false
+     ]
+    ],
+    [
+     [
+      "Até da que nunca foi sua.",
+      false
+     ]
+    ]
+   ],
+   "clip": "fotos/videos/cicatrizes-pagina-aberta.mp4",
+   "start": 0,
+   "type": 1.5,
+   "focus": 0.8
+  },
+  {
+   "kind": "clip",
+   "dur": 4.2,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Pede desculpa primeiro.",
+      false
+     ]
+    ],
+    [
+     [
+      "Só para a paz não acabar.",
+      false
+     ]
+    ]
+   ],
+   "clip": "fotos/videos/cicatrizes-pagina-aberta.mp4",
+   "start": 4.6,
+   "align": "left",
+   "text_y": 235
+  },
+  {
+   "kind": "cover",
+   "dur": 4.2,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Por fora, parece forte.",
+      false
+     ]
+    ],
+    [
+     [
+      "Por dentro, está cansado.",
+      false
+     ]
+    ]
+   ],
+   "cover": "somente-quem-carrega-cicatrizes",
+   "bg_clip": "fotos/videos/cicatrizes-pagina-aberta.mp4",
+   "start": 0,
+   "bg_blur": 12,
+   "align": "right"
+  },
+  {
+   "kind": "cover",
+   "dur": 4.6,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Este livro é para quem",
+      false
+     ]
+    ],
+    [
+     [
+      "segurou tudo sozinho.",
+      false
+     ]
+    ]
+   ],
+   "cover": "somente-quem-carrega-cicatrizes",
+   "text_y": 320
+  },
+  {
+   "kind": "cover",
+   "dur": 4.4,
+   "size": 56,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Cicatriz não é fraqueza.",
+      false
+     ]
+    ],
+    [
+     [
+      "É prova de que sobreviveu.",
+      false
+     ]
+    ]
+   ],
+   "cover": "somente-quem-carrega-cicatrizes",
+   "bg_clip": "fotos/videos/cicatrizes-pagina-aberta.mp4",
+   "start": 6,
+   "bg_blur": 12,
+   "align": "left"
+  },
+  {
+   "kind": "outro",
+   "dur": 4.0,
+   "sub": "Já foi o único a tentar acertar?",
+   "bg_clip": "fotos/videos/cicatrizes-pagina-aberta.mp4",
+   "start": 3
+  }
+ ]
+}

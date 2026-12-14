@@ -1,0 +1,16 @@
+{"out": "posts/2026-11-28/feed_tarde.mp4", "audio": "sons/som_03_sextante_proposito_profissional.m4a", "audio_start": 0, "audio_loop": true, "text_y": 250,
+ "scenes": [
+  {"kind": "cover", "cover": "a-coragem-de-ser-imperfeito", "dur": 4.6, "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4", "start": 2, "bg_blur": 12, "focus": 0.8, "type": 1.6, "size": 64, "plain": true, "color": [255, 227, 150],
+   "lines": [[["Há quem nunca tente nada", false]], [["só para não ser visto a falhar.", false]]]},
+  {"kind": "cover", "cover": "a-coragem-de-ser-imperfeito", "dur": 3.6, "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4", "start": 4, "bg_blur": 12, "size": 60, "plain": true, "color": [255, 227, 150], "text_y": 300, "align": "left",
+   "lines": [[["Não é preguiça.", false]], [["É medo de ser visto.", false]]]},
+  {"kind": "cover", "cover": "a-coragem-de-ser-imperfeito", "dur": 4.4, "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4", "start": 10, "bg_blur": 12, "size": 58, "plain": true, "color": [255, 227, 150],
+   "lines": [[["A culpa diz: \"fiz algo mal\".", false]], [["A vergonha diz: \"eu sou mau\".", false]]]},
+  {"kind": "cover", "cover": "a-coragem-de-ser-imperfeito", "dur": 4.4, "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4", "start": 12, "bg_blur": 12, "size": 58, "plain": true, "color": [255, 227, 150], "text_y": 300, "align": "left",
+   "lines": [[["O perfeccionismo não é exigência.", false]], [["É um escudo contra o julgamento.", false]]]},
+  {"kind": "cover", "cover": "a-coragem-de-ser-imperfeito", "dur": 4.4, "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4", "start": 20, "bg_blur": 12, "size": 58, "plain": true, "color": [255, 227, 150],
+   "lines": [[["Vulnerabilidade não é fraqueza.", false]], [["É a maior prova de coragem.", false]]]},
+  {"kind": "cover", "cover": "a-coragem-de-ser-imperfeito", "dur": 4.0, "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4", "start": 20, "bg_blur": 12, "size": 58, "plain": true, "color": [255, 227, 150], "text_y": 300, "align": "left",
+   "lines": [[["Brené Brown estudou isto", false]], [["durante anos. Está tudo aqui.", false]]]},
+  {"kind": "outro", "dur": 3.8, "sub": "O seu escudo é a perfeição ou o silêncio?"}
+ ]}

@@ -1,0 +1,20 @@
+{
+ "style": "nota",
+ "size": "story",
+ "out": "posts/2026-11-29",
+ "name": "story",
+ "pages": [
+  {
+   "kicker": "Pergunta de domingo",
+   "text": "A vida é curta demais para almoçar de olhos no telemóvel.\n\nHoje, olhe para quem está à mesa.\n\nCom quem almoça hoje?",
+   "size": 72,
+   "highlight": ["mesa.", "Com quem"],
+   "book": {
+    "title": "A Vida É Curta Demais",
+    "author": "Iandê Albuquerque · #regresseasi",
+    "cover": "fotos/livros/capas/a-vida-e-curta-demais.png",
+    "kicker": "Leia. Regresse a si."
+   }
+  }
+ ]
+}

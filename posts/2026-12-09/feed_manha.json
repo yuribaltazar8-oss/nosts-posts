@@ -1,0 +1,31 @@
+{
+ "out": "posts/2026-12-09/feed_manha.mp4",
+ "audio": "sons/som_09_mente_descanso.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {"kind": "photo", "photo": "fotos/livros/somente-quem-carrega-cicatrizes_anuncio.jpg", "crop": [170, 100, 1035, 1250],
+   "dur": 4.2, "type": 1.2, "size": 66, "boxed": true,
+   "lines": [[["5 livros para quem", false]], [["se cansou de ", false], ["ser forte.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/somente-quem-carrega-cicatrizes_anuncio.jpg", "crop": [230, 160, 1035, 1250],
+   "dur": 3.6, "boxed": true, "align": "left", "text_y": 300,
+   "lines": [[["1. Para quem segurou tudo", false]], [["sozinho", true], [" e nunca pediu ajuda.", false]]]},
+  {"kind": "photo", "photo": "fotos/livros/deixa-pra-la_anuncio.jpg", "crop": [380, 280, 985, 1170],
+   "dur": 3.8, "boxed": true, "align": "right", "text_y": 280,
+   "lines": [[["2. Para quem vive a tentar", false]], [["agradar a ", false], ["toda a gente.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/o-lado-calmo-da-vida_anuncio.jpg", "crop": [395, 290, 1000, 1170],
+   "dur": 3.6, "boxed": true, "text_y": 250,
+   "lines": [[["3. Para quem perdeu a", false]], [["paz", true], [" no meio do caos.", false]]]},
+  {"kind": "photo", "photo": "fotos/livros/a-vida-e-curta-demais_anuncio.jpg", "crop": [380, 253, 962, 1164],
+   "dur": 3.8, "boxed": true, "align": "left", "text_y": 300,
+   "lines": [[["4. Para quem se habituou", false]], [["a aceitar ", false], ["o mínimo.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/ikigai_anuncio.jpg", "crop": [380, 203, 999, 1181],
+   "dur": 3.6, "boxed": true, "align": "right", "text_y": 270,
+   "lines": [[["5. Para quem quer acordar", false]], [["com um ", false], ["motivo.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/somente-quem-carrega-cicatrizes_anuncio.jpg", "crop": [170, 100, 1035, 1250],
+   "dur": 3.8, "boxed": true, "text_y": 250,
+   "lines": [[["Ser forte não quer dizer", false]], [["carregar tudo ", false], ["sozinho.", true]]]},
+  {"kind": "outro", "dur": 3.8, "sub": "Qual destes é o seu: 1, 2, 3, 4 ou 5?"}
+ ]
+}
