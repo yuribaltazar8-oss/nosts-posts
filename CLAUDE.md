@@ -104,6 +104,14 @@ marcar, sublinhar, como se estivesse a sublinhar o livro. Limpos, minimalistas, 
 - Livro na abertura: capa limpa e inteira, centrada (`"cover_png": "<slug>"`), nunca recorte com bordas cortadas.
 - **Cada vez mais aprofundados** (Yuri 04/12): além de "3 lições", variar com "o que o livro explica sobre X",
   "5 ideias de…", contexto do autor (1 facto confirmado), exemplo da vida em Moçambique para cada ideia.
+- **Aprofundar para a pessoa ENTRAR NA CENA** (Yuri 14/12, sobre o reel de Mulher em Queda: "procura aprofundar
+  mais, para a pessoa entrar bem na cena"): não ficar no resumo de contracapa (quem é, onde vai, quem conhece).
+  Cada página leva a pessoa para dentro de um momento concreto: o lugar (a cabana, a noite, o silêncio), o que a
+  personagem sente e teme, o detalhe que inquieta, a escolha difícil. Escrever no presente, na 2.ª pessoa formal
+  quando ajudar ("Imagine: está sozinha, a meio da noite…"), e terminar cada página com uma pergunta ou tensão que
+  puxa a seguinte. Romances/thrillers: 5–6 páginas de cena (atmosfera → personagem → conflito → a dúvida), sem
+  spoilers; não-ficção: cada ideia mostrada numa cena real (de Moçambique) antes de ser explicada. Os detalhes
+  continuam confirmados em ≥ 2 fontes – o que não estiver confirmado não entra.
 - **Página de livro (foto/vídeo de uma página aberta) = SÓ SOM, sem texto por cima** (Yuri 04/12: "os textos
   atrapalham a leitura"). O texto vai na legenda.
 - **v2 aprovada para seguir (Yuri 04/12): `posts/demo/explica_essencialismo_v2.json`** – formato "3 lições de <livro>",
