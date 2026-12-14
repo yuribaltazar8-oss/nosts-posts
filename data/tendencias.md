@@ -98,7 +98,7 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 ## 12/12/2026 (pesquisa rápida: BookTok 2026 – Rolling Stone, Meltwater; notícias de Moçambique 48 h = FMI, cimeira Portugal–Moçambique, OE2026 – políticas, evitadas; sem trend nova forte)
 | Tendência / formato | Como adaptar | Usado |
 |---|---|---|
-| Cansaço de fim de ano / "dezembro a correr" (compras, festas, telemóvel) | dor do dia cheio → livro de paz/fé | 12/12 feed_manha (O Lado Calmo da Vida) |
+| Cansaço de fim de ano / "dezembro a correr" (compras, festas, telemóvel) | dor do dia cheio → livro de paz/fé | 12/12 feed_manha (O Lado Calmo da Vida); 14/12 feed_tarde (Café com Deus Pai) |
 | Época de presentes (faltam 13 dias para o Natal) | listas por pessoa – mas o carrossel 11/12 rendeu pouco; tentar em reel com vídeo real | |
 
 ## 14/12/2026 (pesquisa rápida: SocialPilot 02–10/12, blog.mean.ceo dez. 2026; notícias de Moçambique 48 h = política/OE2026 – evitadas)
