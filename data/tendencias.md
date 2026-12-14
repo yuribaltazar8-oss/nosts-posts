@@ -100,3 +100,12 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 |---|---|---|
 | Cansaço de fim de ano / "dezembro a correr" (compras, festas, telemóvel) | dor do dia cheio → livro de paz/fé | 12/12 feed_manha (O Lado Calmo da Vida) |
 | Época de presentes (faltam 13 dias para o Natal) | listas por pessoa – mas o carrossel 11/12 rendeu pouco; tentar em reel com vídeo real | |
+
+## 14/12/2026 (pesquisa rápida: SocialPilot 02–10/12, blog.mean.ceo dez. 2026; notícias de Moçambique 48 h = política/OE2026 – evitadas)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| "Comment 'December' to manifest" (prompt de comentário sobre clips calmos) | "Comente LER para entrar em 2027 com 12 livros" – story ou legenda | |
+| "Give Me a Sign" (pede-se um sinal e a resposta aparece no ecrã) | "Dê-me um sinal para desligar o telemóvel…" → capa do livro aparece | |
+| "This right here? 10/10" (mostrar uma coisa e dar 10/10) | livro na mão + "10/10 para quem…" – story/reel curto | |
+| Gratidão / "o que aprendi este ano" (som "Who You Share it with") | "O livro que me ensinou mais em 2026" – pergunta de fim de ano | |
+| Compras de Natal para os outros verem (época) | "Ninguém lhe diz isto sobre as compras de Dezembro." – Housel | 14/12 feed_manha (não publicado – erro do Instagram) |

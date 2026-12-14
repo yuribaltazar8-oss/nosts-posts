@@ -62,6 +62,10 @@ Actualizado 12/12 (sáb). Ontem (11/12) – dia fraco: reel 06:53 Deixa pra Lá 
 Leitura: produtividade/A Única Coisa voltou a falhar (08/12 e 11/12, 0 guardados) – deixar de lado por 2 semanas; o carrossel de presentes com fotos também não pegou (ainda novo). Melhor dos últimos 7 dias continua o carrossel Criança Interior 09/12 (448 de alcance, 4 partilhas) e a lista 5 livros 09/12 (323, skip 58%): emoção + identificação. → Hoje: reel A capa com dor de identificação do dia a dia (dia cheio, sem paz) + fé, livro nunca destacado.
 Hoje (12/12): reel A capa "Deus raramente grita. E o seu dia não se cala." – O Lado Calmo da Vida (Lucas Wilde), som_10.
 
+Actualizado 14/12 (seg). 13/12 (domingo): NENHUMA execução agendada correu (sem tentativas no histórico do Windsor) – nada publicado e sem revisão de domingo. Números de 12/12 (Windsor devolve alcance 0 em quase todos os posts desde ~01/12 – métrica de alcance não fiável, comparar por guardados/partilhas): carrossel 19:54 A Sutil Arte book_page = 1 guardado, 2 partilhas, 4 interacções – MELHOR · explicativo 13:22 Pequeno Príncipe planetas = 1 guardado · reel 06:56 O Lado Calmo "Deus raramente grita" = 0 – PIOR.
+Leitura: o carrossel em papel com "1 livro, N lições" continua a ser o único formato com partilhas; reel de fé/paz sem lições numeradas não pegou. → Hoje: reel B mão "Ninguém lhe diz isto sobre as compras de Dezembro." – A Arte de Gastar Dinheiro (Housel), ideias numeradas em frases curtas, som_02.
+FALHA 14/12: o Instagram recusou create_video_post (raw + jsDelivr) e create_carousel_post (2x) com "unknown/unexpected error" – erro do lado do Instagram/conta (as URLs devolvem 200). Nada publicado; vídeo e cenas prontos em posts/2026-12-14/.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.
