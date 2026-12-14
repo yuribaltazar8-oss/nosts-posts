@@ -310,5 +310,18 @@
    476,
    1068
   ]
+ },
+ "mulher-em-queda": {
+  "photo": "fotos/livros/mulher-em-queda_frame.jpg",
+  "quad": [
+   150,
+   425,
+   752,
+   426,
+   764,
+   1366,
+   150,
+   1376
+  ]
  }
 }
