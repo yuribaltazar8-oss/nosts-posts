@@ -66,6 +66,11 @@ Actualizado 14/12 (seg). 13/12 (domingo): NENHUMA execução agendada correu (se
 Leitura: o carrossel em papel com "1 livro, N lições" continua a ser o único formato com partilhas; reel de fé/paz sem lições numeradas não pegou. → Hoje: reel B mão "Ninguém lhe diz isto sobre as compras de Dezembro." – A Arte de Gastar Dinheiro (Housel), ideias numeradas em frases curtas, som_02.
 FALHA 14/12: o Instagram recusou create_video_post (raw + jsDelivr) e create_carousel_post (2x) com "unknown/unexpected error" – erro do lado do Instagram/conta (as URLs devolvem 200). Nada publicado; vídeo e cenas prontos em posts/2026-12-14/.
 
+Actualizado 15/12 (ter). O Windsor voltou a devolver alcance. Ontem (14/12) – dia muito fraco: explicativo 13:21 Mulher em Queda (trial) = 0 (alcance 82; skip 84,7% – PIOR) · carrossel 19:54 Café com Deus Pai = 1,5 (67 em ~11 h; 0 guardados) · reel da manhã não saiu (erro do Instagram).
+Números maduros (14 dias): carrossel Noites Brancas 04/12 = 1 175 de alcance (7 partilhas, 8 guardados) continua o melhor · Criança Interior 09/12 = 573 (4 partilhas) · Uma Vida com Propósitos 05/12 = 525 (melhor reel) · lista 5 livros 09/12 = 368, skip 55% (melhor retenção). Melhor Score dos últimos 7 dias: trial A Vida É Curta Demais 10/12 (11,7) e explicativo Ikigai 09/12 (9,8).
+Leitura: trials explicativos de romance/thriller ficam abaixo de 100 de alcance (12/12 e 14/12) – os 2 últimos trials foram os piores; usar o reel_meio normal (não trial) nos próximos dias. Carrosséis de fé sem foto (Café com Deus Pai) também não pegaram → esperar pela foto real do livro.
+Hoje (15/12): republicado o reel pronto de 14/12 (B mão, verdades incómodas) "Ninguém lhe diz isto sobre as compras de Dezembro." – A Arte de Gastar Dinheiro (Housel), som_02 – encaixa na rotação de terça (verdades incómodas) e é o único post de dinheiro da semana.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.

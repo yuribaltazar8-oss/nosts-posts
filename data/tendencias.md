@@ -109,3 +109,9 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 | "This right here? 10/10" (mostrar uma coisa e dar 10/10) | livro na mão + "10/10 para quem…" – story/reel curto | |
 | Gratidão / "o que aprendi este ano" (som "Who You Share it with") | "O livro que me ensinou mais em 2026" – pergunta de fim de ano | |
 | Compras de Natal para os outros verem (época) | "Ninguém lhe diz isto sobre as compras de Dezembro." – Housel | 14/12 feed_manha (não publicado – erro do Instagram) |
+
+## 15/12/2026 (pesquisa rápida: SocialPilot, blog.mean.ceo dez. 2026 – sem trend nova forte; notícias de Moçambique 48 h = OE2026 aprovado, política – evitadas)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| Compras de Natal para os outros verem (época, faltam 10 dias) | "Ninguém lhe diz isto sobre as compras de Dezembro." – Housel | 15/12 feed_manha (republicação do reel de 14/12) |
+| "Give Me a Sign" / "This right here? 10/10" (de 14/12, ainda por usar) | story ou reel curto com livro na mão | |
