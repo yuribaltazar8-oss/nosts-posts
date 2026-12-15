@@ -76,7 +76,7 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 | Tendência / formato | Como adaptar | Usado |
 |---|---|---|
 | Lista de identificação "X livros para quem…" com 1 frase de dor por livro (formato do recorde 25/11, ainda em alta no BookTok) | "5 livros para quem se cansou de ser forte." | 09/12 feed_manha (Cicatrizes, Deixa pra Lá, Lado Calmo, A Vida É Curta Demais, Ikigai) |
-| Mesma fórmula noutras dores | "…para quem chora no banho e sorri no trabalho", "…para quem ama demais" | |
+| Mesma fórmula noutras dores | "…para quem chora no banho e sorri no trabalho", "…para quem ama demais" | 15/12 feed_tarde ("3 sinais" de quem ama demais – Iandê, É Assim que Começa, Uma Segunda Chance) |
 
 ## Procurar todos os dias (slot feed_manha, 2–3 pesquisas rápidas) e ao domingo (revisão completa)
 - Instagram/TikTok: "instagram reels trends this week", "virlo trending tiktok this week", "socialbee instagram trends".
