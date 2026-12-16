@@ -115,3 +115,9 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 |---|---|---|
 | Compras de Natal para os outros verem (época, faltam 10 dias) | "Ninguém lhe diz isto sobre as compras de Dezembro." – Housel | 15/12 feed_manha (republicação do reel de 14/12) |
 | "Give Me a Sign" / "This right here? 10/10" (de 14/12, ainda por usar) | story ou reel curto com livro na mão | |
+
+## 16/12/2026 (pesquisa rápida: SocialPilot, blog.mean.ceo dez. 2026, BookTok 2026 – sem trend nova forte; notícias de Moçambique 48 h = OE2026/política (RTP) – evitadas)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| "Livros como pessoas que conhece" + época de festas em família (faltam 9 dias para o Natal) | "Em todas as ceias de Natal há estas 4 pessoas. Uma delas é você." – 1 livro por pessoa + twist | 16/12 feed_manha (Deixa pra Lá, O Poder do Agora, O Pequeno Príncipe, Mulher em Queda) |
+| "Give Me a Sign" / "This right here? 10/10" (de 14/12, ainda por usar) | story ou reel curto com livro na mão | |
