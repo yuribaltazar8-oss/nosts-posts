@@ -1,0 +1,323 @@
+{
+ "out": "posts/2026-12-16/feed_manha.mp4",
+ "audio": "sons/som_06_11_livros.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {
+   "kind": "cover",
+   "cover": "deixa-pra-la",
+   "dur": 4.6,
+   "size": 64,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 9,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Em todas as ceias de Natal",
+      false
+     ]
+    ],
+    [
+     [
+      "há estas 4 pessoas.",
+      false
+     ]
+    ]
+   ],
+   "type": 1.4
+  },
+  {
+   "kind": "cover",
+   "cover": "deixa-pra-la",
+   "dur": 3.6,
+   "size": 72,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 17,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Uma delas",
+      false
+     ]
+    ],
+    [
+     [
+      "é você.",
+      false
+     ]
+    ]
+   ],
+   "hold": false,
+   "align": "left",
+   "text_y": 300
+  },
+  {
+   "kind": "cover",
+   "cover": "deixa-pra-la",
+   "dur": 4.4,
+   "size": 56,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 9,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "1. A tia do «quando é que casa?»",
+      false
+     ]
+    ],
+    [
+     [
+      "Para quem a ouve: Deixa pra Lá.",
+      false
+     ]
+    ]
+   ],
+   "align": "right",
+   "text_y": 270
+  },
+  {
+   "kind": "cover",
+   "cover": "o-poder-do-agora",
+   "dur": 4.4,
+   "size": 56,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 14,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "2. O primo que passa a ceia",
+      false
+     ]
+    ],
+    [
+     [
+      "inteira no telemóvel.",
+      false
+     ]
+    ]
+   ],
+   "text_y": 250
+  },
+  {
+   "kind": "cover",
+   "cover": "o-poder-do-agora",
+   "dur": 3.4,
+   "size": 64,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 18,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Para ele:",
+      false
+     ]
+    ],
+    [
+     [
+      "O Poder do Agora.",
+      false
+     ]
+    ]
+   ],
+   "align": "left",
+   "text_y": 300
+  },
+  {
+   "kind": "cover",
+   "cover": "o-pequeno-principe",
+   "dur": 4.4,
+   "size": 56,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 22,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "3. O tio que já não sabe",
+      false
+     ]
+    ],
+    [
+     [
+      "brincar com os sobrinhos.",
+      false
+     ]
+    ]
+   ],
+   "align": "right",
+   "text_y": 270
+  },
+  {
+   "kind": "cover",
+   "cover": "o-pequeno-principe",
+   "dur": 3.4,
+   "size": 64,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 26,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Para ele:",
+      false
+     ]
+    ],
+    [
+     [
+      "O Pequeno Príncipe.",
+      false
+     ]
+    ]
+   ],
+   "text_y": 250
+  },
+  {
+   "kind": "cover",
+   "cover": "mulher-em-queda",
+   "dur": 4.6,
+   "size": 56,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 30,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "4. A prima que desaparece",
+      false
+     ]
+    ],
+    [
+     [
+      "depois do almoço.",
+      false
+     ]
+    ]
+   ],
+   "align": "left",
+   "text_y": 300
+  },
+  {
+   "kind": "cover",
+   "cover": "mulher-em-queda",
+   "dur": 4.0,
+   "size": 60,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 34,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Está no quarto a ler",
+      false
+     ]
+    ],
+    [
+     [
+      "Mulher em Queda.",
+      false
+     ]
+    ]
+   ],
+   "align": "right",
+   "text_y": 270
+  },
+  {
+   "kind": "cover",
+   "cover": "deixa-pra-la",
+   "dur": 4.2,
+   "size": 64,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 38,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Não se reconheceu?",
+      false
+     ]
+    ],
+    [
+     [
+      "Então a tia é você.",
+      false
+     ]
+    ]
+   ],
+   "text_y": 250
+  },
+  {
+   "kind": "outro",
+   "dur": 4.4,
+   "sub": "Quem é você na mesa: 1, 2, 3 ou 4?",
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 40
+  }
+ ]
+}
