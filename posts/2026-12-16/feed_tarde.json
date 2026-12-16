@@ -1,0 +1,28 @@
+{
+ "light": true,
+ "out": "posts/2026-12-16",
+ "name": "feed_tarde",
+ "slides": [
+  {"book_page": true, "running": "Página que fica", "page_no": 101, "title_size": 104,
+   "title": "Há pessoas que falam pouco numa festa e saem de lá **adoradas.**",
+   "body": ["Dale Carnegie percebeu porquê em 1936.", "E o charme tem pouco a ver com isso."], "body_size": 56},
+  {"book_page": true, "running": "Dale Carnegie", "page_no": 102,
+   "title": "Num jantar, ele conheceu um **botânico.**",
+   "body": ["Ouviu-o falar de plantas durante horas. Quase não abriu a boca.", "No fim da noite, o homem elogiou-o como alguém muito interessante para conversar.", "Daqui saem 4 hábitos."], "body_size": 54},
+  {"book_page": true, "running": "Dale Carnegie", "page_no": 103,
+   "title": "1. Interesse-se **a sério** pelos outros.",
+   "body": ["Na festa do serviço, pergunte ao colega como vai o filho que entrou na universidade.", "E espere pela resposta toda."], "body_size": 56},
+  {"book_page": true, "running": "Dale Carnegie", "page_no": 104,
+   "title": "2. Diga o **nome** da pessoa.",
+   "body": ["Para cada um, o próprio nome é o som mais importante que existe.", "O segurança, a senhora da banca, o cobrador do chapa. Repare na cara deles."], "body_size": 56},
+  {"book_page": true, "running": "Dale Carnegie", "page_no": 105,
+   "title": "3. Ouça mais do que **fala.**",
+   "body": ["Como no jantar do botânico.", "Quem se sente ouvido sai convencido de que teve uma óptima conversa consigo.", "O 4.º é o mais difícil."], "body_size": 56},
+  {"book_page": true, "running": "Dale Carnegie", "page_no": 106,
+   "title": "4. Faça o outro sentir-se **importante.**",
+   "body": ["Com sinceridade. Um elogio falso nota-se de longe.", "Agradeça à tia que cozinhou. E diga o nome do prato."], "body_size": 56},
+  {"title_size": 84,
+   "title": "Neste Dezembro, qual vai **experimentar?**",
+   "body": ["1, 2, 3 ou 4? Responda nos comentários.", "Envie a quem tem muitas festas este mês.", "Como Fazer Amigos e Influenciar Pessoas, de Dale Carnegie.", "Leia. **Regresse a si.**"], "body_size": 48}
+ ]
+}
