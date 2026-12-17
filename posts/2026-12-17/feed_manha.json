@@ -1,0 +1,31 @@
+{
+ "out": "posts/2026-12-17/feed_manha.mp4",
+ "audio": "sons/som_04_sextante_vida_com_proposito.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {"kind": "photo", "photo": "fotos/livros/a-republica_calmo.jpg", "crop": [395, 225, 985, 1210], "dur": 4.2,
+   "type": 1.2, "size": 64, "boxed": true,
+   "lines": [[["Dê-me um sinal para", false]], [["largar o ", false], ["telemóvel.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/a-republica_calmo.jpg", "crop": [430, 300, 960, 1000], "dur": 3.6,
+   "boxed": true, "align": "left", "text_y": 300,
+   "lines": [[["Platão já tinha avisado", false]], [["há ", false], ["2 400 anos.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/a-republica_calmo.jpg", "crop": [380, 200, 1000, 1240], "dur": 3.8,
+   "boxed": true, "align": "right", "text_y": 280,
+   "lines": [[["Pessoas presas numa caverna,", false]], [["a olhar ", false], ["só para uma parede.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/a-republica_calmo.jpg", "crop": [400, 260, 980, 1150], "dur": 3.8,
+   "boxed": true, "text_y": 250,
+   "lines": [[["Viam sombras a passar", false]], [["e achavam que ", false], ["era a vida.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/a-republica_calmo.jpg", "crop": [430, 300, 960, 1000], "dur": 3.6,
+   "boxed": true, "align": "left", "text_y": 300,
+   "lines": [[["Um deles conseguiu sair.", false]], [["A luz ", false], ["doeu-lhe nos olhos.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/a-republica_calmo.jpg", "crop": [395, 225, 985, 1210], "dur": 3.8,
+   "boxed": true, "align": "right", "text_y": 280,
+   "lines": [[["Voltou para avisar os outros.", false]], [["E ", false], ["riram-se dele.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/a-republica_calmo.jpg", "crop": [380, 200, 1000, 1240], "dur": 4.0,
+   "boxed": true, "text_y": 250,
+   "lines": [[["Hoje a parede", false]], [["cabe na ", false], ["palma da mão.", true]]]},
+  {"kind": "outro", "dur": 4.2, "sub": "Quantas horas passou hoje a olhar para a parede?"}
+ ]
+}
