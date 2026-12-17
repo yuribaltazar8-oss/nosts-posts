@@ -1,0 +1,70 @@
+{
+ "light": true,
+ "out": "posts/2026-12-17",
+ "name": "feed_tarde",
+ "slides": [
+  {
+   "kicker": "MOÇAMBIQUE QUE LÊ",
+   "title_size": 100,
+   "title": "Há livros moçambicanos que o mundo já **premiou.**",
+   "body": [
+    "E muitos moçambicanos nunca os abriram."
+   ],
+   "body_size": 62
+  },
+  {
+   "title": "Deviam estar em todas as casas.",
+   "body": [
+    "Não são livros difíceis. São as nossas histórias, contadas por quem nasceu aqui.",
+    "Comece por estes 4. O último abriu a porta aos outros."
+   ],
+   "body_size": 56
+  },
+  {
+   "title_size": 76,
+   "title": "1. Terra Sonâmbula, de **Mia Couto**",
+   "body": [
+    "Um velho e um rapaz fogem da guerra. Na estrada, encontram uns cadernos ao lado de um morto.",
+    "Um júri internacional pô-lo entre os 12 melhores livros africanos do século XX."
+   ],
+   "body_size": 50
+  },
+  {
+   "title_size": 76,
+   "title": "2. Balada de Amor ao Vento, de **Paulina Chiziane**",
+   "body": [
+    "Saiu em 1990. Foi o primeiro romance publicado por uma mulher moçambicana.",
+    "Em 2021, a autora recebeu o Prémio Camões."
+   ],
+   "body_size": 50
+  },
+  {
+   "title_size": 76,
+   "title": "3. Nós Matámos o Cão Tinhoso, de **Luís Bernardo Honwana**",
+   "body": [
+    "Contos de 1964. Um grupo de rapazes é chamado a matar um cão velho e doente.",
+    "Parece uma história pequena. Fica consigo durante anos."
+   ],
+   "body_size": 50
+  },
+  {
+   "title_size": 80,
+   "title": "4. O poeta de Maputo: **José Craveirinha**",
+   "body": [
+    "Em 1991, foi o primeiro escritor africano a receber o Prémio Camões.",
+    "Depois dele, vieram Mia Couto e Paulina Chiziane."
+   ],
+   "body_size": 52
+  },
+  {
+   "title_size": 90,
+   "title": "Quantos destes já leu?",
+   "body": [
+    "Responda com um número: **0, 1, 2, 3 ou 4.**",
+    "Envie a quem diz que não há bons livros moçambicanos.",
+    "Leia. **Regresse a si.**"
+   ],
+   "body_size": 52
+  }
+ ]
+}
