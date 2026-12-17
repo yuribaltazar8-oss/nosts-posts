@@ -76,6 +76,11 @@ Números maduros: Café com Deus Pai 14/12 subiu para 307 de alcance (1 partilha
 Leitura: as partilhas vêm de identificação ("quem ama demais", "cansou-se de ser forte"); o reel de dinheiro e o explicativo de saudade não geraram guardados. → Hoje: copiar a lista com 1 frase de identificação por livro, mas em estrutura nova ("Livros como pessoas que conhece") com humor leve de família/Natal e pergunta 1–4 + "envie a quem…".
 Hoje (16/12): reel A capa "Em todas as ceias de Natal há estas 4 pessoas. Uma delas é você." – Deixa pra Lá, O Poder do Agora, O Pequeno Príncipe, Mulher em Queda, som_06.
 
+Actualizado 17/12 (qui). Ontem (16/12) – dia muito fraco nos reels: reel 06:55 "Em todas as ceias de Natal há estas 4 pessoas" = 0,8 (alcance 121; 0 guardados; skip 67,5%) · explicativo 13:18 Ikigai "Você correu o ano inteiro" = 0 (51; skip 87% – PIOR) · carrossel 19:54 Carnegie amizade book_page = 13,5 (96 em ~11 h; 1 partilha; 9 interacções) – MELHOR. Carrossel extra 17/12 02:00 "estratégia e hábitos" (fora do log) = 32 de alcance em ~5 h, 1 guardado, 1 partilha.
+Números maduros: Noites Brancas 04/12 = 1 227 de alcance (7 partilhas, 9 guardados) continua o melhor dos 14 dias · Criança Interior 09/12 = 657 · Uma Vida com Propósitos 05/12 = 557 (melhor reel) · lista 5 livros 09/12 = 423, skip 54,8%. Reels dos últimos 3 dias todos < 215 de alcance e quase 0 guardados; os explicativos de Ikigai/Cicatrizes ficam < 115.
+Leitura: humor de família em lista não pegou; o que ainda dá partilhas são os carrosséis em papel com lições e os clássicos com história (Epicteto 30/11, Noites Brancas). → Hoje: clássico contado como história curta com tensão (Platão, caverna) + trend nova "Give Me a Sign", livro na mão (B mão), pergunta de resposta numérica.
+Hoje (17/12): reel B mão "Dê-me um sinal para largar o telemóvel." – A República (Platão), alegoria da caverna, som_04.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.

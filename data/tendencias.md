@@ -121,3 +121,10 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 |---|---|---|
 | "Livros como pessoas que conhece" + época de festas em família (faltam 9 dias para o Natal) | "Em todas as ceias de Natal há estas 4 pessoas. Uma delas é você." – 1 livro por pessoa + twist | 16/12 feed_manha (Deixa pra Lá, O Poder do Agora, O Pequeno Príncipe, Mulher em Queda) |
 | "Give Me a Sign" / "This right here? 10/10" (de 14/12, ainda por usar) | story ou reel curto com livro na mão | |
+
+## 17/12/2026 (pesquisa rápida: BookTok 2026 – Rolling Stone, Book Riot; notícias de Moçambique 48 h = política (posse/OE2026, RTP) – evitadas; sem trend nova forte)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| "Give Me a Sign" (de 14/12) | "Dê-me um sinal para largar o telemóvel." → o livro aparece (Platão, caverna) | 17/12 feed_manha (A República) |
+| "This right here? 10/10" (de 14/12, ainda por usar) | livro na mão + "10/10 para quem…" – story/reel curto | |
+| Gratidão / "o livro que mais me ensinou em 2026" (fim de ano, faltam 14 dias) | pergunta de fim de ano no story/legenda | |
