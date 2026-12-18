@@ -128,3 +128,11 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 | "Give Me a Sign" (de 14/12) | "Dê-me um sinal para largar o telemóvel." → o livro aparece (Platão, caverna) | 17/12 feed_manha (A República) |
 | "This right here? 10/10" (de 14/12, ainda por usar) | livro na mão + "10/10 para quem…" – story/reel curto | |
 | Gratidão / "o livro que mais me ensinou em 2026" (fim de ano, faltam 14 dias) | pergunta de fim de ano no story/legenda | |
+
+## 18/12/2026 (pesquisa rápida: blog.mean.ceo dez. 2026, Rolling Stone BookTok 2026, nssmag "end of brainrot" 28/12/2025; notícias de Moçambique 48 h = política/OE2026 (RTP) – evitadas)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| "Fim do brainrot" / regresso à leitura e aos clubes do livro em 2026 (nssmag; Eventbrite: eventos de clubes do livro +31 %) | estudo real sobre leitura + "onde estão os seus 30 minutos?" | 18/12 feed_manha (A Única Coisa, estudo Yale) |
+| "This right here? 10/10" (de 14/12, ainda por usar) | livro na mão + "10/10 para quem…" – story/reel curto | |
+| Gratidão / "o livro que mais me ensinou em 2026" (fim de ano, faltam 13 dias) | pergunta de fim de ano no story/legenda | |
+

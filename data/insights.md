@@ -81,6 +81,10 @@ Números maduros: Noites Brancas 04/12 = 1 227 de alcance (7 partilhas, 9 guarda
 Leitura: humor de família em lista não pegou; o que ainda dá partilhas são os carrosséis em papel com lições e os clássicos com história (Epicteto 30/11, Noites Brancas). → Hoje: clássico contado como história curta com tensão (Platão, caverna) + trend nova "Give Me a Sign", livro na mão (B mão), pergunta de resposta numérica.
 Hoje (17/12): reel B mão "Dê-me um sinal para largar o telemóvel." – A República (Platão), alegoria da caverna, som_04.
 
+Actualizado 18/12 (sex). SEM DADOS: o Windsor pausou as leituras (plano Free = 1 conta; estão ligadas 2 – instagram + tiktok_organic). Ranking e números de 17/12 não actualizados – o Yuri tem de desligar a conta TikTok no Windsor ou mudar de plano.
+Leitura (com os dados até 17/12): carrosséis em papel e clássicos com história continuam à frente; reels < 215 de alcance. → Hoje: estudo real (sexta "O que a leitura faz") com número forte no gancho, 1 livro de muito stock, modelo A capa.
+Hoje (18/12): reel A capa "Quem lia livros viveu quase 2 anos mais." – estudo Yale 2016 + A Única Coisa (proteger 30 min), som_10.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.
