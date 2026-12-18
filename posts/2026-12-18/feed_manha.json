@@ -1,0 +1,230 @@
+{
+ "out": "posts/2026-12-18/feed_manha.mp4",
+ "audio": "sons/som_10_slowed_version.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {
+   "kind": "cover",
+   "cover": "a-unica-coisa",
+   "dur": 4.6,
+   "size": 64,
+   "bg_clip": "fotos/videos/cicatrizes-pagina-aberta.mp4",
+   "start": 0,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Quem lia livros viveu",
+      false
+     ]
+    ],
+    [
+     [
+      "quase 2 anos mais.",
+      false
+     ]
+    ]
+   ],
+   "type": 1.4
+  },
+  {
+   "kind": "cover",
+   "cover": "a-unica-coisa",
+   "dur": 3.6,
+   "size": 60,
+   "bg_clip": "fotos/videos/cicatrizes-pagina-aberta.mp4",
+   "start": 2,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Yale seguiu 3 635 adultos",
+      false
+     ]
+    ],
+    [
+     [
+      "durante 12 anos.",
+      false
+     ]
+    ]
+   ],
+   "align": "left",
+   "text_y": 300
+  },
+  {
+   "kind": "cover",
+   "cover": "a-unica-coisa",
+   "dur": 4.2,
+   "size": 54,
+   "bg_clip": "fotos/videos/cicatrizes-pagina-aberta.mp4",
+   "start": 4,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Quem lia livros teve",
+      false
+     ]
+    ],
+    [
+     [
+      "menos 20 % de risco de morrer.",
+      false
+     ]
+    ]
+   ],
+   "align": "right",
+   "text_y": 270
+  },
+  {
+   "kind": "cover",
+   "cover": "a-unica-coisa",
+   "dur": 4.0,
+   "size": 56,
+   "bg_clip": "fotos/videos/cicatrizes-pagina-aberta.mp4",
+   "start": 6,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Jornais e revistas",
+      false
+     ]
+    ],
+    [
+     [
+      "não deram o mesmo resultado.",
+      false
+     ]
+    ]
+   ],
+   "text_y": 240
+  },
+  {
+   "kind": "cover",
+   "cover": "a-unica-coisa",
+   "dur": 3.8,
+   "size": 60,
+   "bg_clip": "fotos/videos/cicatrizes-pagina-aberta.mp4",
+   "start": 8,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Até 30 minutos por dia",
+      false
+     ]
+    ],
+    [
+     [
+      "já fazia diferença.",
+      false
+     ]
+    ]
+   ],
+   "align": "left",
+   "text_y": 290
+  },
+  {
+   "kind": "cover",
+   "cover": "a-unica-coisa",
+   "dur": 3.6,
+   "size": 64,
+   "bg_clip": "fotos/videos/cicatrizes-pagina-aberta.mp4",
+   "start": 10,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "O difícil é encontrar",
+      false
+     ]
+    ],
+    [
+     [
+      "esses 30 minutos.",
+      false
+     ]
+    ]
+   ],
+   "text_y": 260
+  },
+  {
+   "kind": "cover",
+   "cover": "a-unica-coisa",
+   "dur": 4.4,
+   "size": 54,
+   "bg_clip": "fotos/videos/cicatrizes-pagina-aberta.mp4",
+   "start": 3,
+   "bg_blur": 20,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "A Única Coisa ensina:",
+      false
+     ]
+    ],
+    [
+     [
+      "marque esse tempo e proteja-o.",
+      false
+     ]
+    ]
+   ],
+   "align": "right",
+   "text_y": 280
+  },
+  {
+   "kind": "outro",
+   "dur": 3.6,
+   "sub": "Quantos minutos leu ontem?",
+   "bg_clip": "fotos/videos/cicatrizes-pagina-aberta.mp4",
+   "start": 5
+  }
+ ]
+}
