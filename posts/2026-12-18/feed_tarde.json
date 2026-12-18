@@ -1,0 +1,30 @@
+{
+"light": true,
+"out": "posts/2026-12-18",
+"name": "feed_tarde",
+"slides": [
+{"title_size": 108,
+ "title": "Em 2026, o medo decidiu mais coisas do que **você.**",
+ "body": ["Faça as contas com calma."],
+ "body_size": 60},
+{"title": "Comece pelas pequenas.",
+ "body": ["A mensagem que escreveu e apagou.", "O curso que passou para o ano.", "O «não» que engoliu na reunião.", "Parece pouco. Mas a lista continua."],
+ "body_size": 56},
+{"title": "Depois, as grandes.",
+ "body": ["O negócio que ficou no caderno.", "A conversa que a família ainda espera.", "A viagem a Inhambane que era «para quando der»."],
+ "body_size": 56},
+{"title": "O medo fala baixinho.",
+ "body": ["Diz: «Espera mais um pouco.»", "Diz: «E se correr mal?»", "Enquanto escuta, os meses passam. E Dezembro chega sempre mais cedo do que se pensa."],
+ "body_size": 56},
+{"title_size": 80, "title": "Pior do que morrer é **não viver** por medo de dar errado.",
+ "body": ["É com esta frase que abre a sinopse de um dos livros de autoajuda mais lidos de 2026 no Kindle, no Brasil."],
+ "body_size": 46, "book": "fotos/livros/capas/a-vida-e-curta-demais.png", "book_h": 540},
+{"title": "Ainda faltam 13 dias.",
+ "body": ["Chega para enviar a mensagem.", "Para fazer a pergunta.", "Para marcar a data do que vai começar.", "Iandê Albuquerque chama a isto **coragem.**"],
+ "body_size": 56},
+{"title_size": 84,
+ "title": "O que é que o medo lhe tirou este ano? **Uma palavra.**",
+ "body": ["Envie a quem precisa de coragem para 2027.", "Leia. **Regresse a si.**"],
+ "body_size": 52}
+]
+}
