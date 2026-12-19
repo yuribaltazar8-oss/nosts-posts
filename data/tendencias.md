@@ -136,3 +136,10 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 | "This right here? 10/10" (de 14/12, ainda por usar) | livro na mão + "10/10 para quem…" – story/reel curto | |
 | Gratidão / "o livro que mais me ensinou em 2026" (fim de ano, faltam 13 dias) | pergunta de fim de ano no story/legenda | |
 
+
+## 19/12/2026 (pesquisa rápida: SocialPilot, blog.mean.ceo dez. 2026, Marketeer BookTok europeu 2026; notícias de Moçambique 48 h = só política – evitadas; sem trend nova forte)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| Lista de identificação "…para quem chora no banho e sorri no trabalho" (de 09/12) + "10/10 para quem…" | 1 frase de dor por livro, 4 livros | 19/12 feed_manha (Cicatrizes, Deixa pra Lá, Pequeno Príncipe, Lado Calmo) |
+| Gratidão / "o livro que mais me ensinou em 2026" (faltam 12 dias) | pergunta de fim de ano no story/legenda | |
+| Natal a 6 dias (25/12) | story de véspera a 24/12; post do dia a 25/12 (livro como presente, ler em família) | |

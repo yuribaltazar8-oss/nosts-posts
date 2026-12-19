@@ -85,6 +85,10 @@ Actualizado 18/12 (sex). SEM DADOS: o Windsor pausou as leituras (plano Free = 1
 Leitura (com os dados até 17/12): carrosséis em papel e clássicos com história continuam à frente; reels < 215 de alcance. → Hoje: estudo real (sexta "O que a leitura faz") com número forte no gancho, 1 livro de muito stock, modelo A capa.
 Hoje (18/12): reel A capa "Quem lia livros viveu quase 2 anos mais." – estudo Yale 2016 + A Única Coisa (proteger 30 min), som_10.
 
+Actualizado 19/12 (sáb). SEM DADOS de novo: o Windsor continua com as leituras pausadas (plano Free = 1 conta; ligadas instagram + tiktok_organic). Sem ranking de 18/12.
+Leitura (dados até 17/12): a lista com 1 frase de identificação por livro teve a melhor retenção (09/12, skip 55%). → Hoje: repetir essa fórmula com outra dor.
+Hoje (19/12): reel B mão "Sorri no trabalho, mas chora no banho? Estes 4 livros são para si." – Cicatrizes, Deixa pra Lá, O Pequeno Príncipe, O Lado Calmo da Vida, som_02.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.
