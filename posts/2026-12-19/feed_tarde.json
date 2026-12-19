@@ -1,0 +1,21 @@
+{
+ "light": true,
+ "out": "posts/2026-12-19",
+ "name": "feed_tarde",
+ "slides": [
+  {"title_size": 108,
+   "title": "Em Janeiro promete mudar. Em Fevereiro já **desistiu.**",
+   "body": ["O ano acaba daqui a 12 dias.", "Antes de fazer a lista, leia isto."], "body_size": 56},
+  {"title": "Há um livro que explica porque a lista falha.",
+   "body": ["Mark Manson escreveu-o com um título que não se diz em voz alta.", "Tem 3 ideias para não repetir o ano.", "A 3.ª é a mais difícil."], "body_size": 58},
+  {"title": "1. Não espere ter **vontade.**",
+   "body": ["Quem espera pela motivação fica sentado à espera.", "Comece por uma coisa pequena, como ler uma página no chapa.", "A vontade aparece depois de agir."], "body_size": 58},
+  {"title": "2. Vai falhar. Faz parte do **caminho.**",
+   "body": ["O primeiro bolo para vender sai mal. A primeira semana a correr custa.", "Quem só aceita acertar à primeira nunca começa."], "body_size": 58},
+  {"title": "3. Diga **não** a mais coisas.",
+   "body": ["Escolher uma coisa obriga a largar outras.", "Quem promete tudo para 2027 chega a Dezembro sem nada feito."], "body_size": 58},
+  {"title_size": 84,
+   "title": "Uma promessa cumprida vale mais do que dez **escritas.**",
+   "body": ["Qual destas leva para 2027? 1,\u00a02\u00a0ou\u00a03?", "Envie a quem já tem a lista feita.", "A Sutil Arte de Ligar o F*da-se, de Mark Manson.", "Leia. **Regresse a si.**"], "body_size": 48}
+ ]
+}
