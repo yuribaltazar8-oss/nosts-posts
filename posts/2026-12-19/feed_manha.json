@@ -1,0 +1,190 @@
+{
+ "out": "posts/2026-12-19/feed_manha.mp4",
+ "audio": "sons/som_02_curto.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {
+   "kind": "cover",
+   "cover": "somente-quem-carrega-cicatrizes",
+   "dur": 3.8,
+   "bg_clip": "fotos/videos/cicatrizes-pagina-aberta.mp4",
+   "start": 0,
+   "focus": 0.8,
+   "type": 1.4,
+   "size": 62,
+   "boxed": true,
+   "text_y": 230,
+   "lines": [
+    [
+     [
+      "Sorri no trabalho,",
+      false
+     ]
+    ],
+    [
+     [
+      "mas ",
+      false
+     ],
+     [
+      "chora no banho?",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "somente-quem-carrega-cicatrizes",
+   "dur": 3.0,
+   "bg_clip": "fotos/videos/cicatrizes-pagina-aberta.mp4",
+   "start": 3.8,
+   "boxed": true,
+   "align": "left",
+   "text_y": 300,
+   "lines": [
+    [
+     [
+      "Estes 4 livros",
+      false
+     ]
+    ],
+    [
+     [
+      "são ",
+      false
+     ],
+     [
+      "para si.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "cover",
+   "cover": "somente-quem-carrega-cicatrizes",
+   "dur": 3.8,
+   "bg_clip": "fotos/videos/cicatrizes-pagina-aberta.mp4",
+   "start": 6.8,
+   "boxed": true,
+   "text_y": 230,
+   "lines": [
+    [
+     [
+      "1. Para quem guarda dores",
+      false
+     ]
+    ],
+    [
+     [
+      "que ",
+      false
+     ],
+     [
+      "ninguém vê.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/deixa-pra-la_anuncio.jpg",
+   "crop": [
+    380,
+    280,
+    985,
+    1170
+   ],
+   "dur": 4.0,
+   "boxed": true,
+   "align": "right",
+   "text_y": 280,
+   "lines": [
+    [
+     [
+      "2. Para quem vive a tentar",
+      false
+     ]
+    ],
+    [
+     [
+      "agradar a todos.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/o-pequeno-principe_anuncio.jpg",
+   "crop": [
+    385,
+    250,
+    1000,
+    1165
+   ],
+   "dur": 4.0,
+   "boxed": true,
+   "align": "left",
+   "text_y": 260,
+   "lines": [
+    [
+     [
+      "3. Para quem cresceu depressa",
+      false
+     ]
+    ],
+    [
+     [
+      "e ",
+      false
+     ],
+     [
+      "deixou de sonhar.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "fotos/livros/o-lado-calmo-da-vida_anuncio.jpg",
+   "crop": [
+    395,
+    290,
+    1000,
+    1170
+   ],
+   "dur": 4.0,
+   "boxed": true,
+   "text_y": 250,
+   "lines": [
+    [
+     [
+      "4. Para quem vive no barulho",
+      false
+     ]
+    ],
+    [
+     [
+      "e ",
+      false
+     ],
+     [
+      "precisa de calma.",
+      true
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "outro",
+   "dur": 4.2,
+   "sub": "Qual destes é você? 1, 2, 3 ou 4?"
+  }
+ ]
+}
