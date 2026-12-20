@@ -153,3 +153,8 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 | Balanço do ano + "previsões 2027" | "O livro que marcou o seu ano" (31/12) e lista de leituras para 2027 (1/1) | |
 | Revelar aos poucos / mensagem escondida | texto que se revela devagar sobre a capa | |
 Sons em alta (SocialPilot 14/12): instrumentais calmos "Hot Cocoa Swing" e "December Magic" (Peaceful Reveries) – os que melhor servem uma livraria; "Snowman (Slowed Down)" (Sia), "Human Nature" (Michael Jackson), "Holly Jolly Christmas" (Bublé), "Last Christmas" (Wham!), "Flower In A Hurricane" (GTA VI score). Pedir ao Yuri reels com os 2 instrumentais (contas comerciais podem não ter acesso às músicas de editora).
+
+## 20/12/2026 (feed_tarde)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| "Red flag ou green flag?" (banco de trends do CLAUDE.md) – edição leitores | 5 hábitos de leitor + green flag final (livro de presente) | 20/12 feed_tarde (O Lado Calmo da Vida) |
