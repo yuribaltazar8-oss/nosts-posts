@@ -1,0 +1,33 @@
+{
+"light": true,
+"out": "posts/2026-12-20",
+"name": "feed_tarde",
+"slides": [
+{"book_page": true, "running": "A pergunta de domingo", "page_no": 201, "title_size": 104,
+ "title": "Dobrar a ponta da página: **red flag** ou green flag?",
+ "body": ["Há leitores que já discutiram por menos.", "Vêm mais 5. Responda a cada uma com uma cor."], "body_size": 56},
+{"book_page": true, "running": "Red flag ou green flag?", "page_no": 202,
+ "title": "1. Empresta um livro e marca a **data** para o receber de volta.",
+ "body": ["Exagero?", "Quem já perdeu um livro para sempre acha que não."], "body_size": 56},
+{"book_page": true, "running": "Red flag ou green flag?", "page_no": 203,
+ "title": "2. Lê a **última página** antes da primeira.",
+ "body": ["Diz que é para saber se vale a pena.", "Os outros leitores chamam-lhe crime."], "body_size": 56},
+{"book_page": true, "running": "Red flag ou green flag?", "page_no": 204,
+ "title": "3. Sublinha a caneta um livro **emprestado.**",
+ "body": ["O dono só descobre em casa.", "Já não há nada a fazer."], "body_size": 56},
+{"book_page": true, "running": "Red flag ou green flag?", "page_no": 205,
+ "title": "4. Pergunta «Já acabou?» quando o outro ainda vai a **meio.**",
+ "body": ["Todos os dias.", "Ao pequeno-almoço, ao jantar e por mensagem."], "body_size": 56},
+{"book_page": true, "running": "Red flag ou green flag?", "page_no": 206,
+ "title": "5. Lê no chapa, de pé, segurando o livro **com uma mão.**",
+ "body": ["Equilíbrio de profissional.", "Falta uma. E essa não divide ninguém."], "body_size": 56},
+{"book_page": true, "running": "Green flag", "page_no": 207, "title_size": 84,
+ "title": "Oferecer um **livro** neste Natal.",
+ "body": ["Faltam 5 dias. Para quem correu o ano inteiro:", "O Lado Calmo da Vida, de Lucas Wilde."],
+ "body_size": 46, "book": "fotos/livros/capas/o-lado-calmo-da-vida.png", "book_h": 400},
+{"title_size": 84,
+ "title": "E as suas respostas? **1 a 5.**",
+ "body": ["Exemplo: 1 green, 2 red…", "Envie a quem dobra páginas sem pedir desculpa.", "Leia. **Regresse a si.**"],
+ "body_size": 52}
+]
+}
