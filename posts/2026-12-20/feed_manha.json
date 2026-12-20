@@ -1,0 +1,234 @@
+{
+ "out": "posts/2026-12-20/feed_manha.mp4",
+ "audio": "sons/som_10_slowed_version.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {
+   "kind": "cover",
+   "cover": "o-pequeno-principe",
+   "dur": 4.8,
+   "size": 48,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 1,
+   "bg_blur": 26,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Dezembro disse: corra.",
+      false
+     ]
+    ],
+    [
+     [
+      "Um livro de 1943 perguntou: para onde?",
+      false
+     ]
+    ]
+   ],
+   "align": "center",
+   "text_y": 260,
+   "type": 1.5
+  },
+  {
+   "kind": "cover",
+   "cover": "o-pequeno-principe",
+   "dur": 4.0,
+   "size": 50,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 4,
+   "bg_blur": 26,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Compras, festas, grupo da família,",
+      false
+     ]
+    ],
+    [
+     [
+      "chapa cheio, prendas por embrulhar.",
+      false
+     ]
+    ]
+   ],
+   "align": "left",
+   "text_y": 300
+  },
+  {
+   "kind": "cover",
+   "cover": "o-pequeno-principe",
+   "dur": 3.6,
+   "size": 58,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 7,
+   "bg_blur": 26,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "O Principezinho viu comboios",
+      false
+     ]
+    ],
+    [
+     [
+      "cheios de gente com pressa.",
+      false
+     ]
+    ]
+   ],
+   "align": "right",
+   "text_y": 270
+  },
+  {
+   "kind": "cover",
+   "cover": "o-pequeno-principe",
+   "dur": 4.2,
+   "size": 54,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 10,
+   "bg_blur": 26,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Ninguém sabia o que procurava.",
+      false
+     ]
+    ],
+    [
+     [
+      "Só as crianças olhavam pela janela.",
+      false
+     ]
+    ]
+   ],
+   "align": "center",
+   "text_y": 240
+  },
+  {
+   "kind": "cover",
+   "cover": "o-pequeno-principe",
+   "dur": 4.2,
+   "size": 48,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 13,
+   "bg_blur": 26,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Depois, um vendedor de comprimidos",
+      false
+     ]
+    ],
+    [
+     [
+      "que poupam 53 minutos por semana.",
+      false
+     ]
+    ]
+   ],
+   "align": "left",
+   "text_y": 290
+  },
+  {
+   "kind": "cover",
+   "cover": "o-pequeno-principe",
+   "dur": 4.4,
+   "size": 46,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 16,
+   "bg_blur": 26,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "O Principezinho respondeu:",
+      false
+     ]
+    ],
+    [
+     [
+      "com 53 minutos, ia devagar até uma fonte.",
+      false
+     ]
+    ]
+   ],
+   "align": "center",
+   "text_y": 260
+  },
+  {
+   "kind": "cover",
+   "cover": "o-pequeno-principe",
+   "dur": 4.2,
+   "size": 46,
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 20,
+   "bg_blur": 26,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Este Natal, gaste os seus 53 minutos",
+      false
+     ]
+    ],
+    [
+     [
+      "com quem está à sua mesa.",
+      false
+     ]
+    ]
+   ],
+   "align": "center",
+   "text_y": 280
+  },
+  {
+   "kind": "outro",
+   "dur": 3.8,
+   "sub": "Com quem gastaria os seus 53 minutos?",
+   "bg_clip": "fotos/videos/rebecca-yarros-ali-hazelwood-pilha.mp4",
+   "start": 24
+  }
+ ]
+}
