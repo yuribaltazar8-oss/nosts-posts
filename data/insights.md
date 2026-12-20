@@ -89,6 +89,10 @@ Actualizado 19/12 (sáb). SEM DADOS de novo: o Windsor continua com as leituras 
 Leitura (dados até 17/12): a lista com 1 frase de identificação por livro teve a melhor retenção (09/12, skip 55%). → Hoje: repetir essa fórmula com outra dor.
 Hoje (19/12): reel B mão "Sorri no trabalho, mas chora no banho? Estes 4 livros são para si." – Cicatrizes, Deixa pra Lá, O Pequeno Príncipe, O Lado Calmo da Vida, som_02.
 
+Actualizado 20/12 (dom). SEM DADOS pelo 3.º dia: o Windsor continua com as leituras pausadas (plano Free = 1 conta; ligadas instagram + tiktok_organic). Sem ranking de 19/12 e SEM a revisão de pesos de domingo (não há números desde 17/12) – fica para quando as leituras voltarem.
+Leitura (dados até 17/12): clássicos contados como história curta com tensão + pergunta de resposta fácil continuam a aposta. → Hoje: clássico com cenas concretas (caps. XXII–XXIII) + trend "December Really Said…" + pergunta de 1 palavra (nome).
+Hoje (20/12): reel A capa "Dezembro disse: corra. Um livro de 1943 perguntou: para onde?" – O Pequeno Príncipe, 53 minutos, som_10.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.

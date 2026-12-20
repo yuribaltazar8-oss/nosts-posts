@@ -143,3 +143,13 @@ Sons em alta nos Reels (Buffer, Nov 2026): "All I Want For Christmas Is You" (Ma
 | Lista de identificação "…para quem chora no banho e sorri no trabalho" (de 09/12) + "10/10 para quem…" | 1 frase de dor por livro, 4 livros | 19/12 feed_manha (Cicatrizes, Deixa pra Lá, Pequeno Príncipe, Lado Calmo) |
 | Gratidão / "o livro que mais me ensinou em 2026" (faltam 12 dias) | pergunta de fim de ano no story/legenda | |
 | Natal a 6 dias (25/12) | story de véspera a 24/12; post do dia a 25/12 (livro como presente, ler em família) | |
+
+## 20/12/2026 – revisão de domingo (SocialPilot 14/12, blog.mean.ceo 09/12; notícias de Moçambique 48 h = só política (RTP) – evitadas)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| "December Really Said…" (texto sobre o caos do mês mais cheio; ~1,8M reels, em pico) | "Dezembro disse: corra." → um livro responde | 20/12 feed_manha (O Pequeno Príncipe, 53 minutos) |
+| "ChatGPT Wrapped" → "Retrospectiva de leitura 2026" (a subir) | livro mais vendido, género mais lido, mês com mais leitura – carrossel/story de 31/12 | |
+| Lista de presentes "um livro para cada tipo de leitor" (época) | listas por pessoa – até 24/12 | |
+| Balanço do ano + "previsões 2027" | "O livro que marcou o seu ano" (31/12) e lista de leituras para 2027 (1/1) | |
+| Revelar aos poucos / mensagem escondida | texto que se revela devagar sobre a capa | |
+Sons em alta (SocialPilot 14/12): instrumentais calmos "Hot Cocoa Swing" e "December Magic" (Peaceful Reveries) – os que melhor servem uma livraria; "Snowman (Slowed Down)" (Sia), "Human Nature" (Michael Jackson), "Holly Jolly Christmas" (Bublé), "Last Christmas" (Wham!), "Flower In A Hurricane" (GTA VI score). Pedir ao Yuri reels com os 2 instrumentais (contas comerciais podem não ter acesso às músicas de editora).
