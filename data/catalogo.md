@@ -3,7 +3,9 @@
 Actualizar no início de cada execução: Meta Ads, conta "Yuri e marketing" (2119139675179880),
 anúncios com estado ACTIVE. Ignorar anúncios da Dézir (boxer, renda, fio, algodão, ajustáveis).
 
-Última actualização: 2026-12-02
+Última actualização: 2026-12-21
+
+Anúncios de livros ACTIVE em 21/12/2026: "anucio acervo", "Livros PT – Carrossel 10 cartões", "carrossel cicatrizes v2 (Ganhe o Mundo no 1.º cartão)", "Carrossel 6 clássicos – Natal" (campanha estratégia e hábitos – WhatsApp), "Mulheres Improváveis – vídeo Natal", "mlheres improvaveis anucio", "Vídeo 5 livros Colleen Hoover – presente", "jogo da vida anucio", "livros que e aproximam de Deus". Já não ACTIVE: "anucio classico", "Novo anúncio de Vendas" (Como Mandar à Merda), "anucio 50 livros fbs", English Books. (Novos desde 02/12: Mulheres Improváveis, O Jogo da Vida, livros de fé, 6 clássicos de Natal – confirmar títulos/stock no WhatsApp antes de destacar.)
 
 Anúncios de livros ACTIVE em 02/12/2026: "anucio acervo", "anucio classico", "carrossel cicatrizes v2 (Ganhe o Mundo no 1.º cartão)", "Vídeo 5 livros Colleen Hoover – presente", "Novo anúncio de Vendas" (Como Mandar à Merda), "anucio 50 livros fbs" (de novo ACTIVE), "Livros PT – Carrossel 10 cartões", "English Books – Domina o inglês (PT)", "English Books Carousel – 10 cards" (novos: livros em inglês – confirmar títulos no WhatsApp antes de os destacar).
 

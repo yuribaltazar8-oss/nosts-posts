@@ -158,3 +158,11 @@ Sons em alta (SocialPilot 14/12): instrumentais calmos "Hot Cocoa Swing" e "Dece
 | Tendência / formato | Como adaptar | Usado |
 |---|---|---|
 | "Red flag ou green flag?" (banco de trends do CLAUDE.md) – edição leitores | 5 hábitos de leitor + green flag final (livro de presente) | 20/12 feed_tarde (O Lado Calmo da Vida) |
+
+## 21/12/2026 (pesquisa rápida: SocialPilot 14/12, blog.mean.ceo 09/12 – sem trend nova desde ontem; notícias de Moçambique 48 h = só política (RTP) – evitadas)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| Contas de Janeiro depois das festas (época; faltam 4 dias para o Natal) | dor concreta ("Em Janeiro, ninguém se lembra da ceia. Lembra-se da conta.") + 3 ideias de um livro | 21/12 feed_manha (A Psicologia Financeira) |
+| "Christmas list" / guia de presentes (mean.ceo) | "um livro para cada pessoa da lista" – até 24/12, só se houver vídeo real novo | |
+| Mensagem que se revela devagar ("Pretty Little Liars" text reveal, mean.ceo) | frase escondida que aparece letra a letra sobre a capa | |
+| "ChatGPT Wrapped" → Retrospectiva de leitura 2026 (a subir, ~98K) | carrossel/story de 31/12 | |

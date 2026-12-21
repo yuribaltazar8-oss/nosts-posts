@@ -93,6 +93,10 @@ Actualizado 20/12 (dom). SEM DADOS pelo 3.º dia: o Windsor continua com as leit
 Leitura (dados até 17/12): clássicos contados como história curta com tensão + pergunta de resposta fácil continuam a aposta. → Hoje: clássico com cenas concretas (caps. XXII–XXIII) + trend "December Really Said…" + pergunta de 1 palavra (nome).
 Hoje (20/12): reel A capa "Dezembro disse: corra. Um livro de 1943 perguntou: para onde?" – O Pequeno Príncipe, 53 minutos, som_10.
 
+Actualizado 21/12 (seg). SEM DADOS pelo 4.º dia: o Windsor continua com as leituras pausadas (plano Free = 1 conta; ligadas instagram + tiktok_organic). Sem ranking de 20/12 nem revisão de pesos.
+Leitura (dados até 17/12): "1 livro, N lições" numeradas é a fórmula com mais guardados; o reel de dinheiro de 15/12 rendeu pouco, mas é o único post de dinheiro da semana e o livro estava há 14 dias sem sair. → Hoje: dor concreta e local (contas de Janeiro) + 3 ideias numeradas + pergunta A ou B.
+Hoje (21/12): reel B mão "Em Janeiro, ninguém se lembra da ceia. Lembra-se da conta." – A Psicologia Financeira (Housel), 3 ideias, som_03.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.
