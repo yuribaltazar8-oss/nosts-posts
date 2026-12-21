@@ -1,0 +1,26 @@
+{
+ "out": "posts/2026-12-21/feed_manha.mp4",
+ "audio": "sons/som_03_sextante_proposito_profissional.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {"kind": "cover", "cover": "psicologia-financeira", "dur": 4.0,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4", "start": 1, "focus": 0.8, "bg_blur": 22,
+   "type": 1.4, "size": 62, "boxed": true, "text_y": 230,
+   "lines": [[["Em Janeiro, ninguém", false]], [["se lembra da ceia.", false]]]},
+  {"kind": "cover", "cover": "psicologia-financeira", "dur": 3.2,
+   "bg_clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4", "start": 5, "bg_blur": 22, "boxed": true, "align": "left", "text_y": 300,
+   "lines": [[["Lembra-se ", false], ["da conta.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/psicologia-financeira_anuncio.jpg", "crop": [380,170,1010,1110],
+   "dur": 4.2, "boxed": true, "text_y": 240,
+   "lines": [[["1. Janeiro traz sempre", false]], [["uma surpresa. ", false], ["Deixe margem.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/psicologia-financeira_anuncio.jpg", "crop": [400,200,990,1080],
+   "dur": 4.0, "boxed": true, "align": "right", "text_y": 290,
+   "lines": [[["2. Poupar não precisa", false]], [["de motivo. ", false], ["Ele aparece.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/psicologia-financeira_anuncio.jpg", "crop": [370,150,1020,1130],
+   "dur": 4.6, "boxed": true, "align": "left", "text_y": 260,
+   "lines": [[["3. Gastar para mostrar", false]], [["é a forma mais rápida", false]], [["de ", false], ["ter menos.", true]]]},
+  {"kind": "outro", "dur": 4.2, "sub": "Este Dezembro: margem ou montra?"}
+ ]
+}
