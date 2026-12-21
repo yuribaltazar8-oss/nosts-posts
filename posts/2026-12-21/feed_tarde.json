@@ -1,0 +1,30 @@
+{
+"light": true,
+"out": "posts/2026-12-21",
+"name": "feed_tarde",
+"slides": [
+{"title_size": 104,
+ "title": "Este Natal, alguém vai jantar **sozinho.**",
+ "body": ["E ao telefone vai dizer que está tudo bem.", "Talvez seja alguém que conhece."],
+ "body_size": 60},
+{"title": "Longe da terra, por causa do **trabalho.**",
+ "body": ["A família em Inhambane, em Nampula, em Tete.", "A passagem ficou cara demais este ano."],
+ "body_size": 58},
+{"title": "Às 20h chega a **foto** da mesa cheia.",
+ "body": ["No grupo da família, todos sorriem.", "A pessoa responde com um coração e apaga o ecrã."],
+ "body_size": 58},
+{"title": "A manhã de 25 é a mais **calada** do ano.",
+ "body": ["Sem panelas, sem primos, sem barulho.", "Só uma chávena e o tempo a passar devagar."],
+ "body_size": 58},
+{"title": "Há quem use esse silêncio para **conversar** com Deus.",
+ "body": ["Um café, uma página, uma oração curta.", "Muita gente começa assim os dias difíceis."],
+ "body_size": 58},
+{"title": "Café com Deus Pai foi escrito para essas **manhãs.**",
+ "body": ["Uma mensagem curta para cada dia do ano: um trecho da Bíblia, uma reflexão e uma oração.", "Em 2024, foi o livro mais vendido do Brasil."],
+ "body_size": 54},
+{"title_size": 92,
+ "title": "Já passou um Natal longe de **casa?**",
+ "body": ["Responda SIM ou NÃO.", "Envie a quem está longe este ano.", "Leia. **Regresse a si.**"],
+ "body_size": 54}
+]
+}
