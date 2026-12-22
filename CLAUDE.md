@@ -44,6 +44,25 @@ aprovado pelo Yuri, publicar esse (como está) em vez de criar um novo, e seguir
    livro mencionado, foto usada, media_id) e fazer commit + push.
 9. **Avisar o Yuri** em 2–3 linhas: o que foi publicado e, no slot feed_manha, o resultado dos posts de ontem.
 
+## ⚠️ CADÊNCIA NOVA – 1 PUBLICAÇÃO NO FEED POR DIA (Yuri, 22/12/2026) – manda sobre todas as cadências abaixo
+"Não publique 2 publicações por dia… um dia vídeo, um dia carrossel."
+- **Só o slot `feed_manha` (06:45) publica no feed.** Os slots `reel_meio` e `feed_tarde` estão desligados; se algum
+  correr por engano, não publicar nada. Story (12:37) e comentários continuam.
+- **Alternar dia a dia**: ver no `data/log.csv` o formato do último post de feed. Se foi vídeo → hoje **carrossel**;
+  se foi carrossel → hoje **vídeo** (reel explicativo `engine/explica.py` ou Sextante, regras de reels abaixo).
+- **Carrossel = "VITRINE" de livros disponíveis** (`engine/vitrine.py`, ver cabeçalho), 8 a 10 livros fortes de
+  `data/stock.md` (nunca esgotados):
+  - Imagem 1: hook chamativo em cor viva – amarelo, preto e branco (sem laranja nem vermelho).
+  - Uma imagem por livro: a **foto real bonita enviada pelo Yuri** (`fotos/livros/vitrine/<slug>.jpg`), sem outras
+    edições. Só se escreve por cima **uma frase forte sobre o que o livro fala** (3.ª pessoa, profunda, como
+    "Ele não era pobre de dinheiro. Era pobre de ideias."), a seta ondulada para o livro e "Nostos Livraria" + WhatsApp.
+    **SEM PREÇO** nas imagens (o preço pode ir na legenda). Modelo: anúncio "Quem Pensa Enriquece" do Yuri, sem preço.
+  - Última: CTA (qual leva para casa? WhatsApp, "Leia. Regresse a si.").
+  - Não repetir o mesmo conjunto de livros em carrosséis seguidos; rodar todo o stock.
+  - Enquanto `fotos/livros/vitrine/` tiver menos de 8 fotos, nos dias de carrossel usar o carrossel papel-de-livro
+    (`escuro.py` light) e pedir as fotos que faltam no aviso.
+- Registar no log `format` = `video` ou `carousel` para a alternância funcionar.
+
 ## Viral e sem repetição (Yuri, 28/11/2026: "procure sempre assuntos mais virais… tem sido muito repetitivo")
 - **Todos os dias** (slot feed_manha): 2–3 pesquisas web de tendências (Reels/TikTok, BookTok, notícias de livros,
   Moçambique) e actualizar `data/tendencias.md`. Ao domingo, revisão completa.
