@@ -1,0 +1,55 @@
+{
+ "out": "posts/2026-12-22",
+ "name": "vitrine",
+ "hook": {
+  "kicker": "10 livros",
+  "title": "que deviam estar em todas as casas de Moçambique",
+  "sub": "Deslize →"
+ },
+ "books": [
+  {
+   "photo": "fotos/livros/vitrine/a-coragem-de-nao-agradar.jpg",
+   "text": "Ela vivia para agradar a todos. E esqueceu-se de viver para si."
+  },
+  {
+   "photo": "fotos/livros/vitrine/como-fazer-amigos.jpg",
+   "text": "Ele tinha razão em tudo. E ninguém gostava de estar perto dele."
+  },
+  {
+   "photo": "fotos/livros/vitrine/acolhendo-sua-crianca-interior.jpg",
+   "text": "Ela cresceu. Mas a dor de criança nunca a deixou."
+  },
+  {
+   "photo": "fotos/livros/vitrine/o-poder-do-habito.jpg",
+   "text": "Ele não escolhia o que fazia. Os hábitos escolhiam por ele."
+  },
+  {
+   "photo": "fotos/livros/vitrine/mindset.jpg",
+   "text": "Ele achava que talento nasce feito. Por isso desistia à primeira queda."
+  },
+  {
+   "photo": "fotos/livros/vitrine/a-arte-da-guerra.jpg",
+   "text": "Ele lutava todas as batalhas. O sábio escolhe as que valem a pena."
+  },
+  {
+   "photo": "fotos/livros/vitrine/verity.jpg",
+   "text": "Ela encontrou um manuscrito escondido. E desejou nunca o ter lido."
+  },
+  {
+   "photo": "fotos/livros/vitrine/comece-pelo-porque.jpg",
+   "text": "Ninguém comprava o que ele fazia. Compravam o porquê."
+  },
+  {
+   "photo": "fotos/livros/vitrine/a-arte-de-argumentar.jpg",
+   "text": "Ele perdia todas as discussões. Mesmo quando tinha razão."
+  },
+  {
+   "photo": "fotos/livros/vitrine/os-irmaos-karamazov.jpg",
+   "text": "Três irmãos. Um pai odiado. E um crime que divide a família."
+  }
+ ],
+ "cta": {
+  "title": "Qual destes leva para casa?",
+  "sub": "Peça pelo WhatsApp 87 943 1217. Entregamos em Maputo, Matola e todo o país."
+ }
+}

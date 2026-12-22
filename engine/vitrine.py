@@ -82,18 +82,38 @@ def footer(d, img):
 
 
 def book_slide(b, seed):
-    img = ImageOps.fit(Image.open(os.path.join(R, b["photo"])).convert("RGB"), (W, H),
-                       centering=tuple(b.get("center", (0.5, 0.5))))
+    """Foto real inteira na altura do quadro, encostada à direita; as margens são a própria foto desfocada
+    (como os *_4x5 aprovados). O texto fica na coluna livre da esquerda – nunca por cima do livro."""
+    from PIL import ImageFilter
+    src = Image.open(os.path.join(R, b["photo"])).convert("RGB")
+    src = ImageOps.exif_transpose(src)
+    pw = int(H * src.width / src.height)
+    if pw >= W * 0.97:   # foto já larga: recorte normal
+        img = ImageOps.fit(src, (W, H), centering=tuple(b.get("center", (0.5, 0.5))))
+        x0 = 0; pw = W
+    else:
+        bg = ImageOps.fit(src, (W, H)).filter(ImageFilter.GaussianBlur(28))
+        img = bg
+        ph = src.resize((pw, H))
+        x0 = W - pw
+        mask = Image.new("L", (pw, H), 255); md = ImageDraw.Draw(mask)
+        for i in range(70):
+            md.line((i, 0, i, H), fill=int(255 * i / 70))
+        img.paste(ph, (x0, 0), mask)
     d = ImageDraw.Draw(img)
-    f = F("SpecialElite-Regular.ttf", b.get("size", 58))
-    lines = wrap(d, b["text"], f, b.get("text_w", 430))
-    x, y = 46, 56; lh = int(f.size * 1.08)
-    col = tone(img, (x, y, x + 440, y + lh * len(lines)))
+    colw = max(330, x0 + int(pw * 0.18)) if x0 else b.get("text_w", 430)
+    size = b.get("size", 54 if x0 else 58)
+    f = F("SpecialElite-Regular.ttf", size)
+    lines = wrap(d, b["text"], f, colw - 60)
+    x, y = 46, 70; lh = int(f.size * 1.12)
+    col = tone(img, (x, y, x + colw, y + lh * len(lines)))
     for i, ln in enumerate(lines):
         d.text((x, y + i * lh), ln, font=f, fill=col, stroke_width=1, stroke_fill=col)
     ya = y + lh * len(lines) + 40
-    ax, ay = b.get("arrow_to", (0.36, 0.48))
-    arrow(d, (150, ya), (int(ax * W), int(ay * H)), col, seed)
+    ax, ay = b.get("arrow_to", (None, None))
+    tx = int(ax * W) if ax else x0 + int(pw * 0.24)
+    ty = int(ay * H) if ay else int(H * 0.5)
+    arrow(d, (130, ya), (tx, max(ty, ya + 160)), col, seed)
     footer(d, img)
     return img
 
