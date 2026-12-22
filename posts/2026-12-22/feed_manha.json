@@ -1,0 +1,234 @@
+{
+ "out": "posts/2026-12-22/feed_manha.mp4",
+ "audio": "sons/som_06_11_livros.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {
+   "kind": "cover",
+   "cover": "ikigai",
+   "dur": 4.8,
+   "size": 46,
+   "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 12,
+   "bg_blur": 24,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Muita gente vive à espera da reforma.",
+      false
+     ]
+    ],
+    [
+     [
+      "Numa aldeia do Japão, isso nem faz sentido.",
+      false
+     ]
+    ]
+   ],
+   "align": "center",
+   "text_y": 260,
+   "type": 1.5
+  },
+  {
+   "kind": "cover",
+   "cover": "ikigai",
+   "dur": 4.0,
+   "size": 48,
+   "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 16.6,
+   "bg_blur": 24,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "1. Em japonês, não há uma palavra",
+      false
+     ]
+    ],
+    [
+     [
+      "para «deixar de trabalhar de vez».",
+      false
+     ]
+    ]
+   ],
+   "align": "left",
+   "text_y": 300
+  },
+  {
+   "kind": "cover",
+   "cover": "ikigai",
+   "dur": 4.0,
+   "size": 44,
+   "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 20.6,
+   "bg_blur": 24,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "2. Em Ogimi, Okinawa, todos os idosos",
+      false
+     ]
+    ],
+    [
+     [
+      "entrevistados cuidavam de uma horta.",
+      false
+     ]
+    ]
+   ],
+   "align": "right",
+   "text_y": 270
+  },
+  {
+   "kind": "cover",
+   "cover": "ikigai",
+   "dur": 4.4,
+   "size": 42,
+   "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 12.4,
+   "bg_blur": 24,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "3. Ninguém envelhece sozinho:",
+      false
+     ]
+    ],
+    [
+     [
+      "há grupos de amigos que cuidam uns dos outros.",
+      false
+     ]
+    ]
+   ],
+   "align": "center",
+   "text_y": 240
+  },
+  {
+   "kind": "cover",
+   "cover": "ikigai",
+   "dur": 4.0,
+   "size": 48,
+   "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 16.8,
+   "bg_blur": 24,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Chamam a isto ikigai:",
+      false
+     ]
+    ],
+    [
+     [
+      "a razão pela qual se levanta de manhã.",
+      false
+     ]
+    ]
+   ],
+   "align": "left",
+   "text_y": 290
+  },
+  {
+   "kind": "cover",
+   "cover": "ikigai",
+   "dur": 4.0,
+   "size": 48,
+   "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 21,
+   "bg_blur": 24,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "O seu pode ser pequeno: a banca,",
+      false
+     ]
+    ],
+    [
+     [
+      "os netos, o coro, a machamba.",
+      false
+     ]
+    ]
+   ],
+   "align": "center",
+   "text_y": 260
+  },
+  {
+   "kind": "cover",
+   "cover": "ikigai",
+   "dur": 4.4,
+   "size": 44,
+   "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 13,
+   "bg_blur": 24,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Se só vive à espera das férias,",
+      false
+     ]
+    ],
+    [
+     [
+      "talvez lhe falte um motivo para acordar.",
+      false
+     ]
+    ]
+   ],
+   "align": "center",
+   "text_y": 280
+  },
+  {
+   "kind": "outro",
+   "dur": 3.8,
+   "sub": "Qual é o seu motivo para acordar?",
+   "bg_clip": "fotos/videos/carnegie-preocupar-folhear.mp4",
+   "start": 17.4
+  }
+ ]
+}
