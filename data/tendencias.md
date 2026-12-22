@@ -166,3 +166,9 @@ Sons em alta (SocialPilot 14/12): instrumentais calmos "Hot Cocoa Swing" e "Dece
 | "Christmas list" / guia de presentes (mean.ceo) | "um livro para cada pessoa da lista" – até 24/12, só se houver vídeo real novo | |
 | Mensagem que se revela devagar ("Pretty Little Liars" text reveal, mean.ceo) | frase escondida que aparece letra a letra sobre a capa | |
 | "ChatGPT Wrapped" → Retrospectiva de leitura 2026 (a subir, ~98K) | carrossel/story de 31/12 | |
+
+## 22/12/2026 (pesquisa rápida: SocialPilot, blog.mean.ceo dez. 2026 – sem trend nova; notícias de Moçambique 48 h = só política (RTP) – evitadas)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| "Verdades incómodas" com factos numerados de um livro + pergunta de 1 palavra (época de férias) | "Muita gente vive à espera da reforma…" | 22/12 feed_manha (Ikigai) |
+| Natal a 3 dias (25/12 = Dia da Família) | story de véspera a 24/12; post do dia a 25/12 | |
