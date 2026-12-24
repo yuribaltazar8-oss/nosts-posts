@@ -1,0 +1,28 @@
+{
+ "out": "posts/2026-12-24/feed_manha.mp4",
+ "audio": "sons/som_02_curto.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {"kind": "clip", "clip": "fotos/videos/embrulho-presente-separadores.mp4", "start": 0, "dur": 4.4,
+   "type": 1.4, "size": 62, "boxed": true, "text_y": 230,
+   "lines": [[["Esta noite, alguém à mesa", false]], [["vai dizer ", false], ["aquilo.", true]]]},
+  {"kind": "clip", "clip": "fotos/videos/embrulho-presente-separadores.mp4", "start": 4.4, "dur": 3.5,
+   "boxed": true, "align": "left", "text_y": 320,
+   "lines": [[["«Quando é que casa?»", false]], [["«Ainda nesse ", false], ["emprego?»", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/deixa-pra-la_anuncio.jpg", "crop": [380,280,985,1170],
+   "dur": 4.0, "boxed": true, "text_y": 240,
+   "lines": [[["Mel Robbins tem", false]], [["uma resposta: ", false], ["deixe-os.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/deixa-pra-la_anuncio.jpg", "crop": [400,300,965,1140],
+   "dur": 4.0, "boxed": true, "align": "right", "text_y": 290,
+   "lines": [[["1. Deixe-os perguntar.", false]], [["A resposta pode ser ", false]], [["um sorriso.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/deixa-pra-la_anuncio.jpg", "crop": [370,260,995,1190],
+   "dur": 4.2, "boxed": true, "align": "left", "text_y": 260,
+   "lines": [[["2. Deixe-os pensar", false]], [["o que quiserem. Ninguém", false]], [["controla a cabeça ", false], ["dos outros.", true]]]},
+  {"kind": "photo", "photo": "fotos/livros/deixa-pra-la_anuncio.jpg", "crop": [390,290,975,1160],
+   "dur": 4.4, "boxed": true, "text_y": 280,
+   "lines": [[["3. Depois, diga: ", false], ["deixe-me.", true]], [["Deixe-me aproveitar", false]], [["esta noite.", false]]]},
+  {"kind": "outro", "dur": 4.2, "sub": "Que pergunta vai ouvir esta noite?"}
+ ]
+}
