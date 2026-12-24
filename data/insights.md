@@ -101,6 +101,10 @@ Actualizado 22/12 (ter). SEM DADOS pelo 5.º dia: o Windsor continua com as leit
 Leitura (dados até 17/12): "1 livro, N lições" numeradas + pergunta de 1 palavra continua a aposta. → Hoje: verdades incómodas (terça) com 3 factos numerados de um livro e pergunta de 1 palavra.
 Hoje (22/12): reel A capa "Muita gente vive à espera da reforma. Numa aldeia do Japão, isso nem faz sentido." – Ikigai, som_06.
 
+Actualizado 24/12 (qui). SEM DADOS pelo 7.º dia: o Windsor continua com as leituras pausadas (plano Free = 1 conta; ligadas instagram + tiktok_organic). Sem ranking de 23/12.
+Leitura (dados até 17/12): identificação + ideias numeradas + pergunta de 1 frase. → Hoje: véspera de Natal, dor de família concreta (as perguntas da ceia) + 3 passos numerados.
+Hoje (24/12): reel B mão "Esta noite, alguém à mesa vai dizer aquilo." – Deixa pra Lá (Mel Robbins), som_02.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.

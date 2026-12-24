@@ -172,3 +172,9 @@ Sons em alta (SocialPilot 14/12): instrumentais calmos "Hot Cocoa Swing" e "Dece
 |---|---|---|
 | "Verdades incómodas" com factos numerados de um livro + pergunta de 1 palavra (época de férias) | "Muita gente vive à espera da reforma…" | 22/12 feed_manha (Ikigai) |
 | Natal a 3 dias (25/12 = Dia da Família) | story de véspera a 24/12; post do dia a 25/12 | |
+
+## 24/12/2026 (pesquisa rápida: PureWow/AOL, TikTok newsroom 'Holidays happen on TikTok', Hachette 'Books to read on Christmas Eve')
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| "Let Them" como mantra das festas em família | "Esta noite, alguém à mesa vai dizer aquilo." – perguntas da ceia + Deixa pra Lá | 24/12 feed_manha |
+| Livros para ler na noite de Natal / entre o Natal e o Ano Novo | "O livro para a semana entre o Natal e 2027" – 1 livro por estado de espírito | |
