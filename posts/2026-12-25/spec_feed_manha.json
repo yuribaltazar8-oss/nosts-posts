@@ -1,0 +1,54 @@
+{
+ "out": "posts/2026-12-25",
+ "name": "feed_manha",
+ "hook": {
+  "kicker": "Feliz Natal",
+  "title": "Que livro daria a cada pessoa da sua mesa?",
+  "sub": "Hoje é Dia da Família. Deslize →"
+ },
+ "books": [
+  {
+   "photo": "fotos/livros/vitrine/como-fazer-amigos.jpg",
+   "text": "Ele falou de si a noite toda. Ela só queria ser ouvida."
+  },
+  {
+   "photo": "fotos/livros/vitrine/quero-me-pedir-desculpas.jpg",
+   "text": "Pedia desculpa a toda a gente. Menos a si mesma.",
+   "size": 48
+  },
+  {
+   "photo": "fotos/livros/vitrine/talvez-a-sua-jornada.jpg",
+   "text": "Passou o ano a cuidar de todos. Agora a jornada é só dela.",
+   "size": 48
+  },
+  {
+   "photo": "fotos/livros/vitrine/principios-milenares.jpg",
+   "text": "Tinha casa, trabalho e família. Só lhe faltava paz.",
+   "size": 48
+  },
+  {
+   "photo": "fotos/livros/vitrine/a-arte-de-argumentar.jpg",
+   "text": "Ele tinha razão. E mesmo assim perdeu a discussão.",
+   "size": 46
+  },
+  {
+   "photo": "fotos/livros/vitrine/quebrando-o-habito.jpg",
+   "text": "Queria uma vida nova. Mas acordava sempre a mesma pessoa.",
+   "size": 52
+  },
+  {
+   "photo": "fotos/livros/vitrine/jogo-da-vida.jpg",
+   "text": "No futebol, ele aprendeu o que a escola nunca lhe ensinou.",
+   "size": 52
+  },
+  {
+   "photo": "fotos/livros/vitrine/a-vida-intelectual.jpg",
+   "text": "Lia muito. Mas nunca tinha silêncio para pensar.",
+   "size": 42
+  }
+ ],
+ "cta": {
+  "title": "Qual destes daria a quem está à sua mesa?",
+  "sub": "Peça pelo WhatsApp 87 943 1217. Entregamos em Maputo, Matola e todo o país."
+ }
+}
