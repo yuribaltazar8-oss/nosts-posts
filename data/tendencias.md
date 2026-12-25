@@ -14,7 +14,7 @@ Marcar na coluna "Usado" a data em que saiu. Apagar o que tiver > 3 semanas e n�
 | Montagem de casal ("my moon my man") | "Casal que lê junto" – 2 livros lado a lado (um para ele, um para ela) | |
 | "Os meus fracassos" (carrossel honesto) | "Livros que comecei 3 vezes e só à 4.ª percebi" – humor de leitor | |
 | Adaptações ao cinema 2026 (Verity, Uma Segunda Chance) | "Leia antes de ver o filme" – confirmar datas na web antes de afirmar estreias | |
-| Época de presentes (Dezembro) | "O presente que não vai parar numa gaveta" – listas por pessoa (mãe, namorado, chefe) | 23/12 feed_manha (Vitrine Natal, 8 livros) |
+| Época de presentes (Dezembro) | "O presente que não vai parar numa gaveta" – listas por pessoa (mãe, namorado, chefe) | 23/12 feed_manha (Vitrine Natal, 8 livros); 25/12 feed_manha (Vitrine "que livro daria a cada pessoa da sua mesa") |
 | Backlist que volta a viralizar | "Este livro tem X anos e continua a mudar vidas" – clássicos do catálogo | 02/12 reel_meio (O Poder do Agora, 29 anos) |
 
 ## Revisão de domingo 29/11/2026 (Virlo semana 23/11, Buffer Nov 2026)
