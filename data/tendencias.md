@@ -178,3 +178,9 @@ Sons em alta (SocialPilot 14/12): instrumentais calmos "Hot Cocoa Swing" e "Dece
 |---|---|---|
 | "Let Them" como mantra das festas em família | "Esta noite, alguém à mesa vai dizer aquilo." – perguntas da ceia + Deixa pra Lá | 24/12 feed_manha |
 | Livros para ler na noite de Natal / entre o Natal e o Ano Novo | "O livro para a semana entre o Natal e 2027" – 1 livro por estado de espírito | |
+
+## 26/12/2026 (pesquisa rápida: startups.co.uk 'Social media trends December 2026' 01/12, blog.mean.ceo dez. 2026; notícias de Moçambique 48 h = política/indulto e alerta de chuva no sul – evitadas)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| Resoluções de Ano Novo / 'I feel like I haven't done much this year' (balanço mês a mês) | "A sua lista para 2027 tem dez promessas" – A Única Coisa, lista curta | 26/12 feed_manha |
+| 'Dear Santa, I'm a size…' (lista de desejos que acaba no que se quer mesmo) | story: "Querido 2027, eu sou do tamanho…" → 1 livro / meta de leitura | |
