@@ -68,17 +68,18 @@ def arrow(d, start, end, col, seed=3):
         d.line([(ex, ey), (ex + 38 * math.cos(a + da), ey + 38 * math.sin(a + da))], fill=col, width=7)
 
 
-def footer(d, img):
+def footer(d, img, halo=False):
     col = tone(img, (300, 1180, 780, 1320))
+    sk = dict(stroke_width=3, stroke_fill=(WHITE if col == BLACK else BLACK)) if halo else {}
     f1, f2 = F("Inter-ExtraBold.otf", 50), F("Inter-Medium.otf", 44)
     t = "Nostos Livraria"
-    d.text((W / 2, 1205), t, font=f1, fill=col, anchor="mm")
+    d.text((W / 2, 1205), t, font=f1, fill=col, anchor="mm", **sk)
     num = "87 943 1217"
     nw = d.textlength(num, font=f2); x = W / 2 - (nw + 56) / 2
     # ícone telefone simples (círculo + auscultador)
     d.ellipse((x, 1245, x + 42, 1287), outline=col, width=4)
     d.arc((x + 11, 1255, x + 31, 1277), 120, 330, fill=col, width=4)
-    d.text((x + 56, 1266), num, font=f2, fill=col, anchor="lm")
+    d.text((x + 56, 1266), num, font=f2, fill=col, anchor="lm", **sk)
 
 
 def book_slide(b, seed):
@@ -105,7 +106,7 @@ def book_slide(b, seed):
     size = b.get("size", 54 if x0 else 58)
     f = F("SpecialElite-Regular.ttf", size)
     lines = wrap(d, b["text"], f, colw - 60)
-    x, y = 46, 70; lh = int(f.size * 1.12)
+    x, y = 46, b.get("text_y", 70); lh = int(f.size * 1.12)
     col = tone(img, (x, y, x + colw, y + lh * len(lines)))
     for i, ln in enumerate(lines):
         d.text((x, y + i * lh), ln, font=f, fill=col, stroke_width=1, stroke_fill=col)
@@ -114,7 +115,7 @@ def book_slide(b, seed):
     tx = int(ax * W) if ax else x0 + int(pw * 0.24)
     ty = int(ay * H) if ay else int(H * 0.5)
     arrow(d, (130, ya), (tx, max(ty, ya + 160)), col, seed)
-    footer(d, img)
+    footer(d, img, b.get("footer_halo", False))
     return img
 
 

@@ -1,0 +1,57 @@
+{
+ "out": "posts/2026-12-27",
+ "name": "feed_manha",
+ "hook": {
+  "kicker": "2026",
+  "title": "Como está a sair deste ano?",
+  "sub": "Há um livro para cada resposta →"
+ },
+ "books": [
+  {
+   "photo": "fotos/livros/vitrine/a-coragem-de-nao-agradar.jpg",
+   "text": "Passou o ano a pedir aprovação. Um filósofo ensinou-lhe a parar.",
+   "size": 50
+  },
+  {
+   "photo": "fotos/livros/vitrine/assim-falou-zaratustra.jpg",
+   "text": "Dez anos sozinho na montanha. Voltou para ensinar a superar-se.",
+   "size": 46,
+   "text_y": 345
+  },
+  {
+   "photo": "fotos/livros/vitrine/o-poder-do-habito.jpg",
+   "text": "Prometeu mudar em Janeiro. Em Março, o velho hábito voltou.",
+   "size": 50
+  },
+  {
+   "photo": "fotos/livros/vitrine/verity.jpg",
+   "text": "Aceitou terminar os livros de outra escritora. Encontrou o que não devia.",
+   "size": 48
+  },
+  {
+   "photo": "fotos/livros/vitrine/acolhendo-sua-crianca-interior.jpg",
+   "text": "O adulto discute. Quem se magoa é a criança que ele foi.",
+   "size": 50
+  },
+  {
+   "photo": "fotos/livros/vitrine/do-mil-ao-milhao.jpg",
+   "text": "Ganhava todos os meses. Nunca sabia para onde ia o dinheiro.",
+   "size": 50
+  },
+  {
+   "photo": "fotos/livros/vitrine/mindset.jpg",
+   "text": "Tinha tanto medo de errar que deixou de tentar.",
+   "size": 50
+  },
+  {
+   "photo": "fotos/livros/vitrine/o-segredo.jpg",
+   "text": "Mudou o que pensava todos os dias. E a vida começou a mudar.",
+   "size": 50,
+   "footer_halo": true
+  }
+ ],
+ "cta": {
+  "title": "Qual destes leva para 2027?",
+  "sub": "Responda com o nome. Peça pelo WhatsApp 87 943 1217. Entregamos em Maputo, Matola e todo o país."
+ }
+}
