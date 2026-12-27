@@ -184,3 +184,12 @@ Sons em alta (SocialPilot 14/12): instrumentais calmos "Hot Cocoa Swing" e "Dece
 |---|---|---|
 | Resoluções de Ano Novo / 'I feel like I haven't done much this year' (balanço mês a mês) | "A sua lista para 2027 tem dez promessas" – A Única Coisa, lista curta | 26/12 feed_manha |
 | 'Dear Santa, I'm a size…' (lista de desejos que acaba no que se quer mesmo) | story: "Querido 2027, eu sou do tamanho…" → 1 livro / meta de leitura | |
+
+## Revisão de domingo 27/12/2026 (SocialPilot 'Instagram Reels Trends' act. 24/12; blog.mean.ceo dez. 2026 act. 23/12; notícias de Moçambique 48 h = política e alerta de chuva – evitadas)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| Year-end recap (lições, vitórias, falhas – com coisas concretas) | "Como está a sair deste ano? Há um livro para cada resposta" | 27/12 feed_manha (vitrine) |
+| "ChatGPT Wrapped" → Retrospectiva de leitura 2026 | carrossel/story de 31/12 ("o livro que marcou o seu ano") | |
+| Scrapbook recap (montagem de recortes do ano) | story/carrossel 31/12 com fotos reais de entregas e da estante | |
+| "The sun is the same" (antes e agora) | "O leitor que eu era em Janeiro vs. agora" – humor de leitor, 1 livro | |
+Sons em alta (SocialPilot 24/12): instrumentais "Hot Cocoa Swing" e "December Magic" (Peaceful Reveries) – os únicos claramente calmos/instrumentais; "Snowman (Slowed Down)" (Sia), "Driving Home for Christmas" (Chris Rea), "Human Nature" (Michael Jackson); Virlo 23/12 (via mean.ceo): "Christmas Cheer" (Mandy Madison), "Margaret" (Lana Del Rey). Contas comerciais podem não ter as músicas de editora. Não descarregar: pedir ao Yuri.

@@ -109,6 +109,10 @@ Actualizado 26/12 (sáb). SEM DADOS pelo 9.º dia: o Windsor continua com as lei
 Leitura (dados até 17/12): "1 livro, N ideias" numeradas + cena do dia a dia + pergunta de 1 palavra. → Hoje: fim de ano/resoluções com 3 ideias de A Única Coisa.
 Hoje (26/12): explicativo v2 "A sua lista para 2027 tem dez promessas. Esse é o problema." – A Única Coisa, som_04.
 
+Actualizado 27/12 (dom). SEM DADOS pelo 10.º dia: o Windsor continua com as leituras pausadas (plano Free = 1 conta; ligadas instagram + tiktok_organic). Sem ranking de 26/12 e sem revisão de pesos de domingo (não há números novos desde 17/12; pesos mantêm-se).
+Leitura (dados até 17/12): listas com 1 frase por livro + pergunta de 1 palavra. → Hoje: vitrine de fim de ano com 1 livro por estado de espírito.
+Hoje (27/12): carrossel vitrine "2026 · Como está a sair deste ano?" – 8 livros (Coragem de Não Agradar, Zaratustra, Poder do Hábito, Verity, Criança Interior, Do Mil ao Milhão, Mindset, O Segredo).
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.
