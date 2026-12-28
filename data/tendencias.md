@@ -193,3 +193,11 @@ Sons em alta (SocialPilot 14/12): instrumentais calmos "Hot Cocoa Swing" e "Dece
 | Scrapbook recap (montagem de recortes do ano) | story/carrossel 31/12 com fotos reais de entregas e da estante | |
 | "The sun is the same" (antes e agora) | "O leitor que eu era em Janeiro vs. agora" – humor de leitor, 1 livro | |
 Sons em alta (SocialPilot 24/12): instrumentais "Hot Cocoa Swing" e "December Magic" (Peaceful Reveries) – os únicos claramente calmos/instrumentais; "Snowman (Slowed Down)" (Sia), "Driving Home for Christmas" (Chris Rea), "Human Nature" (Michael Jackson); Virlo 23/12 (via mean.ceo): "Christmas Cheer" (Mandy Madison), "Margaret" (Lana Del Rey). Contas comerciais podem não ter as músicas de editora. Não descarregar: pedir ao Yuri.
+
+### Actualização 28/12 (newengen.com 04/12; blog.mean.ceo 23/12)
+| Tendência | Como usar na Nostos | Usado |
+|---|---|---|
+| Resoluções "a brincar" (tongue-in-cheek resolution carousels) / ideias de Janeiro | gastos de Dezembro → "em 2027 gaste para a sua vida" (A Arte de Gastar Dinheiro) | 28/12 feed_manha |
+| Accomplishment cakes (1 bandeirinha por vitória do ano) | story 30–31/12: "1 livro por vitória de 2026" | |
+| Vision board nights (noite em casa a planear o ano) | carrossel/story: "o livro que entra no seu quadro de 2027" | |
+| 12 uvas à meia-noite (desejos) | story 31/12: "12 desejos de leitor para 2027" (humor) | |
