@@ -183,7 +183,7 @@ Sons em alta (SocialPilot 14/12): instrumentais calmos "Hot Cocoa Swing" e "Dece
 | Tendência / formato | Como adaptar | Usado |
 |---|---|---|
 | Resoluções de Ano Novo / 'I feel like I haven't done much this year' (balanço mês a mês) | "A sua lista para 2027 tem dez promessas" – A Única Coisa, lista curta | 26/12 feed_manha |
-| 'Dear Santa, I'm a size…' (lista de desejos que acaba no que se quer mesmo) | story: "Querido 2027, eu sou do tamanho…" → 1 livro / meta de leitura | |
+| 'Dear Santa, I'm a size…' (lista de desejos que acaba no que se quer mesmo) | story: "Querido 2027, eu sou do tamanho…" → 1 livro / meta de leitura | 28/12 story (carta 'Querido 2027' – A Vida É Curta Demais) |
 
 ## Revisão de domingo 27/12/2026 (SocialPilot 'Instagram Reels Trends' act. 24/12; blog.mean.ceo dez. 2026 act. 23/12; notícias de Moçambique 48 h = política e alerta de chuva – evitadas)
 | Tendência / formato | Como adaptar | Usado |
