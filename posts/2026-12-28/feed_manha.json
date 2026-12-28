@@ -1,0 +1,265 @@
+{
+ "out": "posts/2026-12-28/feed_manha.mp4",
+ "audio": "sons/som_10_slowed_version.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {
+   "kind": "cover",
+   "cover": "a-arte-de-gastar-dinheiro",
+   "dur": 4.8,
+   "size": 46,
+   "bg_clip": "fotos/videos/colleen-hoover-5-livros.mp4",
+   "start": 0,
+   "bg_blur": 24,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Ninguém lhe diz isto sobre Dezembro.",
+      false
+     ]
+    ],
+    [
+     [
+      "Muito do que gastou foi para os outros verem.",
+      false
+     ]
+    ]
+   ],
+   "align": "center",
+   "text_y": 260,
+   "type": 1.5
+  },
+  {
+   "kind": "cover",
+   "cover": "a-arte-de-gastar-dinheiro",
+   "dur": 4.2,
+   "size": 48,
+   "bg_clip": "fotos/videos/colleen-hoover-5-livros.mp4",
+   "start": 4.8,
+   "bg_blur": 24,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "A roupa nova da ceia.",
+      false
+     ]
+    ],
+    [
+     [
+      "Daqui a um mês, ninguém se lembra dela.",
+      false
+     ]
+    ]
+   ],
+   "align": "left",
+   "text_y": 300
+  },
+  {
+   "kind": "cover",
+   "cover": "a-arte-de-gastar-dinheiro",
+   "dur": 4.2,
+   "size": 46,
+   "bg_clip": "fotos/videos/colleen-hoover-5-livros.mp4",
+   "start": 9,
+   "bg_blur": 24,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Morgan Housel escreveu sobre isto",
+      false
+     ]
+    ],
+    [
+     [
+      "em «A Arte de Gastar Dinheiro».",
+      false
+     ]
+    ]
+   ],
+   "align": "right",
+   "text_y": 270
+  },
+  {
+   "kind": "cover",
+   "cover": "a-arte-de-gastar-dinheiro",
+   "dur": 4.4,
+   "size": 46,
+   "bg_clip": "fotos/videos/colleen-hoover-5-livros.mp4",
+   "start": 13.2,
+   "bg_blur": 24,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "1. Quem compra para impressionar",
+      false
+     ]
+    ],
+    [
+     [
+      "quer, na verdade, respeito e atenção.",
+      false
+     ]
+    ]
+   ],
+   "align": "center",
+   "text_y": 240
+  },
+  {
+   "kind": "cover",
+   "cover": "a-arte-de-gastar-dinheiro",
+   "dur": 4.2,
+   "size": 46,
+   "bg_clip": "fotos/videos/colleen-hoover-5-livros.mp4",
+   "start": 2,
+   "bg_blur": 24,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "2. Antes de comprar, pergunte-se:",
+      false
+     ]
+    ],
+    [
+     [
+      "compraria isto se ninguém visse?",
+      false
+     ]
+    ]
+   ],
+   "align": "left",
+   "text_y": 290
+  },
+  {
+   "kind": "cover",
+   "cover": "a-arte-de-gastar-dinheiro",
+   "dur": 4.2,
+   "size": 46,
+   "bg_clip": "fotos/videos/colleen-hoover-5-livros.mp4",
+   "start": 6.2,
+   "bg_blur": 24,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "3. O melhor que o dinheiro compra",
+      false
+     ]
+    ],
+    [
+     [
+      "é mandar no seu próprio tempo.",
+      false
+     ]
+    ]
+   ],
+   "align": "center",
+   "text_y": 260
+  },
+  {
+   "kind": "cover",
+   "cover": "a-arte-de-gastar-dinheiro",
+   "dur": 4.2,
+   "size": 46,
+   "bg_clip": "fotos/videos/colleen-hoover-5-livros.mp4",
+   "start": 10.4,
+   "bg_blur": 24,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "4. Rico é quem deseja pouco mais",
+      false
+     ]
+    ],
+    [
+     [
+      "do que aquilo que já tem.",
+      false
+     ]
+    ]
+   ],
+   "align": "right",
+   "text_y": 280
+  },
+  {
+   "kind": "cover",
+   "cover": "a-arte-de-gastar-dinheiro",
+   "dur": 4.4,
+   "size": 46,
+   "bg_clip": "fotos/videos/colleen-hoover-5-livros.mp4",
+   "start": 14.6,
+   "bg_blur": 24,
+   "plain": true,
+   "color": [
+    255,
+    227,
+    150
+   ],
+   "lines": [
+    [
+     [
+      "Em 2027, gaste para a sua vida",
+      false
+     ]
+    ],
+    [
+     [
+      "e não para a montra dos outros.",
+      false
+     ]
+    ]
+   ],
+   "align": "center",
+   "text_y": 260
+  },
+  {
+   "kind": "outro",
+   "dur": 4.0,
+   "sub": "Já comprou algo só para os outros verem?",
+   "bg_clip": "fotos/videos/colleen-hoover-5-livros.mp4",
+   "start": 3
+  }
+ ]
+}
