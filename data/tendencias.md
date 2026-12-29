@@ -199,5 +199,10 @@ Sons em alta (SocialPilot 24/12): instrumentais "Hot Cocoa Swing" e "December Ma
 |---|---|---|
 | Resoluções "a brincar" (tongue-in-cheek resolution carousels) / ideias de Janeiro | gastos de Dezembro → "em 2027 gaste para a sua vida" (A Arte de Gastar Dinheiro) | 28/12 feed_manha |
 | Accomplishment cakes (1 bandeirinha por vitória do ano) | story 30–31/12: "1 livro por vitória de 2026" | |
-| Vision board nights (noite em casa a planear o ano) | carrossel/story: "o livro que entra no seu quadro de 2027" | |
+| Vision board nights (noite em casa a planear o ano) | carrossel/story: "o livro que entra no seu quadro de 2027" | 29/12 feed_manha (vitrine metas) |
 | 12 uvas à meia-noite (desejos) | story 31/12: "12 desejos de leitor para 2027" (humor) | |
+
+### Actualização 29/12 (pesquisa rápida: Tatler Asia/Rolling Stone 'BookTok 2026', The Bookseller '2027 BookTok hits'; notícias de Moçambique 48 h = política e ataque em Muidumbe – evitadas)
+| Tendência | Como usar na Nostos | Usado |
+|---|---|---|
+| Reading wrap-up / metas de leitura 2027 (BookTok, fim de ano) | 31/12: "o livro que marcou o seu ano" (pergunta) + 01/01 "1 livro por mês em 2027" | |

@@ -117,6 +117,10 @@ Actualizado 28/12 (seg). SEM DADOS pelo 11.º dia: o Windsor continua com as lei
 Leitura (dados até 17/12): Housel "1 livro, N lições" (28/11, 23,4) é das fórmulas com melhor Score. → Hoje: reel A capa com A Arte de Gastar Dinheiro, 4 ideias numeradas + SIM/NÃO.
 Hoje (28/12): reel A capa "Ninguém lhe diz isto sobre Dezembro. Muito do que gastou foi para os outros verem." – A Arte de Gastar Dinheiro, som_10.
 
+Actualizado 29/12 (ter). SEM DADOS pelo 12.º dia: o Windsor continua com as leituras pausadas (plano Free = 1 conta; ligadas instagram + tiktok_organic). Sem ranking de 28/12.
+Leitura (dados até 17/12): listas com 1 frase por livro + pergunta de 1 palavra. → Hoje: vitrine de metas de 2027 (1 livro por meta), 8 livros diferentes da vitrine de 27/12.
+Hoje (29/12): carrossel vitrine "2027 · Já escreveu as metas. Falta o livro que o leva até elas." – Carnegie, Karamázov, Comece pelo Porquê, Quero Me Pedir Desculpas, Arte da Guerra, Princípios Milenares, Talvez a Sua Jornada, A Vida Intelectual.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.
