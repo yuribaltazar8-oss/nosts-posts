@@ -1,0 +1,65 @@
+{
+ "out": "posts/2026-12-29",
+ "name": "feed_manha",
+ "hook": {
+  "kicker": "2027",
+  "title": "Já escreveu as metas. Falta o livro que o leva até elas.",
+  "sub": "Uma meta, um livro →"
+ },
+ "books": [
+  {
+   "photo": "fotos/livros/vitrine/como-fazer-amigos.jpg",
+   "text": "Queria que todos o ouvissem. Ganhou amigos quando aprendeu a ouvir.",
+   "size": 50
+  },
+  {
+   "photo": "fotos/livros/vitrine/os-irmaos-karamazov.jpg",
+   "text": "Três irmãos, um pai odiado e uma morte que divide a família.",
+   "size": 50
+  },
+  {
+   "photo": "fotos/livros/vitrine/comece-pelo-porque-2.jpg",
+   "text": "Explicava o que vendia. Só lhe compraram quando explicou porquê.",
+   "size": 46,
+   "text_w": 1010,
+   "text_y": 50,
+   "text_shadow": true
+  },
+  {
+   "photo": "fotos/livros/vitrine/quero-me-pedir-desculpas.jpg",
+   "text": "Culpou-se por tudo durante anos. Até perceber que a culpa não era dela.",
+   "size": 50
+  },
+  {
+   "photo": "fotos/livros/vitrine/a-arte-da-guerra.jpg",
+   "text": "Achava que vencer era lutar mais. Aprendeu a vencer sem chegar a lutar.",
+   "size": 46,
+   "text_w": 1010,
+   "text_y": 60,
+   "footer_halo": true,
+   "text_shadow": true
+  },
+  {
+   "photo": "fotos/livros/vitrine/principios-milenares.jpg",
+   "text": "Corria atrás da prosperidade e perdia a paz. Dez leis antigas mudaram a ordem.",
+   "size": 48
+  },
+  {
+   "photo": "fotos/livros/vitrine/talvez-a-sua-jornada.jpg",
+   "text": "Esperou anos que os outros mudassem. Agora a jornada é só sobre ela.",
+   "size": 50
+  },
+  {
+   "photo": "fotos/livros/vitrine/a-vida-intelectual.jpg",
+   "text": "Lia de tudo e não guardava nada. Aprendeu a estudar com silêncio e método.",
+   "size": 46,
+   "text_w": 1010,
+   "text_y": 50,
+   "text_shadow": true
+  }
+ ],
+ "cta": {
+  "title": "Qual destes entra no seu quadro de 2027?",
+  "sub": "Responda com o nome. Peça pelo WhatsApp 87 943 1217."
+ }
+}

@@ -102,12 +102,18 @@ def book_slide(b, seed):
             md.line((i, 0, i, H), fill=int(255 * i / 70))
         img.paste(ph, (x0, 0), mask)
     d = ImageDraw.Draw(img)
-    colw = max(330, x0 + int(pw * 0.18)) if x0 else b.get("text_w", 430)
+    colw = b["text_w"] if "text_w" in b else (max(330, x0 + int(pw * 0.18)) if x0 else 430)
     size = b.get("size", 54 if x0 else 58)
     f = F("SpecialElite-Regular.ttf", size)
     lines = wrap(d, b["text"], f, colw - 60)
     x, y = 46, b.get("text_y", 70); lh = int(f.size * 1.12)
     col = tone(img, (x, y, x + colw, y + lh * len(lines)))
+    if b.get("text_shadow") and col == WHITE:   # sombra suave para ler sobre fundos claros
+        sh = Image.new("L", (W, H), 0); sd = ImageDraw.Draw(sh)
+        for i, ln in enumerate(lines):
+            sd.text((x + 2, y + i * lh + 3), ln, font=f, fill=200, stroke_width=4, stroke_fill=200)
+        sh = sh.filter(ImageFilter.GaussianBlur(7))
+        img.paste(Image.new("RGB", (W, H), BLACK), (0, 0), sh); d = ImageDraw.Draw(img)
     for i, ln in enumerate(lines):
         d.text((x, y + i * lh), ln, font=f, fill=col, stroke_width=1, stroke_fill=col)
     ya = y + lh * len(lines) + 40
