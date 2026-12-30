@@ -206,3 +206,12 @@ Sons em alta (SocialPilot 24/12): instrumentais "Hot Cocoa Swing" e "December Ma
 | Tendência | Como usar na Nostos | Usado |
 |---|---|---|
 | Reading wrap-up / metas de leitura 2027 (BookTok, fim de ano) | 31/12: "o livro que marcou o seu ano" (pergunta) + 01/01 "1 livro por mês em 2027" | |
+
+### Actualização 30/12 (blog.mean.ceo 'Instagram Reels Trends December 2026', act. 29/12; notícias de Moçambique 48 h = política e ataque em Muidumbe – evitadas)
+| Tendência | Como usar na Nostos | Usado |
+|---|---|---|
+| Year-end "leaving behind" list (3–6 coisas que deixa no ano velho, 1 por imagem) | "O que deixa em 2026?" – Séneca, tempo perdido | 30/12 feed_manha |
+| Vision board vs. reality (meta de Janeiro ao lado do que aconteceu) | humor de leitor: "meta: 24 livros / realidade: 3 e meio" | |
+| "According to a study I just made up" (estatística a brincar que elogia o cliente) | story: "Estudo que acabei de inventar: quem lê antes de dormir…" (deixar claro que é piada) | |
+| "Not right now honey" (foto cortada → zoom-out revela tudo) | vídeo real: página aberta → zoom-out mostra a estante/entrega | |
+Sons em alta (mean.ceo 29/12): "Back In Black" (AC/DC), "The End Of The World" (Sienna Spiro); canções de Natal a expirar.
