@@ -1,0 +1,141 @@
+{
+"out": "posts/2026-12-30",
+"name": "feed_manha",
+"music": "sons/som_09_mente_descanso.m4a",
+"music_start": 0,
+"music_vol": 0.85,
+"font": "montserrat",
+"loop": true,
+"scenes": [
+{
+"kind": "photo",
+"fit": "contain",
+"cover_png": "sobre-a-brevidade-da-vida",
+"src": "fotos/livros/sobre-a-brevidade-da-vida_mao_hd.jpg",
+"dur": 6.2,
+"reveal": "words",
+"type_start": 0.05,
+"hook": "2026 acaba amanhã.\nHá quase 2 000 anos,\nSéneca escreveu\npara onde foi\no seu tempo.",
+"hook_size": 64,
+"hook_y": 170
+},
+{
+"kind": "note",
+"reveal": "type",
+"size": 84,
+"text": "Imagine: 31 de Dezembro, à noite. Alguém pergunta como foi o seu ano.",
+"sub": "Abre a boca e não sabe o que dizer. Doze meses ocupados, e o ano passou por si sem parar.",
+"marks": [
+{
+"words": [
+"31"
+],
+"type": "circle"
+},
+{
+"words": [
+"ano."
+],
+"type": "underline"
+}
+]
+},
+{
+"kind": "note",
+"reveal": "words",
+"kicker": "1.",
+"size": 92,
+"text": "«Não temos pouco tempo. Perdemos muito.»",
+"sub": "Séneca, Sobre a Brevidade da Vida, cap. 1. Para ele, a vida é longa para quem sabe usá-la.",
+"marks": [
+{
+"words": [
+"pouco"
+],
+"type": "underline"
+},
+{
+"words": [
+"Perdemos"
+],
+"type": "highlight"
+}
+]
+},
+{
+"kind": "note",
+"reveal": "type",
+"kicker": "2.",
+"size": 84,
+"text": "Ninguém entrega a carteira a um estranho. Mas entrega-lhe uma tarde inteira.",
+"sub": "A conversa que não vai a lado nenhum, o telemóvel até à meia-noite. Séneca reparou que guardamos os bens com cuidado e damos as horas a quem as pede.",
+"marks": [
+{
+"words": [
+"carteira"
+],
+"type": "underline"
+},
+{
+"words": [
+"tarde"
+],
+"type": "circle"
+}
+]
+},
+{
+"kind": "note",
+"reveal": "words",
+"kicker": "3.",
+"size": 96,
+"text": "«Em Janeiro começo.»",
+"sub": "Séneca escreveu que o maior obstáculo a viver é a espera, que se apoia no amanhã e perde o hoje.",
+"marks": [
+{
+"words": [
+"Janeiro"
+],
+"type": "highlight"
+},
+{
+"words": [
+"começo.»"
+],
+"type": "underline"
+}
+]
+},
+{
+"kind": "note",
+"reveal": "type",
+"kicker": "4.",
+"size": 82,
+"text": "Um barco apanhado pela tempestade à saída do porto anda às voltas o ano inteiro.",
+"sub": "Quem vai lá dentro acha que fez uma grande viagem. Séneca diz que andou muito às voltas. Há anos que se vivem assim.",
+"marks": [
+{
+"words": [
+"voltas"
+],
+"type": "circle"
+},
+{
+"words": [
+"inteiro."
+],
+"type": "underline"
+}
+]
+},
+{
+"kind": "cover",
+"slug": "sobre-a-brevidade-da-vida",
+"dur": 6,
+"title": "Sobre a Brevidade da Vida",
+"author": "Séneca",
+"cta": "Leia. Regresse a si.",
+"question": "O que deixa em 2026?"
+}
+]
+}
