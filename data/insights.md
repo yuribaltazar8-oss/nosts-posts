@@ -178,3 +178,4 @@ Hoje (29/12): carrossel vitrine "2027 · Já escreveu as metas. Falta o livro qu
 Actualizado 30/12 (qua). SEM DADOS pelo 13.º dia: o Windsor continua com as leituras pausadas (plano Free = 1 conta; ligadas instagram + tiktok_organic). Sem ranking de 29/12.
 Leitura (dados até 17/12): clássicos com história + ideias numeradas (Epicteto 30/11, Noites Brancas 04/12) + pergunta de 1 palavra. → Hoje: explicativo com Séneca, véspera de fim de ano, 4 ideias numeradas, cena concreta.
 Hoje (30/12): explicativo v2 "2026 acaba amanhã. Há quase 2 000 anos, Séneca escreveu para onde foi o seu tempo." – Sobre a Brevidade da Vida, som_09.
+
