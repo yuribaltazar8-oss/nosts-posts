@@ -121,6 +121,10 @@ Actualizado 29/12 (ter). SEM DADOS pelo 12.º dia: o Windsor continua com as lei
 Leitura (dados até 17/12): listas com 1 frase por livro + pergunta de 1 palavra. → Hoje: vitrine de metas de 2027 (1 livro por meta), 8 livros diferentes da vitrine de 27/12.
 Hoje (29/12): carrossel vitrine "2027 · Já escreveu as metas. Falta o livro que o leva até elas." – Carnegie, Karamázov, Comece pelo Porquê, Quero Me Pedir Desculpas, Arte da Guerra, Princípios Milenares, Talvez a Sua Jornada, A Vida Intelectual.
 
+Actualizado 30/12 (qua). SEM DADOS pelo 13.º dia: o Windsor continua com as leituras pausadas (plano Free = 1 conta; ligadas instagram + tiktok_organic). Sem ranking de 29/12.
+Leitura (dados até 17/12): clássicos com história + ideias numeradas (Epicteto 30/11, Noites Brancas 04/12) + pergunta de 1 palavra. → Hoje: explicativo com Séneca, véspera de fim de ano, 4 ideias numeradas, cena concreta.
+Hoje (30/12): explicativo v2 "2026 acaba amanhã. Há quase 2 000 anos, Séneca escreveu para onde foi o seu tempo." – Sobre a Brevidade da Vida, som_09.
+
 ### Revisão de domingo 29/11 (semana 22–28/11)
 - Formato: reels média 14,0 vs carrosséis 9,1 (alcance médio dos carrosséis ~280 vs reels ~640). → carrosséis das 19:47 perdem 1 dia: na semana 30/11–6/12 no máximo 2 carrosséis à noite (só com fotos reais ou humor forte); os outros dias reel.
 - Slot (Score médio): 06:45 = 15,1 · 13:13 = 12,0 · 19:47 = 11,8. A manhã continua a melhor hora.
@@ -173,9 +177,3 @@ Hoje (29/12): carrossel vitrine "2027 · Já escreveu as metas. Falta o livro qu
 ## Base inicial – análise de 18/11/2026 (15 posts, últimos 30 dias, horas de Maputo)
 - Melhores alcances: 09/11 06:35 e 10/11 08:36 (manhã cedo). Segunda janela: final da tarde/noite
   (25/10 19:59 → 995 alcance; 02/11 16:24 → 55 interacções).
-Hoje (29/12): carrossel vitrine "2027 · Já escreveu as metas. Falta o livro que o leva até elas." – 8 livros.
-
-Actualizado 30/12 (qua). SEM DADOS pelo 13.º dia: o Windsor continua com as leituras pausadas (plano Free = 1 conta; ligadas instagram + tiktok_organic). Sem ranking de 29/12.
-Leitura (dados até 17/12): clássicos com história + ideias numeradas (Epicteto 30/11, Noites Brancas 04/12) + pergunta de 1 palavra. → Hoje: explicativo com Séneca, véspera de fim de ano, 4 ideias numeradas, cena concreta.
-Hoje (30/12): explicativo v2 "2026 acaba amanhã. Há quase 2 000 anos, Séneca escreveu para onde foi o seu tempo." – Sobre a Brevidade da Vida, som_09.
-
