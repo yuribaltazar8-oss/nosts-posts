@@ -1,0 +1,80 @@
+{
+ "out": "posts/2026-12-31",
+ "name": "feed_manha",
+ "hook": {
+  "kicker": "31/12",
+  "title": "Se o seu 2026 fosse um livro, qual seria?",
+  "sub": "Hoje fecha-se a última página →"
+ },
+ "books": [
+  {
+   "photo": "fotos/livros/vitrine/verity.jpg",
+   "text": "Abriu um manuscrito escondido. A partir daí, não confiou em mais ninguém.",
+   "size": 48,
+   "text_w": 620,
+   "text_y": 50,
+   "text_shadow": true
+  },
+  {
+   "photo": "fotos/livros/vitrine/quebrando-o-habito.jpg",
+   "text": "Pensava os mesmos pensamentos todos os dias. E esperava um ano diferente.",
+   "size": 46,
+   "text_w": 1010,
+   "text_y": 50,
+   "text_shadow": true
+  },
+  {
+   "photo": "fotos/livros/vitrine/a-arte-de-argumentar.jpg",
+   "text": "Calava-se nas discussões e passava a noite a pensar no que devia ter dito.",
+   "size": 46,
+   "text_w": 1010,
+   "text_y": 50,
+   "text_shadow": true
+  },
+  {
+   "photo": "fotos/livros/vitrine/mindset.jpg",
+   "text": "Disseram-lhe que não tinha jeito. Descobriu que o talento também se treina.",
+   "size": 46,
+   "text_w": 1010,
+   "text_y": 50,
+   "text_shadow": true
+  },
+  {
+   "photo": "fotos/livros/vitrine/jogo-da-vida.jpg",
+   "text": "Caiu em campo muitas vezes. Cada queda ensinou-lhe uma regra da vida.",
+   "size": 46,
+   "text_w": 1010,
+   "text_y": 50,
+   "text_shadow": true
+  },
+  {
+   "photo": "fotos/livros/vitrine/a-coragem-de-nao-agradar.jpg",
+   "text": "Viveu à espera dos aplausos dos outros e esqueceu-se da própria vida.",
+   "size": 46,
+   "text_w": 1010,
+   "text_y": 50,
+   "text_shadow": true
+  },
+  {
+   "photo": "fotos/livros/vitrine/acolhendo-sua-crianca-interior.jpg",
+   "text": "Cresceu, mas a ferida de menino continuou a falar mais alto.",
+   "size": 46,
+   "text_w": 1010,
+   "text_y": 50,
+   "text_shadow": true
+  },
+  {
+   "photo": "fotos/livros/vitrine/o-segredo.jpg",
+   "text": "Passou o ano a temer o pior. Até perceber o peso do que pensava.",
+   "size": 46,
+   "footer_halo": true,
+   "text_w": 760,
+   "text_y": 50,
+   "text_shadow": true
+  }
+ ],
+ "cta": {
+  "title": "Qual destes foi o seu 2026?",
+  "sub": "Responda com o nome. Peça pelo WhatsApp 87 943 1217. Entregamos em Maputo, Matola e todo o país."
+ }
+}
