@@ -177,3 +177,5 @@ Hoje (30/12): explicativo v2 "2026 acaba amanhã. Há quase 2 000 anos, Séneca 
 ## Base inicial – análise de 18/11/2026 (15 posts, últimos 30 dias, horas de Maputo)
 - Melhores alcances: 09/11 06:35 e 10/11 08:36 (manhã cedo). Segunda janela: final da tarde/noite
   (25/10 19:59 → 995 alcance; 02/11 16:24 → 55 interacções).
+
+Actualizado 31/12 (qui). SEM DADOS pelo 13.º dia: o Windsor continua com as leituras pausadas (plano Free = 1 conta; ligadas instagram + tiktok_organic). Sem ranking de 30/12.

@@ -215,3 +215,9 @@ Sons em alta (SocialPilot 24/12): instrumentais "Hot Cocoa Swing" e "December Ma
 | "According to a study I just made up" (estatística a brincar que elogia o cliente) | story: "Estudo que acabei de inventar: quem lê antes de dormir…" (deixar claro que é piada) | |
 | "Not right now honey" (foto cortada → zoom-out revela tudo) | vídeo real: página aberta → zoom-out mostra a estante/entrega | |
 Sons em alta (mean.ceo 29/12): "Back In Black" (AC/DC), "The End Of The World" (Sienna Spiro); canções de Natal a expirar.
+
+## 31/12/2026 (pesquisa rápida: Infobae 28/12 'Tendencias literarias 2027', Marketeer BookTok europeu 2026 – sem trend nova forte)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| "Se o seu ano fosse um livro" (balanço de fim de ano) | Vitrine: um livro para cada tipo de ano, comentário com o nome | 31/12 feed_manha (Vitrine 8 livros) |
+| Previsões 2027: BookTok continua a eleger bestsellers, audiolivros a subir | "O livro que vai mudar o seu ano" a 1/1 (datas.md) | |
