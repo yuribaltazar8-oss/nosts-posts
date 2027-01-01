@@ -221,3 +221,9 @@ Sons em alta (mean.ceo 29/12): "Back In Black" (AC/DC), "The End Of The World" (
 |---|---|---|
 | "Se o seu ano fosse um livro" (balanço de fim de ano) | Vitrine: um livro para cada tipo de ano, comentário com o nome | 31/12 feed_manha (Vitrine 8 livros) |
 | Previsões 2027: BookTok continua a eleger bestsellers, audiolivros a subir | "O livro que vai mudar o seu ano" a 1/1 (datas.md) | |
+
+## 01/01/2027 (pesquisa rápida: The Bookseller '2027 BookTok hits', Rolling Stone BookTok; notícias de Moçambique 48 h = política – evitadas; sem trend nova forte)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| Metas de leitura 2027 / "1 livro por mês" (linha de 29/12) | "10 páginas por dia = 12 livros" + 4 livros para Jan–Abr | 01/01 feed_manha |
+| Continuação: Maio–Agosto e Setembro–Dezembro | repetir o formato em Fevereiro/Março com outros livros (parte 2 e 3) | |

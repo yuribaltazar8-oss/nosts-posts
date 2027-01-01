@@ -179,3 +179,6 @@ Hoje (30/12): explicativo v2 "2026 acaba amanhã. Há quase 2 000 anos, Séneca 
   (25/10 19:59 → 995 alcance; 02/11 16:24 → 55 interacções).
 
 Actualizado 31/12 (qui). SEM DADOS pelo 13.º dia: o Windsor continua com as leituras pausadas (plano Free = 1 conta; ligadas instagram + tiktok_organic). Sem ranking de 30/12.
+
+Actualizado 01/01 (sex). SEM DADOS pelo 14.º dia: o Windsor continua com as leituras pausadas (plano Free = 1 conta; ligadas instagram + tiktok_organic). Sem ranking de 31/12.
+Hoje (01/01): reel Sextante B mão "10 páginas por dia parece pouco. Em 2027, são 12 livros." – Deixa pra Lá, O Pequeno Príncipe, Ikigai, O Poder do Agora (1 por mês), som_05.
