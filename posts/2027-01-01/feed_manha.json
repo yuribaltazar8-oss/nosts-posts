@@ -1,0 +1,28 @@
+{
+ "out": "posts/2027-01-01/feed_manha.mp4",
+ "audio": "sons/som_05_manipular_arte_da_guerra.m4a",
+ "audio_start": 0,
+ "audio_loop": true,
+ "text_y": 250,
+ "scenes": [
+  {"kind": "clip", "clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4", "start": 2.0, "dur": 4.2,
+   "type": 1.4, "size": 62, "boxed": true, "text_y": 230,
+   "lines": [[["10 páginas por dia", false]], [["parece pouco.", false]], [["Em 2027, são ", false], ["12 livros.", true]]]},
+  {"kind": "clip", "clip": "fotos/videos/a-unica-coisa-folhear-sublinhar.mp4", "start": 7.0, "dur": 4.2,
+   "boxed": true, "align": "left", "text_y": 320,
+   "lines": [[["10 páginas × 365 dias", false]], [["= ", false], ["3 650 páginas.", true]], [["Um livro por mês.", false]]]},
+  {"kind": "photo", "photo": "fotos/livros/deixa-pra-la_anuncio.jpg", "crop": [380,280,985,1170],
+   "dur": 4.2, "boxed": true, "text_y": 240,
+   "lines": [[["Janeiro: ", false], ["Deixa pra Lá.", true]], [["Para deixar de viver", false]], [["pelo que os outros pensam.", false]]]},
+  {"kind": "photo", "photo": "fotos/livros/o-pequeno-principe_anuncio.jpg", "crop": [385,250,1000,1165],
+   "dur": 4.4, "boxed": true, "align": "right", "text_y": 290,
+   "lines": [[["Fevereiro: ", false], ["O Pequeno Príncipe.", true]], [["O essencial continua", false]], [["invisível aos olhos.", false]]]},
+  {"kind": "photo", "photo": "fotos/livros/ikigai_anuncio.jpg", "crop": [380,203,999,1181],
+   "dur": 4.2, "boxed": true, "align": "left", "text_y": 260,
+   "lines": [[["Março: ", false], ["Ikigai.", true]], [["Para encontrar a razão", false]], [["de se levantar de manhã.", false]]]},
+  {"kind": "photo", "photo": "fotos/livros/o-poder-do-agora_anuncio.jpg", "crop": [405,150,1075,1160],
+   "dur": 4.2, "boxed": true, "text_y": 280,
+   "lines": [[["Abril: ", false], ["O Poder do Agora.", true]], [["Para a cabeça deixar", false]], [["de viver no amanhã.", false]]]},
+  {"kind": "outro", "dur": 4.4, "sub": "Qual é o seu livro de Janeiro?"}
+ ]
+}
