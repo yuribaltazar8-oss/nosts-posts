@@ -1,0 +1,63 @@
+{
+ "out": "posts/2027-01-02",
+ "name": "feed_manha",
+ "hook": {
+  "kicker": "02/01",
+  "title": "A data mudou. Você ainda não.",
+  "sub": "Um livro para cada pessoa que quer ser este ano →"
+ },
+ "books": [
+  {
+   "photo": "fotos/livros/vitrine/como-fazer-amigos.jpg",
+   "text": "Ganhava todas as discussões. E perdia as pessoas, uma a uma.",
+   "size": 50
+  },
+  {
+   "photo": "fotos/livros/vitrine/o-poder-do-habito.jpg",
+   "text": "Culpava a falta de força de vontade. O problema era a rotina que repetia sem pensar.",
+   "size": 46
+  },
+  {
+   "photo": "fotos/livros/vitrine/assim-falou-zaratustra.jpg",
+   "text": "Desceu da montanha com uma ideia incómoda: o homem é algo a ser superado.",
+   "size": 46,
+   "text_y": 345
+  },
+  {
+   "photo": "fotos/livros/vitrine/os-irmaos-karamazov.jpg",
+   "text": "Cada irmão acredita numa coisa diferente. E um crime obriga-os a escolher.",
+   "size": 48
+  },
+  {
+   "photo": "fotos/livros/vitrine/comece-pelo-porque-2.jpg",
+   "text": "Sabia o que fazia e como fazia. Nunca se tinha perguntado porquê.",
+   "size": 46,
+   "text_w": 1010,
+   "text_y": 50,
+   "text_shadow": true
+  },
+  {
+   "photo": "fotos/livros/vitrine/quero-me-pedir-desculpas.jpg",
+   "text": "Pediu desculpa a toda a gente. Faltava pedir a si própria.",
+   "size": 50
+  },
+  {
+   "photo": "fotos/livros/vitrine/a-arte-da-guerra.jpg",
+   "text": "Reagia a tudo no calor do momento. Aprendeu que a batalha se ganha antes de começar.",
+   "size": 44,
+   "text_w": 1010,
+   "text_y": 60,
+   "footer_halo": true,
+   "text_shadow": true
+  },
+  {
+   "photo": "fotos/livros/vitrine/talvez-a-sua-jornada.jpg",
+   "text": "Passou anos a cuidar de todos. Este ano decidiu cuidar de si.",
+   "size": 50
+  }
+ ],
+ "cta": {
+  "title": "Qual destes é você em 2027?",
+  "sub": "Responda com o nome. Peça pelo WhatsApp 87 943 1217. Entregamos em Maputo, Matola e todo o país."
+ }
+}

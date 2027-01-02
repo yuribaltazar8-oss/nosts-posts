@@ -141,7 +141,9 @@ def hook_slide(h):
         d.text((82, y), ln, font=ft, fill=WHITE)
         y += 142
     if h.get("sub"):
-        d.text((82, y + 50), h["sub"], font=F("Inter-ExtraBold.otf", 52), fill=BLACK)
+        fsub = F("Inter-ExtraBold.otf", 52)
+        for i, ln in enumerate(wrap(d, h["sub"], fsub, W - 164)):  # quebra de linha (02/01/2027)
+            d.text((82, y + 50 + i * 66), ln, font=fsub, fill=BLACK)
     d.text((W / 2, H - 80), "Nostos Livraria", font=F("Inter-ExtraBold.otf", 40), fill=BLACK, anchor="mm")
     return img
 
