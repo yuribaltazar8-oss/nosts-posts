@@ -227,3 +227,9 @@ Sons em alta (mean.ceo 29/12): "Back In Black" (AC/DC), "The End Of The World" (
 |---|---|---|
 | Metas de leitura 2027 / "1 livro por mês" (linha de 29/12) | "10 páginas por dia = 12 livros" + 4 livros para Jan–Abr | 01/01 feed_manha |
 | Continuação: Maio–Agosto e Setembro–Dezembro | repetir o formato em Fevereiro/Março com outros livros (parte 2 e 3) | |
+
+## 02/01/2027 (pesquisa rápida: Later/SocialBee/Buffer Reels, The Bookseller '2027 BookTok hits'; notícias de Moçambique 48 h = política – evitadas; sem trend nova forte)
+| Tendência / formato | Como adaptar | Usado |
+|---|---|---|
+| Resoluções de Janeiro / "vision board vs. reality" (linha de 30/12) | "A data mudou. Você ainda não." – vitrine, 1 livro por pessoa que quer ser | 02/01 feed_manha |
+| "Quitter's day" (meados de Janeiro, quando as resoluções caem) | ~2.ª sexta de Janeiro: "Ainda não desistiu?" + livros de hábitos (confirmar a data antes) | |
